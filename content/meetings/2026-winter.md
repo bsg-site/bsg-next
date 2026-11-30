@@ -12,7 +12,7 @@ programme: "/archive/programmes/BSG_winter_26.pdf"
 registration: "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=161036&eventID=388"
 deadlines:
   - { label: "Short-talk abstracts due", date: 2026-11-20 }
-  - { label: "Online registration closes", date: 2026-11-30 }
+  - { label: "Online registration closes", date: 2026-12-10 }
 poster: "/images/meetings/bsg-winter-2026-poster.jpg"
 price: 80
 speakers:
@@ -31,7 +31,7 @@ A one-day meeting on how structural biologists study proteins that move, from NM
 **[Registration is open](https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=161036&eventID=388)**: £80, including refreshments, lunch, and drinks at the evening poster session. Places are limited to 120.
 
 - **20 November 2026, 17:00:** abstract deadline for short-talk selection. Short talks are chosen from abstracts received by then; later abstracts might still be presented as posters
-- **30 November 2026, 23:59:** online registration closes (extended from 26 November)
+- **10 December 2026, 23:59:** online registration closes, the evening before the meeting (extended from 26 November)
 
 Poster prizes will be awarded at the end of the day.
 
