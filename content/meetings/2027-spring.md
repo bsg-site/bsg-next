@@ -15,9 +15,10 @@ deadlines:
   - { label: "Abstracts due", date: 2027-01-18 }
   - { label: "Early bird registration ends", date: 2027-02-26 }
   - { label: "Registration closes", date: 2027-03-18 }
-techniques: [crystallography, modelling-ai]
+techniques: [crystallography, cryo-em, imaging, modelling-ai]
 speakers:
   - { name: Andrew Lovering, affiliation: University of Birmingham }
+  - { name: Briony Yorke, affiliation: University of Leeds }
 ---
 
 The BSG will run sessions at the BCA Spring Meeting 2027. The meeting, *Diversity in Diffraction*, takes place in person at the University of York from Monday 22 to Wednesday 24 March 2027.
@@ -35,6 +36,31 @@ Questions about registration: [events@hg3.co.uk](mailto:events@hg3.co.uk).
 
 ## Programme
 
-The [draft programme](https://registrations.hg3conferences.co.uk/hg3/frontend/reg/tOtherPage.csp?pageID=156527&ef_sel_menu=2876&eventID=380) is on the conference website. The BSG Plenary, by Andrew Lovering (University of Birmingham), is on Tuesday 23 March at 17:10. BSG sessions run in the parallel sessions on Tuesday and Wednesday; details will follow once the programme is confirmed.
+The [draft programme](https://registrations.hg3conferences.co.uk/hg3/frontend/reg/tOtherPage.csp?pageID=156527&ef_sel_menu=2876&eventID=380) is on the conference website, and the provisional programme is in the December 2026 issue of *Crystallography News*. Sessions of most interest to BSG members (chairs and keynote speakers still to be confirmed):
 
-Early-career researchers can also join the Early Stage Crystallographers Group satellite meeting on Monday 22 March, before the main meeting opens.
+**Monday 22 March**
+
+- 11:00–18:00: Early Stage Crystallographers Group (ESCG) satellite meeting
+- 18:00: Lonsdale Lecture by Briony Yorke (University of Leeds), followed by the poster session with dinner
+
+**Tuesday 23 March**
+
+- 10:30: **Beyond Static Structures: Protein Dynamics.** Conformational landscapes, allostery and protein–ligand interactions, from experimental and computational approaches.
+- 12:00: **BSG AGM** (alongside the CCG and PCG AGMs)
+- 13:30: Careers beyond academia (joint IG, ESCG and BSG session)
+- 15:30: **Seeing the bigger picture: whole viral and cellular structures.** Whole viruses, cells and large assemblies, by cryo-EM, cryo-electron tomography, imaging and integrative structural biology.
+- 17:10: **BSG Plenary** by Andrew Lovering (University of Birmingham)
+
+**Wednesday 24 March**
+
+- 10:30: **Engineering Biology: Protein Design and Molecular Modelling.** Computational and experimental protein design and engineering.
+- 13:00: **BSG Open Session**
+- 15:35: Early Career Prize lectures, including the BSG Early Career Prize
+
+Abstracts for these sessions are due by 18 January 2027.
+
+## Early-career researchers
+
+The ESCG satellite meeting on Monday 22 March is run by and for early-stage researchers from all the BCA groups. The ESCG is also looking for early-stage researchers to co-chair sessions at the main meeting, paired with an experienced chair: [apply by 26 February 2027](https://forms.gle/MJ6v9XkgwikZRYHZ6).
+
+BCA members can apply for a [BCA conference bursary](https://crystallography.org.uk/prizes/bursaries) to attend.
