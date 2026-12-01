@@ -217,6 +217,15 @@ events:
   techniques:
   - cryo-em
   description: The UK's annual cryo-EM methods symposium, held together with the BCI User Meeting. Registration opens January 2027.
+- title: RapiData 2027, Rapid Data Collection and Structure Solving
+  organiser: Stanford Synchrotron Radiation Lightsource (SSRL)
+  url: https://www-ssrl.slac.stanford.edu/rapidata/rapidata-2027/
+  start: '2027-05-03'
+  end: '2027-05-07'
+  location: SSRL, SLAC National Accelerator Laboratory, Menlo Park, USA
+  techniques:
+  - crystallography
+  description: A practical course in macromolecular X-ray data collection, processing and structure solution for young scientists, with hands-on experiments at the SSRL beamlines, software tutorials and lectures (including spectroscopy and small-angle scattering as complementary methods). Applications are open until 15 February 2027; successful applicants are told in late February or early March, and limited support funding may be available.
 - title: '97th Harden Conference: Protein Kinases and Pseudokinases'
   organiser: Biochemical Society
   url: https://www.biochemistry.org/events-and-training/events-calendar/97th-harden-conference-protein-kinases-and-pseudokinases-the-next-generation/

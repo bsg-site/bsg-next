@@ -6,7 +6,7 @@
 # techniques (ids from data/techniques.yaml).
 # Checked on each provider's own website: 27 Nov 2026 (Charles River and
 # Cambridge checked in a browser). Imperial X-ray and EM, and John Innes Centre structural biology and biophysics, added 27 Nov 2026 (no public prices; ask each facility).
-# Imperial X-ray facility rechecked 1 Dec 2026 in a browser: bioSAXS support added (no in-house SAXS instrument named; measurements at Diamond B21 via the Imperial BAG).
+# Imperial X-ray facility rechecked 1 Dec 2026 in a browser: bioSAXS support added (no in-house SAXS instrument named; measurements at a synchrotron, with Diamond B21 given as an example).
 # Evotec: Abingdon (Milton Park) is closing in Evotec's 2026-27 restructuring;
 # UK protein production and crystallography moved to Alderley Park (not yet on
 # Evotec's own pages in Nov 2026). Recheck in spring 2027.
