@@ -317,6 +317,15 @@ events:
   techniques:
   - crystallography
   description: The ECA's European Crystallography School comes to Oxford in 2027. The programme and application details are not yet published; check the school website.
+- title: 76th Annual Meeting of the American Crystallographic Association (ACA 2027)
+  organiser: American Crystallographic Association (ACA)
+  url: https://www.amercrystalassn.org/future-meetings
+  start: '2027-08-03'
+  end: '2027-08-07'
+  location: San Jose McEnery Convention Center, San Jose, USA
+  techniques:
+  - crystallography
+  description: The annual meeting of the ACA, the Structural Science Society, with plenary lectures, symposia, workshops and poster sessions across structural science. Abstract deadlines and registration details are still to be announced.
 - title: 'Molecular Biophysics of Membranes (BPS Conference)'
   organiser: Biophysical Society
   url: https://www.biophysics.org/meetings-events/bps-conferences/2027-molecular-biophysics-of-membranes-bps-conference
@@ -336,6 +345,15 @@ events:
   techniques:
   - crystallography
   description: The European crystallography meeting, covering structural biology among all areas of crystallography. Free pre-registration is available on the meeting website; abstracts and paid registration open in November 2026. Key deadlines are very early-bird registration in January 2027, bursary applications by 31 March 2027, abstracts for talks by 15 April, early-bird registration by 31 May and poster abstracts by 15 June (see the meeting's deadlines page).
+- title: SAS2027, International Small-Angle Scattering Conference
+  organiser: SAS2027 Organising Committee
+  url: https://www.sas2027.se/home
+  start: '2027-09-12'
+  end: '2027-09-17'
+  location: The Loop, Science Village, Lund, Sweden
+  techniques:
+  - saxs
+  description: The triennial international conference on small-angle X-ray and neutron scattering, held next to MAX IV and ESS. Its biology theme covers membrane proteins, protein and nucleic acid complexes, solution protein structures and antibodies. Abstracts from 11 January to 10 April 2027; early-bird registration until 15 June 2027.
 - title: Structural Bioinformatics 2027 (EMBL-EBI course)
   organiser: EMBL-EBI
   url: https://www.ebi.ac.uk/training/events/structural-bioinformatics-2027
