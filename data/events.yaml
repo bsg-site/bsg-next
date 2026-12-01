@@ -210,13 +210,13 @@ events:
   description: Annual meeting for current and future users of eBIC, the UK national cryo-EM facility, and B24, Diamond's soft X-ray cryo-tomography beamline, with facility news and user science. Starts at 11:00 and is followed by the CCP-EM Spring Symposium. In-person registration opens in January 2027.
 - title: CCP-EM Spring Symposium 2027
   organiser: CCP-EM
-  url: https://www.ccpem.ac.uk/symposium/
+  url: https://www.ccpem.ac.uk/2027-ccp-em-spring-symposium-xiii/
   start: '2027-04-21'
   end: '2027-04-23'
-  location: Nottingham, UK and online
+  location: East Midlands Conference Centre, Nottingham, UK, and online
   techniques:
   - cryo-em
-  description: The UK's annual cryo-EM methods symposium. Registration opens January 2027.
+  description: The UK's annual cryo-EM methods symposium, held together with the BCI User Meeting. Registration opens January 2027.
 - title: '97th Harden Conference: Protein Kinases and Pseudokinases'
   organiser: Biochemical Society
   url: https://www.biochemistry.org/events-and-training/events-calendar/97th-harden-conference-protein-kinases-and-pseudokinases-the-next-generation/
@@ -268,6 +268,16 @@ events:
   - imaging
   - modelling-ai
   description: 'How viral structure, mechanics and dynamics determine infection: virion architecture and assembly, membrane fusion and entry, virus-host interactions, mathematical modelling and AI, designed protein cages, and AFM, optical and cell-free methods. Speakers include John Briggs, Carmen San Martín, Daniel Hurdiss and Reidun Twarock. Mainly for PhD students and postdocs; apply with an abstract and motivation statement by 15 February 2027. Fees from €850 (students and postdocs) include five nights'' full board; FEBS registration grants of up to €800 and EMBO childcare and accessibility grants are available.'
+- title: '12th European Crystallography School (ECS12): Structure-Based Drug Design, from Bench to Bedside'
+  organiser: European Crystallographic Association (ECA)
+  url: https://www.ccp4.ac.uk/schools/ECS12/
+  start: '2027-06-21'
+  end: '2027-06-25'
+  location: Harwell Campus, Oxfordshire, UK
+  techniques:
+  - crystallography
+  - drug-design
+  description: The ECA's European Crystallography School, a five-day school on structure-based drug discovery with lectures and hands-on tutorials on structure determination, fragment-based drug discovery and ligand optimisation, held next to Diamond Light Source. Applications open in early 2027.
 - title: 'Gordon Research Conference: Three Dimensional Electron Microscopy'
   organiser: Gordon Research Conferences
   url: https://www.grc.org/three-dimensional-electron-microscopy-conference/2027/
@@ -308,15 +318,6 @@ events:
   - nmr
   - modelling-ai
   description: A Biophysical Society conference in Oxford on the roles of protons in biology, from basic science to biomedicine, bringing together structural biology, simulation and physiology. Speakers include Judy Hirst, David Drew, Aashish Manglik, Mei Hong, Philip Biggin, Ville Kaila, Sharon Hammes-Schiffer and Pawel Swietach. Registration includes meals and, for those travelling, four nights in college. Abstracts by 5 April 2027 and early-bird registration by 26 April 2027.
-- title: 12th European Crystallography School (ECS12)
-  organiser: European Crystallographic Association (ECA)
-  url: https://www.ccp4.ac.uk/schools/ECS12/
-  start: '2027-07-21'
-  end: '2027-07-27'
-  location: Oxford, UK
-  techniques:
-  - crystallography
-  description: The ECA's European Crystallography School comes to Oxford in 2027. The programme and application details are not yet published; check the school website.
 - title: 76th Annual Meeting of the American Crystallographic Association (ACA 2027)
   organiser: American Crystallographic Association (ACA)
   url: https://www.amercrystalassn.org/future-meetings
