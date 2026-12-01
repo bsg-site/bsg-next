@@ -6,6 +6,7 @@
 # techniques (ids from data/techniques.yaml).
 # Checked on each provider's own website: 27 Nov 2026 (Charles River and
 # Cambridge checked in a browser). Imperial X-ray and EM, and John Innes Centre structural biology and biophysics, added 27 Nov 2026 (no public prices; ask each facility).
+# Imperial X-ray facility rechecked 1 Dec 2026 in a browser: bioSAXS support added (no in-house SAXS instrument named; measurements at Diamond B21 via the Imperial BAG).
 # Evotec: Abingdon (Milton Park) is closing in Evotec's 2026-27 restructuring;
 # UK protein production and crystallography moved to Alderley Park (not yet on
 # Evotec's own pages in Nov 2026). Recheck in spring 2027.
@@ -98,8 +99,8 @@ groups:
   - name: X-ray Crystallography and Biophysical Characterisation Facility, Imperial College London
     place: London (South Kensington)
     url: https://www.imperial.ac.uk/a-z-research/x-ray-crystallography-and-biophysical-characterisation/
-    description: Nanolitre crystallisation and optimisation, help with crystal mounting, data collection at Diamond, structure solution and refinement, plus ITC, CD and SEC-MALS. Open to external academics and industry through collaborative projects; prices on request.
-    techniques: [crystallography, biophysics]
+    description: Nanolitre crystallisation (including LCP) and optimisation, help with crystal mounting, data collection at Diamond, structure solution and refinement; bioSAXS support, from sample preparation and SEC-SAXS or batch measurements at the synchrotron to data processing and modelling; plus ITC, CD and SEC-MALS. Open to external academics and industry through collaborative projects; prices on request.
+    techniques: [crystallography, saxs, biophysics]
   - name: Electron Microscopy Centre, Imperial College London
     place: London (South Kensington)
     url: https://www.imperial.ac.uk/a-z-research/electron-microscopy/microscopes/
