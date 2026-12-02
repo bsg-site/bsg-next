@@ -119,6 +119,7 @@ content:
           - { name: label, label: Link text, type: string, required: true, description: 'e.g. "Poster (PDF)"' }
           - { name: file, label: File, type: file, options: { media: documents } }
       - { name: registration, label: Registration link, type: string }
+      - { name: registrationOpens, label: Registration opened on, type: date, default: '', description: "Optional: the date registration opened, for search engines (Google asks for it). Leave empty if not known." }
       - { name: price, label: Registration fee (£), type: number, description: "Optional: the standard fee, for search engines. Leave empty if fees vary or are not known." }
       - name: speakers
         label: Speakers

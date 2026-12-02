@@ -10,6 +10,7 @@ venue: "University of York"
 theme: "Diversity in Diffraction"
 programme: ""
 registration: "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=156758&eventID=380"
+registrationOpens: 2026-10-08
 short: "BCA Spring Meeting 2027"
 deadlines:
   - { label: "Abstracts due", date: 2027-01-18 }

@@ -66,10 +66,11 @@
   {{- end }}
   {{- /* Image: the poster, or the site's sharing card. */}}
   {{- $event = merge $event (dict "image" (strings.TrimPrefix "/" (.Params.poster | default "/images/social-card.png") | absURL)) }}
-  {{- /* Offer: the registration link, valid until the "registration closes" deadline, with the fee if set. */}}
+  {{- /* Offer: the registration link, valid from "registrationOpens" until the "registration closes" deadline, with the fee if set. */}}
   {{- with .Params.registration }}
     {{- $offer := dict "@type" "Offer" "url" . "availability" "https://schema.org/InStock" }}
     {{- range $.Params.deadlines }}{{ if in (lower .label) "registration closes" }}{{ $offer = merge $offer (dict "validThrough" (time.Format "2006-01-02" .date)) }}{{ end }}{{ end }}
+    {{- with $.Params.registrationOpens }}{{ $offer = merge $offer (dict "validFrom" (time.Format "2006-01-02" .)) }}{{ end }}
     {{- with $.Params.price }}{{ $offer = merge $offer (dict "price" . "priceCurrency" "GBP") }}{{ end }}
     {{- $event = merge $event (dict "offers" $offer) }}
   {{- end }}

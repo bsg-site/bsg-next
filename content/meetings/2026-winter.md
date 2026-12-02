@@ -10,6 +10,7 @@ venue: "Henry Wellcome Building, Leicester Institute of Structural and Chemical 
 theme: "Capturing Proteins in Motion: Structural Biology of Dynamic and Disordered Proteins"
 programme: "/archive/programmes/BSG_winter_26.pdf"
 registration: "https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=161036&eventID=388"
+registrationOpens: 2026-10-01
 deadlines:
   - { label: "Short-talk abstracts due", date: 2026-11-20 }
   - { label: "Online registration closes", date: 2026-12-10 }
