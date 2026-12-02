@@ -32,7 +32,7 @@ SASBDB_SEEN = ROOT / "data" / "sasbdb_seen.json"
 
 RCSB_SEARCH = "https://search.rcsb.org/rcsbsearch/v2/query"
 RCSB_GRAPHQL = "https://data.rcsb.org/graphql"
-RCSB_IMAGE = "https://cdn.rcsb.org/images/structures/{id}_assembly-1.jpeg"
+RCSB_IMAGE = "https://cdn.rcsb.org/images/structures/pdb/{id}_assembly-1.jpeg"  # RCSB added /pdb/ in Nov 2026
 SASBDB_CODES = "https://www.sasbdb.org/rest-api/entry/codes/all/"
 SASBDB_SUMMARY = "https://www.sasbdb.org/rest-api/entry/summary/{code}/"
 
@@ -245,9 +245,11 @@ def download_images(dest: Path) -> None:
     """Fetch the RCSB image for each PDB entry in the feed (build time only, not committed)."""
     dest.mkdir(parents=True, exist_ok=True)
     feed = json.loads(FEED.read_text()) if FEED.exists() else {"entries": []}
+    wanted = failed = 0
     for e in feed["entries"]:
         if e.get("db") != "PDB":
             continue
+        wanted += 1
         target = dest / f"{e['id'].lower()}.jpeg"
         if target.exists():
             continue
@@ -256,7 +258,12 @@ def download_images(dest: Path) -> None:
             with urllib.request.urlopen(req, timeout=60) as r:
                 target.write_bytes(r.read())
         except Exception as err:
+            failed += 1
             print(f"  no image for {e['id']}: {err}", file=sys.stderr)
+    print(f"Images: {wanted - failed} of {wanted} available")
+    if failed:
+        # Shows as a warning on the GitHub Actions run summary; cards without an image show the method instead.
+        print(f"::warning::{failed} of {wanted} feed images could not be downloaded from RCSB (check RCSB_IMAGE in scripts/uk_structures.py)")
 
 
 if __name__ == "__main__":
