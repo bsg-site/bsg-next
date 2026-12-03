@@ -1,6 +1,432 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "entries": [
+  {
+   "id": "9U0D",
+   "db": "PDB",
+   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD019",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0d",
+   "image": "images/latest/9u0d.jpeg",
+   "resolution": 1.55,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1021/acs.biochem.6c00635",
+    "authors": "Zukowska, J. … Acharya, K.R."
+   }
+  },
+  {
+   "id": "9U0C",
+   "db": "PDB",
+   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD018",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0c",
+   "image": "images/latest/9u0c.jpeg",
+   "resolution": 1.6,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1021/acs.biochem.6c00635",
+    "authors": "Zukowska, J. … Acharya, K.R."
+   }
+  },
+  {
+   "id": "9U0B",
+   "db": "PDB",
+   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD017",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0b",
+   "image": "images/latest/9u0b.jpeg",
+   "resolution": 1.7,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1021/acs.biochem.6c00635",
+    "authors": "Zukowska, J. … Acharya, K.R."
+   }
+  },
+  {
+   "id": "9T9T",
+   "db": "PDB",
+   "title": "STRUCTURE OF THE ADP MG COMPLEX OF THE 3-PHOSPHOGLYCERATE KINASE FROM GEOBACILLUS STEAROTHERMOPHILUS",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9t",
+   "image": "images/latest/9t9t.jpeg",
+   "resolution": 1.14,
+   "paper": {
+    "title": "STRUCTURE OF THE ADP MG COMPLEX OF THE 3-PHOSPHOGLYCERATE KINASE FROM BACILLUS STEAROTHERMOPHILUS",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Frustaci, S. … Isupov, M.N."
+   }
+  },
+  {
+   "id": "9T9Q",
+   "db": "PDB",
+   "title": "Crystal structure of Amborella trichopoda ACCO2 in complex with Cobalt and Tartrate",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9q",
+   "image": "images/latest/9t9q.jpeg",
+   "resolution": 1.35,
+   "paper": {
+    "title": "Structures and Mechanisms of Amborella ACC oxidase",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Zhang, Z. … Schofield, C.J."
+   }
+  },
+  {
+   "id": "9SU1",
+   "db": "PDB",
+   "title": "High Throughput Crystallography to Combat Antibiotic Resistance - VIM2 with compound MB-556",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9su1",
+   "image": "images/latest/9su1.jpeg",
+   "resolution": 1.43,
+   "paper": {
+    "title": "High Throughput Crystallography to Combat\nAntibiotic Resistance - VIM2 with compound MB-556",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Wang, D.Y. … Schofield, C.J."
+   }
+  },
+  {
+   "id": "9SM7",
+   "db": "PDB",
+   "title": "Structure-based design of ruthenium(II) complexes as novel bacterial topoisomerase inhibitors",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9sm7",
+   "image": "images/latest/9sm7.jpeg",
+   "resolution": 2.5,
+   "paper": {
+    "title": "Structure-based design of ruthenium(II) complexes as novel bacterial topoisomerase inhibitors with activity against drug-resistant Staphylococcus aureus",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Ho, P. … Hess, J."
+   }
+  },
+  {
+   "id": "9SHB",
+   "db": "PDB",
+   "title": "KP.3 SARS-CoV2 with fab JN-1.3",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9shb",
+   "image": "images/latest/9shb.jpeg",
+   "resolution": 3.7,
+   "emdb": [
+    "EMD-54894"
+   ],
+   "paper": {
+    "title": "Unusual broadly neutralising antibodies elicited by vaccine breakthrough infections by SARS-CoV-2 JN.1",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Duyvesteyn, H.M.E. … Ren, J."
+   }
+  },
+  {
+   "id": "9P0I",
+   "db": "PDB",
+   "title": "Composite reconstruction of TOM70-MAF1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9p0i",
+   "image": "images/latest/9p0i.jpeg",
+   "resolution": 3.4,
+   "emdb": [
+    "EMD-71074"
+   ],
+   "paper": {
+    "title": "Host HSP90 mimicry by a parasite effector triggers mitochondrial membrane shedding",
+    "journal": "Biorxiv",
+    "year": 2026,
+    "doi": "10.64898/2026.11.16.766804",
+    "authors": "Straub, J. … Pernas, L."
+   }
+  },
+  {
+   "id": "50NN",
+   "db": "PDB",
+   "title": "Human KANK1 Ankyrin domain, apo",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/50nn",
+   "image": "images/latest/50nn.jpeg",
+   "resolution": 1.77,
+   "paper": {
+    "title": "The KN domain of KANK proteins contains separable talin-binding and intramolecular interaction modules",
+    "journal": "BioRxiv",
+    "year": 2026,
+    "doi": "10.64898/2026.06.09.731086",
+    "authors": "Khan, R.B. … Goult, B.T."
+   }
+  },
+  {
+   "id": "31GZ",
+   "db": "PDB",
+   "title": "Human beta-cardiac myosin motor domain in the primed state",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gz",
+   "image": "images/latest/31gz.jpeg",
+   "resolution": 3.1,
+   "emdb": [
+    "EMD-58409"
+   ],
+   "paper": {
+    "title": "Cryo-EM reveals how omecamtiv mecarbil readies myosin for phosphate release",
+    "journal": "Acta Crystallogr D Struct Biol",
+    "year": 2026,
+    "doi": "10.1107/S2059798326011836",
+    "authors": "McMillan, S.N. … Scarff, C.A."
+   }
+  },
+  {
+   "id": "31GY",
+   "db": "PDB",
+   "title": "Human beta-cardiac myosin motor domain in the primed state complexed to omecamtiv mecarbil",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gy",
+   "image": "images/latest/31gy.jpeg",
+   "resolution": 3.2,
+   "emdb": [
+    "EMD-58408"
+   ],
+   "paper": {
+    "title": "Cryo-EM reveals how omecamtiv mecarbil readies myosin for phosphate release",
+    "journal": "Acta Crystallogr D Struct Biol",
+    "year": 2026,
+    "doi": "10.1107/S2059798326011836",
+    "authors": "McMillan, S.N. … Scarff, C.A."
+   }
+  },
+  {
+   "id": "31AS",
+   "db": "PDB",
+   "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure from 18 month old mice",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31as",
+   "image": "images/latest/31as.jpeg",
+   "resolution": 3.5,
+   "emdb": [
+    "EMD-58203"
+   ],
+   "paper": {
+    "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Thacker, D. … Radford, S.E.R."
+   }
+  },
+  {
+   "id": "31AM",
+   "db": "PDB",
+   "title": "Sarkosyl-extracted AppNL-G-F Abeta42 E22G fibril structure",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31am",
+   "image": "images/latest/31am.jpeg",
+   "resolution": 2.9,
+   "emdb": [
+    "EMD-58199"
+   ],
+   "paper": {
+    "title": "Sarkosyl-extracted AppNL-G-F Abeta42 E22G fibril structure",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Thacker, D. … Radford, S.E.R."
+   }
+  },
+  {
+   "id": "30ZN",
+   "db": "PDB",
+   "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30zn",
+   "image": "images/latest/30zn.jpeg",
+   "resolution": 2.9,
+   "emdb": [
+    "EMD-58183"
+   ],
+   "paper": {
+    "title": "Sarkosyl-extracted AppNL-G-F Abeta42 type IIa fibril structure",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Thacker, D. … Radford, S.E.R."
+   }
+  },
+  {
+   "id": "28TP",
+   "db": "PDB",
+   "title": "Cryo-EM structure of Apo Integrin Alpha 2 Beta 1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28tp",
+   "image": "images/latest/28tp.jpeg",
+   "resolution": 3.6,
+   "emdb": [
+    "EMD-56814"
+   ],
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1038/s41467-026-79252-8",
+    "authors": "Dellosa, G.K.Y. … Stuart, D.I."
+   }
+  },
+  {
+   "id": "28LV",
+   "db": "PDB",
+   "title": "Cryo-EM structure of the Equine Rhinitis A Virus - Integrin Alpha 2 Beta 1 receptor complex",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-02",
+   "reasons": [
+    "UK-funded"
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28lv",
+   "image": "images/latest/28lv.jpeg",
+   "resolution": 2.76,
+   "emdb": [
+    "EMD-56603"
+   ],
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1038/s41467-026-79252-8",
+    "authors": "Dellosa, G.K.Y. … Stuart, D.I."
+   }
+  },
   {
    "id": "9ZCE",
    "db": "PDB",
@@ -1012,429 +1438,6 @@
     "year": null,
     "doi": "10.1038/s41467-026-78972-1",
     "authors": "Bakshani, C.R. … Crouch, L.I."
-   }
-  },
-  {
-   "id": "9I4Y",
-   "db": "PDB",
-   "title": "Toxoplasma gondii cytochrome c oxidase from the respiratory supercomplex III2-IV",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9i4y",
-   "image": "images/latest/9i4y.jpeg",
-   "resolution": 2.95,
-   "emdb": [
-    "EMD-52622"
-   ],
-   "paper": {
-    "title": "Structure, assembly and inhibition of the Toxoplasma gondii respiratory chain supercomplex",
-    "journal": "Nat.Struct.Mol.Biol.",
-    "year": 2025,
-    "doi": "10.1038/s41594-025-01531-7",
-    "authors": "MacLean, A.E. … Muhleip, A."
-   }
-  },
-  {
-   "id": "34LU",
-   "db": "PDB",
-   "title": "Trp-5-Hal - Consensus designed artificial tryptophan-5-halogenase",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded",
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34lu",
-   "image": "images/latest/34lu.jpeg",
-   "resolution": 2.0,
-   "paper": {
-    "title": "Deciphering regioselectivity for the design of partially-consensus and nature-inspired functional flavin-dependent halogenases",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Richmond, D.T. … Menon, B.R.K."
-   }
-  },
-  {
-   "id": "34LT",
-   "db": "PDB",
-   "title": "Trp-7-Hal - Consensus designed artificial tryptophan-7-halogenase",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded",
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34lt",
-   "image": "images/latest/34lt.jpeg",
-   "resolution": 2.5,
-   "paper": {
-    "title": "Deciphering regioselectivity for the design of partially-consensus and nature-inspired functional flavin-dependent halogenases",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Richmond, D.T. … Menon, B.R.K."
-   }
-  },
-  {
-   "id": "33QJ",
-   "db": "PDB",
-   "title": "Cytochrome P450 Reductases in complex with NADPH from Candida albicans",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33qj",
-   "image": "images/latest/33qj.jpeg",
-   "resolution": 2.15,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1007/s00253-026-14078-4",
-    "authors": "Gidaga, M.S. … Opperman, D.J."
-   }
-  },
-  {
-   "id": "33QG",
-   "db": "PDB",
-   "title": "Cytochrome P450 reductase in complex with NADPH from Mycosarcoma maydis",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33qg",
-   "image": "images/latest/33qg.jpeg",
-   "resolution": 2.45,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1007/s00253-026-14078-4",
-    "authors": "Gidaga, M.S. … Opperman, D.J."
-   }
-  },
-  {
-   "id": "30AR",
-   "db": "PDB",
-   "title": "Cryo-EM structure of human PRIMPOL bound to the CMG helicase",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ar",
-   "image": "images/latest/30ar.jpeg",
-   "resolution": 3.3,
-   "emdb": [
-    "EMD-57512"
-   ],
-   "paper": {
-    "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
-    "journal": "Nature",
-    "year": 2026,
-    "doi": "10.1038/s41586-026-11204-0",
-    "authors": "Polo Rivera, C. … Yeeles, J.T.P."
-   }
-  },
-  {
-   "id": "28TI",
-   "db": "PDB",
-   "title": "TraI relaxase in its helicase state in complex with fork DNA (TraI-HEL)",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28ti",
-   "image": "images/latest/28ti.jpeg",
-   "resolution": 3.5,
-   "emdb": [
-    "EMD-56432"
-   ],
-   "paper": {
-    "title": "Relaxase asymmetry drives initiation of bacterial conjugation",
-    "journal": "Nat Commun",
-    "year": 2026,
-    "doi": "10.1038/s41467-026-78888-w",
-    "authors": "Gorenkin, D. … Ilangovan, A."
-   }
-  },
-  {
-   "id": "28TH",
-   "db": "PDB",
-   "title": "Two TraI relaxases in their asymmetric homodimer state in complex with fork DNA (TraI-AHD)",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28th",
-   "image": "images/latest/28th.jpeg",
-   "resolution": 3.67,
-   "emdb": [
-    "EMD-56436"
-   ],
-   "paper": {
-    "title": "Relaxase asymmetry drives initiation of bacterial conjugation",
-    "journal": "Nat Commun",
-    "year": 2026,
-    "doi": "10.1038/s41467-026-78888-w",
-    "authors": "Gorenkin, D. … Ilangovan, A."
-   }
-  },
-  {
-   "id": "11CX",
-   "db": "PDB",
-   "title": "Crystal structure of mouse Fc gamma receptor IV",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/11cx",
-   "image": "images/latest/11cx.jpeg",
-   "resolution": 2.81,
-   "paper": {
-    "title": "Filling the gap between human IgG1-Fc binding with hFc gamma Receptor IIIA and mFc gamma Receptor IV",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Mo, G. … Yan, Z."
-   }
-  },
-  {
-   "id": "11CW",
-   "db": "PDB",
-   "title": "Crystal structure of mouse IgG2a Fc in complex with mouse Fc gamma receptor IV",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/11cw",
-   "image": "images/latest/11cw.jpeg",
-   "resolution": 3.16,
-   "paper": {
-    "title": "Filling the gap between human IgG1-Fc binding with hFc gamma Receptor IIIA and mFc gamma Receptor IV",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Mo, G. … Yan, Z."
-   }
-  },
-  {
-   "id": "11CT",
-   "db": "PDB",
-   "title": "Crystal structure of mouse IgG2a-Fc",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/11ct",
-   "image": "images/latest/11ct.jpeg",
-   "resolution": 3.21,
-   "paper": {
-    "title": "Crystal structure of mouse IgG2a-Fc",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Guo, M. … Yan, Z."
-   }
-  },
-  {
-   "id": "9ZEV",
-   "db": "PDB",
-   "title": "Germline-like A3A bound to single-chain Titin-B2M-HLA*A01",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zev",
-   "image": "images/latest/9zev.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-74121"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
-   }
-  },
-  {
-   "id": "9ZEU",
-   "db": "PDB",
-   "title": "Germline-like TCR A3A bound to single-chain MAGE-A3-B2M-HLA*A01",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zeu",
-   "image": "images/latest/9zeu.jpeg",
-   "resolution": 3.0,
-   "emdb": [
-    "EMD-74120"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
-   }
-  },
-  {
-   "id": "9ZET",
-   "db": "PDB",
-   "title": "TCR AS4.2 bound to single-chain PRPF3-B2M-HLA-B*27:05",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zet",
-   "image": "images/latest/9zet.jpeg",
-   "resolution": 2.8,
-   "emdb": [
-    "EMD-74119"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
-   }
-  },
-  {
-   "id": "9ZES",
-   "db": "PDB",
-   "title": "Germline-like TCR156 bound to single-chain poly-Ala-B2M-HLA-A*02",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zes",
-   "image": "images/latest/9zes.jpeg",
-   "resolution": 3.2,
-   "emdb": [
-    "EMD-74118"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
-   }
-  },
-  {
-   "id": "9ZER",
-   "db": "PDB",
-   "title": "Germline-like TCR156 bound to single-chain NYESO-B2M-HLA-A*02",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zer",
-   "image": "images/latest/9zer.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-74117"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
-   }
-  },
-  {
-   "id": "9ZEQ",
-   "db": "PDB",
-   "title": "Germline-like TCR156 bound to single-chain MART1-B2M-HLA-A*02",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "UK-funded"
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zeq",
-   "image": "images/latest/9zeq.jpeg",
-   "resolution": 3.0,
-   "emdb": [
-    "EMD-74116"
-   ],
-   "paper": {
-    "title": "MHC restriction is structurally encoded by the T cell receptor germline",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.09.24.754241",
-    "authors": "Wang, N. … Garcia, K.C."
    }
   }
  ]
