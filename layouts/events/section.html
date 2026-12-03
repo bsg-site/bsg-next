@@ -13,9 +13,13 @@
 {{- range $all }}
   {{- if partial "fn/is-upcoming.html" . }}{{ $upcoming = $upcoming | append . }}{{ end }}
 {{- end }}
-{{- /* "start" may be missing or an empty string (as saved by the CMS). */}}
+{{- /* "start" may be missing or an empty string (as saved by the CMS). Events known only by
+  month ("when: May 2027") go after the dated events of that month; any others go last. */}}
 {{- $dated := slice }}{{ $undated := slice }}
-{{- range $upcoming }}{{ if .start }}{{ $dated = $dated | append . }}{{ else }}{{ $undated = $undated | append . }}{{ end }}{{ end }}
+{{- range $e := $upcoming }}
+  {{- $key := "" }}{{ with $e.start }}{{ $key = time.Format "2006-01-02" . }}{{ else }}{{ $key = partial "fn/month-key.html" $e }}{{ end }}
+  {{- if $key }}{{ $dated = $dated | append (merge $e (dict "sortkey" $key)) }}{{ else }}{{ $undated = $undated | append $e }}{{ end }}
+{{- end }}
 <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
   <div class="prose-bsg">{{ .Content }}</div>
   {{- with .OutputFormats.Get "calendar" }}
@@ -39,7 +43,7 @@
   </div>
   {{- end }}
   <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-    {{- range sort $dated "start" "asc" }}{{ partial "listing-card.html" . }}{{ end }}
+    {{- range sort $dated "sortkey" "asc" }}{{ partial "listing-card.html" . }}{{ end }}
     {{- range $undated }}{{ partial "listing-card.html" . }}{{ end }}
   </div>
   {{- if not $upcoming }}<p class="mt-8 text-slate-600 dark:text-slate-400">No upcoming events listed.</p>{{ end }}

@@ -1,7 +1,8 @@
 {{- /*
   Returns true if an item (dict or page params with start/end/year) has not
-  finished yet. Items without a start date count as upcoming while their
-  year is this year or later, or when they have no year at all.
+  finished yet. Items without a start date count as upcoming until the end
+  of their "when" month (e.g. "May 2027"), otherwise while their year is
+  this year or later, or when they have neither.
 */ -}}
 {{- $upcoming := true }}
 {{- $today := now.Format "2006-01-02" }}
@@ -9,6 +10,7 @@
   {{- $last := time.AsTime (or $.end .) }}
   {{- $upcoming = ge ($last.Format "2006-01-02") $today }}
 {{- else }}
-  {{- with .year }}{{ $upcoming = ge (int .) now.Year }}{{ end }}
+  {{- with partial "fn/month-key.html" $ }}{{ $upcoming = ge . $today }}
+  {{- else }}{{ with $.year }}{{ $upcoming = ge (int .) now.Year }}{{ end }}{{ end }}
 {{- end }}
 {{- return $upcoming }}

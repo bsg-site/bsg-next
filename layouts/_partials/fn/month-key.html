@@ -1,0 +1,15 @@
+{{- /*
+  For an item with no exact dates but a "when" of the form "Month YYYY"
+  (e.g. "May 2027"), returns "YYYY-MM-32": it sorts after every exact date
+  in that month and compares as past once the month is over. Returns ""
+  for anything else ("TBC", "Spring 2027", or no "when").
+*/ -}}
+{{- $key := "" }}
+{{- $months := dict "january" "01" "february" "02" "march" "03" "april" "04" "may" "05" "june" "06" "july" "07" "august" "08" "september" "09" "october" "10" "november" "11" "december" "12" }}
+{{- with .when }}
+  {{- with findRESubmatch `^\s*([A-Za-z]+)\s+(\d{4})\s*$` (string .) 1 }}
+    {{- $m := index . 0 }}
+    {{- with index $months (lower (index $m 1)) }}{{ $key = printf "%s-%s-32" (index $m 2) . }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- return $key }}

@@ -1,9 +1,13 @@
 {{- /* Upcoming events (next four from data/events.yaml) beside the latest news. */ -}}
 {{- $up := slice }}
 {{- range hugo.Data.events.events }}{{ if partial "fn/is-upcoming.html" . }}{{ $up = $up | append . }}{{ end }}{{ end }}
+{{- /* Same order as the Events page: events known only by month go after that month's dated ones. */}}
 {{- $dated := slice }}{{ $undated := slice }}
-{{- range $up }}{{ if .start }}{{ $dated = $dated | append . }}{{ else }}{{ $undated = $undated | append . }}{{ end }}{{ end }}
-{{- $events := first 4 ((sort $dated "start" "asc") | append $undated) }}
+{{- range $e := $up }}
+  {{- $key := "" }}{{ with $e.start }}{{ $key = time.Format "2006-01-02" . }}{{ else }}{{ $key = partial "fn/month-key.html" $e }}{{ end }}
+  {{- if $key }}{{ $dated = $dated | append (merge $e (dict "sortkey" $key)) }}{{ else }}{{ $undated = $undated | append $e }}{{ end }}
+{{- end }}
+{{- $events := first 4 ((sort $dated "sortkey" "asc") | append $undated) }}
 <section class="mx-auto mt-16 grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
   <div aria-labelledby="home-events">
     <div class="flex items-baseline justify-between">
