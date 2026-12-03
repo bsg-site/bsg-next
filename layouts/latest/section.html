@@ -5,7 +5,7 @@
   <div class="prose-bsg">{{ .Content }}</div>
   {{- with $feed.updated }}<p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated {{ time.AsTime . | time.Format "2 January 2006" }}.</p>{{ end }}
   <div class="mt-8">{{ partial "technique-filter.html" "#latest-list" }}</div>
-  <ul id="latest-list" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+  <ul id="latest-list" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
     {{- range $feed.entries }}
     <li data-tech="{{ delimit .techniques " " }}">
       {{ partial "latest-card.html" . }}

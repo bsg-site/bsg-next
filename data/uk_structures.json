@@ -11,8 +11,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0d",
    "image": "images/latest/9u0d.jpeg",
@@ -35,8 +41,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0c",
    "image": "images/latest/9u0c.jpeg",
@@ -59,8 +71,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0b",
    "image": "images/latest/9u0b.jpeg",
@@ -83,8 +101,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by UKRI",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9t",
    "image": "images/latest/9t9t.jpeg",
@@ -107,8 +131,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9q",
    "image": "images/latest/9t9q.jpeg",
@@ -131,8 +161,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by Wellcome",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9su1",
    "image": "images/latest/9su1.jpeg",
@@ -155,8 +191,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by Francis Crick Institute",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "The Francis Crick Institute",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9sm7",
    "image": "images/latest/9sm7.jpeg",
@@ -179,7 +221,17 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Part-funded by MRC"
+   ],
+   "funders": [
+    {
+     "name": "Chinese Academy of Sciences",
+     "country": "China"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9shb",
    "image": "images/latest/9shb.jpeg",
@@ -205,7 +257,41 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Part-funded from the UK"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "Germany"
+    },
+    {
+     "name": "Other private",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "The Pew Charitable Trusts",
+     "country": "United States"
+    },
+    {
+     "name": "European Research Council (ERC)",
+     "country": "European Union"
+    },
+    {
+     "name": "Burroughs Wellcome Fund",
+     "country": "United States"
+    },
+    {
+     "name": "David and Lucile Packard Foundation",
+     "country": "United States"
+    },
+    {
+     "name": "Howard Hughes Medical Institute (HHMI)",
+     "country": "United States"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9p0i",
    "image": "images/latest/9p0i.jpeg",
@@ -231,8 +317,14 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded",
+    "Funded by British Heart Foundation",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "British Heart Foundation",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/50nn",
    "image": "images/latest/50nn.jpeg",
@@ -255,7 +347,29 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Part-funded by MRC, BBSRC +2"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "British Heart Foundation",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "National Institutes of Health/National Library of Medicine (NIH/NLM)",
+     "country": "United States"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gz",
    "image": "images/latest/31gz.jpeg",
@@ -281,7 +395,29 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Part-funded by MRC, BBSRC +2"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "British Heart Foundation",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "National Institutes of Health/National Library of Medicine (NIH/NLM)",
+     "country": "United States"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gy",
    "image": "images/latest/31gy.jpeg",
@@ -307,7 +443,13 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31as",
    "image": "images/latest/31as.jpeg",
@@ -333,7 +475,13 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31am",
    "image": "images/latest/31am.jpeg",
@@ -359,7 +507,13 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30zn",
    "image": "images/latest/30zn.jpeg",
@@ -385,7 +539,13 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28tp",
    "image": "images/latest/28tp.jpeg",
@@ -411,7 +571,13 @@
    ],
    "released": "2026-12-02",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28lv",
    "image": "images/latest/28lv.jpeg",
@@ -437,7 +603,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Part-funded by Cancer Research UK"
+   ],
+   "funders": [
+    {
+     "name": "National Institutes of Health/National Institute of Environmental Health Sciences (NIH/NIEHS)",
+     "country": "United States"
+    },
+    {
+     "name": "Cancer Research UK",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zce",
    "image": "images/latest/9zce.jpeg",
@@ -460,7 +636,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u13",
    "image": "images/latest/9u13.jpeg",
@@ -486,7 +672,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u12",
    "image": "images/latest/9u12.jpeg",
@@ -512,7 +708,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u11",
    "image": "images/latest/9u11.jpeg",
@@ -538,7 +744,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u10",
    "image": "images/latest/9u10.jpeg",
@@ -564,7 +780,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0z",
    "image": "images/latest/9u0z.jpeg",
@@ -590,7 +816,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0y",
    "image": "images/latest/9u0y.jpeg",
@@ -616,7 +852,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0x",
    "image": "images/latest/9u0x.jpeg",
@@ -642,7 +888,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0w",
    "image": "images/latest/9u0w.jpeg",
@@ -668,7 +924,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0v",
    "image": "images/latest/9u0v.jpeg",
@@ -694,7 +960,13 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0f",
    "image": "images/latest/9u0f.jpeg",
@@ -720,8 +992,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzs",
    "image": "images/latest/9tzs.jpeg",
@@ -744,7 +1022,13 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t98",
    "image": "images/latest/9t98.jpeg",
@@ -770,8 +1054,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t8j",
    "image": "images/latest/9t8j.jpeg",
@@ -796,6 +1086,12 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "The Structural Genomics Consortium (SGC)",
+     "country": "Canada"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t89",
    "image": "images/latest/9t89.jpeg",
    "resolution": 2.7,
@@ -817,8 +1113,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by UKRI",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9r7d",
    "image": "images/latest/9r7d.jpeg",
@@ -841,8 +1143,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qzn",
    "image": "images/latest/9qzn.jpeg",
@@ -865,8 +1173,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qzm",
    "image": "images/latest/9qzm.jpeg",
@@ -889,8 +1203,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qy2",
    "image": "images/latest/9qy2.jpeg",
@@ -913,8 +1233,14 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Funded by BBSRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qy0",
    "image": "images/latest/9qy0.jpeg",
@@ -940,6 +1266,12 @@
     "UK-funded",
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Other private",
+     "country": "United Kingdom"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33gl",
    "image": "images/latest/33gl.jpeg",
    "resolution": 1.9,
@@ -964,6 +1296,12 @@
     "UK-funded",
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Other private",
+     "country": "United Kingdom"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33gk",
    "image": "images/latest/33gk.jpeg",
    "resolution": 1.9,
@@ -985,7 +1323,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome, MRC"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32qc",
    "image": "images/latest/32qc.jpeg",
@@ -1011,7 +1359,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32nh",
    "image": "images/latest/32nh.jpeg",
@@ -1039,6 +1397,12 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Spanish Ministry of Science, Innovation, and Universities",
+     "country": "Spain"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31bk",
    "image": "images/latest/31bk.jpeg",
    "resolution": 2.5,
@@ -1060,8 +1424,18 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded",
+    "Part-funded by Wellcome",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+     "country": "United States"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30hv",
    "image": "images/latest/30hv.jpeg",
@@ -1084,7 +1458,17 @@
    ],
    "released": "2026-11-25",
    "reasons": [
-    "UK-funded"
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29br",
    "image": "images/latest/29br.jpeg",
@@ -1166,8 +1550,22 @@
    ],
    "released": "2026-11-18",
    "reasons": [
-    "UK-funded",
+    "Part-funded by Diamond Light Source",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "European Union (EU)",
+     "country": "European Union"
+    },
+    {
+     "name": "Swiss National Science Foundation",
+     "country": "Switzerland"
+    },
+    {
+     "name": "Diamond Light Source",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9r2x",
    "image": "images/latest/9r2x.jpeg",
@@ -1192,6 +1590,16 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "European Commission",
+     "country": "European Union"
+    },
+    {
+     "name": "La Caixa Foundation",
+     "country": "Spain"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32ko",
    "image": "images/latest/32ko.jpeg",
    "resolution": 1.8,
@@ -1215,6 +1623,12 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": ""
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32di",
    "image": "images/latest/32di.jpeg",
    "resolution": 2.1,
@@ -1236,7 +1650,13 @@
    ],
    "released": "2026-11-18",
    "reasons": [
-    "UK-funded"
+    "Funded by BBSRC"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28ko",
    "image": "images/latest/28ko.jpeg",
@@ -1262,7 +1682,13 @@
    ],
    "released": "2026-11-18",
    "reasons": [
-    "UK-funded"
+    "Funded by BBSRC"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28kn",
    "image": "images/latest/28kn.jpeg",
@@ -1287,6 +1713,12 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": "United States"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9z5k",
    "image": "images/latest/9z5k.jpeg",
    "resolution": 1.56,
@@ -1310,6 +1742,12 @@
    "reasons": [
     "Data collected at Diamond"
    ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": "United States"
+    }
+   ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9z52",
    "image": "images/latest/9z52.jpeg",
    "resolution": 2.0,
@@ -1331,8 +1769,14 @@
    ],
    "released": "2026-11-11",
    "reasons": [
-    "UK-funded",
+    "Funded by King's College London",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "King's College London",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3w",
    "image": "images/latest/9t3w.jpeg",
@@ -1355,8 +1799,14 @@
    ],
    "released": "2026-11-11",
    "reasons": [
-    "UK-funded",
+    "Funded by King's College London",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "King's College London",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3v",
    "image": "images/latest/9t3v.jpeg",
@@ -1379,8 +1829,14 @@
    ],
    "released": "2026-11-11",
    "reasons": [
-    "UK-funded",
+    "Funded by King's College London",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "King's College London",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3u",
    "image": "images/latest/9t3u.jpeg",
@@ -1403,8 +1859,22 @@
    ],
    "released": "2026-11-11",
    "reasons": [
-    "UK-funded",
+    "Part-funded by MRC",
     "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "European Union (EU)",
+     "country": "European Union"
+    },
+    {
+     "name": "National Authority for Scientific Research in Romania (ANCS)",
+     "country": "Romania"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3k",
    "image": "images/latest/9t3k.jpeg",
@@ -1427,15 +1897,21 @@
    ],
    "released": "2026-11-11",
    "reasons": [
-    "UK-funded"
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9rzw",
    "image": "images/latest/9rzw.jpeg",
    "resolution": 1.9,
    "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
+    "title": "Structural basis for N-glycopeptide preference in an infant-derived Bifidobacterium bifidum PNGaseA",
+    "journal": "Nat Commun",
+    "year": 2026,
     "doi": "10.1038/s41467-026-78972-1",
     "authors": "Bakshani, C.R. … Crouch, L.I."
    }

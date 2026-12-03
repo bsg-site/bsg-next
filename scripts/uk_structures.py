@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -39,6 +40,20 @@ SASBDB_SUMMARY = "https://www.sasbdb.org/rest-api/entry/summary/{code}/"
 UK_COUNTRIES = {"United Kingdom", "UK", "Great Britain", "England", "Scotland", "Wales", "Northern Ireland"}
 UK_SYNCHROTRONS = {"Diamond"}
 
+# Short names for UK funders on the feed cards (the card's tooltip keeps the full names).
+FUNDER_SHORT = {
+    "Wellcome Trust": "Wellcome",
+    "Medical Research Council (MRC, United Kingdom)": "MRC",
+    "Biotechnology and Biological Sciences Research Council (BBSRC)": "BBSRC",
+    "Engineering and Physical Sciences Research Council": "EPSRC",
+    "Engineering and Physical Sciences Research Council (EPSRC)": "EPSRC",
+    "Science and Technology Facilities Council (STFC)": "STFC",
+    "Natural Environment Research Council (NERC)": "NERC",
+    "UK Research and Innovation (UKRI)": "UKRI",
+    "Alzheimers Research UK (ARUK)": "Alzheimer's Research UK",
+}
+FUNDING_LINE_MAX = 34  # characters: about one line of small text on a home page card
+
 METHODS = {
     "X-RAY DIFFRACTION": ("X-ray crystallography", "crystallography"),
     "ELECTRON MICROSCOPY": ("Cryo-EM", "cryo-em"),
@@ -57,7 +72,7 @@ query($ids: [String!]!) {
     rcsb_entry_info { resolution_combined }
     rcsb_accession_info { initial_release_date }
     rcsb_primary_citation { title journal_abbrev year pdbx_database_id_DOI rcsb_authors }
-    pdbx_audit_support { country }
+    pdbx_audit_support { funding_organization country }
     rcsb_entry_container_identifiers { emdb_ids }
     diffrn_source { pdbx_synchrotron_site }
   }
@@ -87,6 +102,40 @@ def short_authors(names: list[str]) -> str:
     if len(names) == 1:
         return names[0]
     return f"{names[0]} … {names[-1]}"
+
+
+def funder_short(name: str) -> str | None:
+    """A short name for a funder, or None for generic ones such as "Other private"."""
+    name = (name or "").strip()
+    if not name or name.startswith("Other ") or name == "Not funded":
+        return None
+    if name in FUNDER_SHORT:
+        return FUNDER_SHORT[name]
+    name = name.removeprefix("The ")
+    m = re.fullmatch(r"(.*?)\s*\(([A-Z][A-Za-z&-]{1,9})(?:,[^)]*)?\)", name)
+    if m:  # "Long Name (ACRONYM)": the acronym if the name is long, else the name
+        return m.group(2) if len(m.group(1)) > 30 else m.group(1)
+    return name
+
+
+def funding_reason(support: list[dict]) -> str | None:
+    """'Funded by Wellcome, MRC', or 'Part-funded by …' when funders from other countries
+    are named too; names that do not fit on one line are counted as '+N'. None if no UK funder."""
+    uk = [s.get("funding_organization") for s in support if s.get("country") in UK_COUNTRIES]
+    if not uk:
+        return None
+    part = any(s.get("country") and s.get("country") not in UK_COUNTRIES for s in support)
+    shorts = list(dict.fromkeys(n for n in map(funder_short, uk) if n))
+    if not shorts:
+        return "Part-funded from the UK" if part else "UK-funded"
+    verb = "Part-funded by" if part else "Funded by"
+    shown = shorts[:1]
+    for name in shorts[1:]:  # add each further name that still fits, in the order given
+        left = len(shorts) - len(shown) - 1
+        if len(f"{verb} {', '.join(shown + [name])}{f' +{left}' if left else ''}") <= FUNDING_LINE_MAX:
+            shown.append(name)
+    more = len(shorts) - len(shown)
+    return f"{verb} {', '.join(shown)}{f' +{more}' if more else ''}"
 
 
 # ------------------------------------------------------------------ PDB
@@ -128,11 +177,12 @@ def pdb_entry(e: dict) -> dict:
     label, tech = METHODS.get(methods[0] if methods else "", (methods[0].title() if methods else "", "other"))
     res = ((e.get("rcsb_entry_info") or {}).get("resolution_combined") or [None])[0]
     cit = e.get("rcsb_primary_citation") or {}
-    countries = {s.get("country") for s in (e.get("pdbx_audit_support") or [])}
+    support = e.get("pdbx_audit_support") or []
     sites = {s.get("pdbx_synchrotron_site") for s in (e.get("diffrn_source") or [])}
     reasons = []
-    if countries & UK_COUNTRIES:
-        reasons.append("UK-funded")
+    funded = funding_reason(support)
+    if funded:
+        reasons.append(funded)
     for site in sorted(sites & UK_SYNCHROTRONS):
         reasons.append(f"Data collected at {site}")
     pid = e["rcsb_id"]
@@ -144,6 +194,9 @@ def pdb_entry(e: dict) -> dict:
         "techniques": [tech],
         "released": (e.get("rcsb_accession_info") or {}).get("initial_release_date", "")[:10],
         "reasons": reasons,
+        # Every funder the depositors named, for the card's tooltip.
+        "funders": [{"name": n, "country": c} for n, c in dict.fromkeys(
+            ((s.get("funding_organization") or "").strip(), s.get("country") or "") for s in support) if n],
         "url": f"https://www.ebi.ac.uk/pdbe/entry/pdb/{pid.lower()}",
         "image": f"images/latest/{pid.lower()}.jpeg",
     }

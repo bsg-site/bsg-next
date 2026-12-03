@@ -9,6 +9,13 @@
   <div class="flex flex-1 flex-col p-4">
     <p class="text-xs font-semibold tracking-wide text-accent-600 uppercase dark:text-accent-400">{{ .db }} {{ .id }} · {{ .method }}{{ with .resolution }} · {{ . }} Å{{ end }}</p>
     <p class="mt-1 line-clamp-3 text-sm font-semibold text-slate-900 group-hover:text-brand-700 dark:text-white dark:group-hover:text-brand-300">{{ .title }}</p>
-    <p class="mt-auto pt-3 text-xs text-slate-500 dark:text-slate-400">Released {{ time.AsTime .released | time.Format "2 Jan 2006" }}{{ with .reasons }} · {{ delimit . ", " }}{{ end }}</p>
+    {{- /* Release date, then why the entry is listed, one line each (cut short rather than wrapped);
+      the full list of funders named in the PDB entry shows on hover. */}}
+    {{- $tip := "" }}
+    {{- with .funders }}{{ $names := slice }}{{ range . }}{{ $names = $names | append (cond (and .country (not (in .name .country))) (printf "%s, %s" .name .country) .name) }}{{ end }}{{ $tip = printf "Funders named in the PDB entry: %s" (delimit $names "; ") }}{{ end }}
+    <div class="mt-auto pt-3 text-xs text-slate-500 dark:text-slate-400"{{ with $tip }} title="{{ . }}"{{ end }}>
+      <p>Released {{ time.AsTime .released | time.Format "2 Jan 2006" }}</p>
+      {{- range .reasons }}<p class="truncate">{{ . }}</p>{{ end }}
+    </div>
   </div>
 </a>
