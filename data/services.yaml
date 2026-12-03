@@ -8,6 +8,7 @@
 # Cambridge checked in a browser). Imperial X-ray and EM, and John Innes Centre structural biology and biophysics, added 27 Nov 2026 (no public prices; ask each facility).
 # Imperial X-ray facility rechecked 1 Dec 2026 in a browser: bioSAXS support added (no in-house SAXS instrument named; measurements at a synchrotron, with Diamond B21 given as an example).
 # 3 Dec 2026: added Diamond B24 (industry page) and Manchester mass spectrometry and separations (moved from Resources: Facilities, which now lists peer-reviewed access).
+# Imperial EM Centre: link and description updated 3 Dec 2026 from its new page (old URL 404s), at the facility's request.
 # Evotec: Abingdon (Milton Park) is closing in Evotec's 2026-27 restructuring;
 # UK protein production and crystallography moved to Alderley Park (not yet on
 # Evotec's own pages in Nov 2026). Recheck in spring 2027.
@@ -109,8 +110,8 @@ groups:
     techniques: [crystallography, saxs, biophysics]
   - name: Electron Microscopy Centre, Imperial College London
     place: London (South Kensington)
-    url: https://www.imperial.ac.uk/a-z-research/electron-microscopy/microscopes/
-    description: Cryo-EM single-particle analysis, cryo-electron tomography and microED on a Glacios with Falcon 4 detector and energy filter, plus negative stain and grid preparation. Training, consultancy and service for internal, national and international users; contact the centre about access and prices.
+    url: https://www.imperial.ac.uk/electron-microscopy-centre/
+    description: Cryo-electron tomography (cryo-ET), single-particle cryo-EM and microED on a 200 kV Glacios with Falcon 4 detector and phase plate, plus negative stain, grid preparation and cryo screening, and help with data collection at eBIC. Training, consultancy and service for internal, national and international users; contact the centre about access and prices.
     techniques: [cryo-em, imaging]
   - name: Structural Biology Platform, John Innes Centre
     place: Norwich
