@@ -405,13 +405,14 @@ events:
 - title: Lorne Conference on Protein Structure and Function 2027
   organiser: Lorne Proteins
   url: https://www.lorneproteins.org/
-  when: February 2027
-  location: Lorne, Australia
+  start: '2027-02-07'
+  end: '2027-02-11'
+  location: Mantra Hotel, Lorne, Australia
   techniques:
   - crystallography
   - cryo-em
   - biophysics
-  description: Long-running international conference on protein structure and function.
+  description: The 52nd Lorne Conference, a long-running international conference on protein structure and function.
 - title: Wellcome-MRC Cryo-EM in Structural Biology 2027
   organiser: eBIC (Diamond Light Source) with the Astbury Biostructure Laboratory, Leeds
   url: https://www.diamond.ac.uk/Instruments/Biological-Cryo-Imaging/eBIC/Training/Courses-and-workshops/2027-EventsCW/Cryo-EM-in-Structural-Biology-2027.html
