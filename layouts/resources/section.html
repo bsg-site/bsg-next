@@ -31,7 +31,7 @@
         <h2 class="text-2xl font-semibold">{{ .title }}</h2>
         <a href="#jump" class="shrink-0 text-sm font-medium text-slate-500 hover:text-brand-700 hover:underline dark:text-slate-400 dark:hover:text-brand-300">↑ All sections</a>
       </div>
-      {{- with .intro }}<p class="mt-2 max-w-3xl text-slate-600 dark:text-slate-400">{{ . }}</p>{{ end }}
+      {{- with .intro }}<p class="mt-2 max-w-3xl text-slate-600 dark:text-slate-400 [&_a]:font-medium [&_a]:text-brand-700 [&_a]:hover:underline dark:[&_a]:text-brand-300 [&_strong]:font-semibold [&_strong]:text-slate-800 dark:[&_strong]:text-slate-200">{{ . | markdownify }}</p>{{ end }}
       {{- range .sections }}
       <div data-filter-group class="mt-8">
         {{- with .title }}<h3 class="text-sm font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">{{ . }}</h3>{{ end }}
@@ -40,6 +40,16 @@
           <li data-tech="{{ delimit (.techniques | default slice) " " }}">
             <a href="{{ .url }}" class="font-medium text-slate-900 hover:text-brand-700 hover:underline dark:text-white dark:hover:text-brand-300" rel="noopener">{{ .name }}</a>
             {{- with .description }}<p class="text-sm text-slate-600 dark:text-slate-400">{{ . }}</p>{{ end }}
+            {{- with .access }}
+            <ul class="mt-1 flex flex-wrap gap-1.5" aria-label="Access">
+              {{- range . }}
+              {{- if eq . "peer-review" }}<li class="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-medium text-brand-800 ring-1 ring-brand-200 ring-inset dark:bg-brand-950 dark:text-brand-200 dark:ring-brand-800">Peer review</li>
+              {{- else if eq . "paid" }}<li><a href="{{ with site.GetPage "/resources/services" }}{{ .RelPermalink }}{{ end }}" title="Also available as a paid service: see Structural biology services in the UK" class="block rounded-full bg-accent-50 px-2 py-0.5 text-xs font-medium text-accent-800 ring-1 ring-accent-200 ring-inset hover:bg-accent-200 dark:bg-accent-950 dark:text-accent-200 dark:ring-accent-800 dark:hover:bg-accent-800">Paid</a></li>
+              {{- else if eq . "collaboration" }}<li class="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700 ring-1 ring-slate-200 ring-inset dark:bg-slate-800 dark:text-slate-200 dark:ring-slate-700">Collaboration</li>
+              {{- end }}
+              {{- end }}
+            </ul>
+            {{- end }}
           </li>
           {{- end }}
         </ul>

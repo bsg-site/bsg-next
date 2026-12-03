@@ -7,6 +7,7 @@
 # Checked on each provider's own website: 27 Nov 2026 (Charles River and
 # Cambridge checked in a browser). Imperial X-ray and EM, and John Innes Centre structural biology and biophysics, added 27 Nov 2026 (no public prices; ask each facility).
 # Imperial X-ray facility rechecked 1 Dec 2026 in a browser: bioSAXS support added (no in-house SAXS instrument named; measurements at a synchrotron, with Diamond B21 given as an example).
+# 3 Dec 2026: added Diamond B24 (industry page) and Manchester mass spectrometry and separations (moved from Resources: Facilities, which now lists peer-reviewed access).
 # Evotec: Abingdon (Milton Park) is closing in Evotec's 2026-27 restructuring;
 # UK protein production and crystallography moved to Alderley Park (not yet on
 # Evotec's own pages in Nov 2026). Recheck in spring 2027.
@@ -66,6 +67,11 @@ groups:
     url: https://www.diamond.ac.uk/industry/Techniques-Available/Integrated-Structural-Biology/bioSAXS-protein-SAXS/bioSAXS-Services.html
     description: Solution scattering of proteins and complexes for size, shape and flexibility.
     techniques: [saxs]
+  - name: Diamond Light Source, cryo soft X-ray tomography (B24)
+    place: Harwell, Oxfordshire
+    url: https://www.diamond.ac.uk/industry/Techniques-Available/Integrated-Structural-Biology/Cryo-soft-X-ray-Tomography-SXT/cryo-SXT-on-B24.html
+    description: 3D imaging of whole frozen cells by cryo soft X-ray tomography, with correlative cryo fluorescence microscopy, through Diamond's Industrial Liaison team.
+    techniques: [imaging]
   - name: National Physical Laboratory (NPL), cryo-EM
     place: Teddington
     url: https://www.npl.co.uk/products-services/drug-discovery/cryoem
@@ -84,7 +90,7 @@ groups:
 
 - id: universities
   title: University facilities
-  intro: Often flexible and cost-effective for single experiments or step-by-step projects; capacity varies, so contact them early.
+  intro: Often flexible and cost-effective for single experiments or step-by-step projects. Other universities often pay the internal academic rate, companies a commercial rate. Capacity varies, so contact them early.
   providers:
   - name: Manchester Protein Structure Facility
     place: Manchester
@@ -140,6 +146,11 @@ groups:
     place: Leeds
     url: https://biologicalsciences.leeds.ac.uk/facilities/doc/mass-spectrometry
     description: Native MS, hydrogen–deuterium exchange and crosslinking, as fee-for-service or collaboration, for academia and industry.
+    techniques: [mass-spec]
+  - name: Mass Spectrometry and Separations Facility, Manchester
+    place: Manchester
+    url: https://www.scieng.manchester.ac.uk/tomorrowlabs/mass-spectrometry-and-separations-facility/
+    description: Mass spectrometry and separations across the Manchester Institute of Biotechnology and Chemistry, including the Michael Barber Centre for Collaborative Mass Spectrometry; service-led analysis or collaborative projects, for academic and industrial users.
     techniques: [mass-spec]
   - name: Biomolecular Analysis Core Facility, Manchester
     place: Manchester

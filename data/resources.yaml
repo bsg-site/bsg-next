@@ -1,6 +1,12 @@
 # Resources page: links grouped into groups > sections > links.
 # Each link: name, url, optional description, optional techniques (ids from
-# data/techniques.yaml; links without techniques show under every filter).
+# data/techniques.yaml; links without techniques show under every filter),
+# optional access (Facilities only): peer-review, paid, collaboration.
+# Access labels checked on providers' sites 3 Dec 2026. St Andrews BSRC left
+# unlabelled: its page says nothing about outside users or charges.
+# Paid-only facilities live on the services page (data/services.yaml), not here
+# (moved 3 Dec 2026: Manchester mass spectrometry and Biomolecular Analysis;
+# UCL/Birkbeck BiophysX dropped, as it serves London groups only).
 # Carried over from the old "Useful links" page and broadened by technique.
 # Notes: Diamond pages block automated link checks, so the eBIC and B21 URLs
 # should be checked by hand. Removed as dead (Sep 2026): BMSC Washington
@@ -8,12 +14,13 @@
 # Also unverifiable by script (they block bots): FindAPhD, JISCMail (CCP4BB), AstraZeneca, Charles River, UCL, RSC, IoP, IUCr (bot-blocked; checked by hand).
 groups:
 - id: facilities
-  title: Facilities
-  intro: Where to collect data. Most offer peer-reviewed access for academic users.
+  title: 'Facilities: peer-reviewed access'
+  intro: 'Apply with a proposal to run your own experiments (on site, remotely or by mail-in), with help from facility staff. Access is usually free at the point of use for research you publish. Facilities marked **Paid** also sell time, for example for confidential industry work. To have the work done for you, by companies or university facilities, see [Structural biology services in the UK](/resources/services/).'
   sections:
   - title: UK facilities
     links:
     - name: Diamond Light Source
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk
       description: 'The UK''s synchrotron: macromolecular crystallography, SAXS, imaging and cryo-EM.'
       techniques:
@@ -22,17 +29,20 @@ groups:
       - imaging
       - cryo-em
     - name: Macromolecular crystallography beamlines, Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Mx.html
       techniques:
       - crystallography
       description: Seven macromolecular crystallography beamlines covering room temperature to cryo, low to high energy (tunable and fixed), fully unattended high-throughput to hands-on specialist experiments, and beams from large to micro- and nanofocus.
     - name: XChem fragment screening, Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Mx/Fragment-Screening.html
       techniques:
       - crystallography
       - drug-design
       description: 'Crystallographic fragment screening: soaking, harvesting, data collection and analysis of up to 1000 compounds in a week.'
     - name: Membrane Protein Laboratory (MPL), Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Mx/MPL.html
       techniques:
       - crystallography
@@ -41,39 +51,46 @@ groups:
       description: 'Research and training facility for membrane protein structures at the Research Complex at Harwell: high-throughput cloning, expression and purification, sample preparation for integrative
         structural biology. Open to users worldwide; an Instruct-ERIC centre.'
     - name: B23 circular dichroism beamline, Diamond
+      access: [peer-review]
       url: https://www.diamond.ac.uk/Instruments/Soft-Condensed-Matter/B23.html
       techniques:
       - biophysics
       description: Synchrotron CD for protein folding, secondary structure and interactions.
     - name: B24 cryo soft X-ray tomography, Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Biological-Cryo-Imaging/B24.html
       techniques:
       - imaging
       description: 3D imaging of whole frozen cells (25–40 nm), with correlative cryo light microscopy.
     - name: eBIC, the Electron Bio-Imaging Centre at Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Biological-Cryo-Imaging/eBIC.html
       description: National facility for cryo-EM and cryo-electron tomography.
       techniques:
       - cryo-em
       - imaging
     - name: B21 bio-SAXS beamline, Diamond
+      access: [peer-review, paid]
       url: https://www.diamond.ac.uk/Instruments/Soft-Condensed-Matter/small-angle/B21.html
       description: Solution scattering, including size-exclusion chromatography SAXS.
       techniques: &id005
       - saxs
     - name: ISIS Neutron and Muon Source
+      access: [peer-review, paid]
       url: https://www.isis.stfc.ac.uk/
-      description: Neutron scattering, including small-angle neutron scattering.
+      description: Neutron scattering, including small-angle neutron scattering. Free if you publish the results; confidential work is charged.
       techniques:
       - saxs
       - other
     - name: Rosalind Franklin Institute
+      access: [collaboration]
       url: https://www.rfi.ac.uk/
       description: New imaging and structural biology technologies.
       techniques:
       - imaging
       - cryo-em
     - name: Instruct-ERIC
+      access: [peer-review, paid]
       url: https://instruct-eric.org/
       description: European research infrastructure for structural biology, with funded access to facilities across Europe.
       techniques:
@@ -84,42 +101,32 @@ groups:
   - title: UK structural mass spectrometry
     links:
     - name: Kavli Institute for NanoScience Discovery, Oxford
+      access: [peer-review]
       url: https://kavlinano.ox.ac.uk/
-      description: Native mass spectrometry of membrane proteins and complexes (Robinson group and others).
+      description: Native mass spectrometry of membrane proteins and complexes (Robinson group and others). Funded access through Instruct-ERIC (Oxford Mass Spectrometry Centre).
       techniques: &id001
       - mass-spec
     - name: Biomolecular Mass Spectrometry Facility, Leeds (Astbury Centre)
+      access: [peer-review, paid]
       url: https://biologicalsciences.leeds.ac.uk/facilities/doc/mass-spectrometry
-      description: Native MS, ion mobility, hydrogen–deuterium exchange and crosslinking.
-      techniques: *id001
-    - name: Mass spectrometry and separations facility, Manchester
-      url: https://research.manchester.ac.uk/en/equipments/a-core-facility-for-mass-spectrometry-and-separations/
-      description: Includes the Michael Barber Centre for Collaborative Mass Spectrometry (Manchester Institute of Biotechnology).
+      description: Native MS, ion mobility, hydrogen–deuterium exchange and crosslinking. Through Instruct-ERIC, or fee-for-service.
       techniques: *id001
   - title: UK NMR
     links:
     - name: Connect NMR UK
+      access: [peer-review, paid]
       url: https://www.connectnmruk.ac.uk/
       description: Network of UK NMR facilities, including access to high-field instruments.
       techniques:
       - nmr
   - title: UK biophysical characterisation
     links:
-    - name: Biomolecular Analysis Core Facility, Manchester
-      url: https://www.bmh.manchester.ac.uk/research/platforms/biomolecular-analysis/
+    - name: 'Research Complex at Harwell: biophysical instruments'
+      access: [peer-review, paid]
+      url: https://www.rc-harwell.ac.uk/biophysical-instruments/
       techniques: &id002
       - biophysics
-      description: SPR, MST and ITC for interactions; light scattering and analytical ultracentrifugation for mass and oligomerisation.
-    - name: ISMB Protein Crystallography and Biophysics Centre (BiophysX), UCL/Birkbeck
-      url: https://www.ucl.ac.uk/biosciences/research/research-facilities/ismb-protein-crystallography-and-biophysics-centre-biophysx
-      techniques:
-      - biophysics
-      - crystallography
-      description: ITC, DSC and analytical ultracentrifugation.
-    - name: 'Research Complex at Harwell: biophysical instruments'
-      url: https://www.rc-harwell.ac.uk/biophysical-instruments/
-      techniques: *id002
-      description: AUC, SPR, ITC and more, on the Harwell campus.
+      description: AUC, SPR, ITC and more, on the Harwell campus; an Instruct-ERIC platform, also open to commercial users.
     - name: BSRC facilities, St Andrews
       url: https://bsrc.st-andrews.ac.uk/facilities/
       techniques: *id002
@@ -127,6 +134,7 @@ groups:
   - title: European facilities
     links:
     - name: ESRF
+      access: [peer-review, paid]
       url: http://www.esrf.fr
       description: European Synchrotron Radiation Facility, Grenoble.
       techniques:
@@ -134,38 +142,45 @@ groups:
       - saxs
       - cryo-em
     - name: EMBL Hamburg
+      access: [peer-review, paid]
       url: http://www.embl-hamburg.de
       description: Beamlines at PETRA III, including bio-SAXS.
       techniques:
       - crystallography
       - saxs
     - name: ILL
+      access: [peer-review, paid]
       url: http://www.ill.fr
       description: Institut Laue-Langevin, neutron source, Grenoble.
       techniques:
       - other
     - name: ILL Deuteration Laboratory (D-Lab)
+      access: [peer-review]
       url: https://www.ill.eu/users/support-labs-infrastructure/deuteration-laboratory/
       techniques:
       - other
     - name: Elettra
+      access: [peer-review, paid]
       url: http://www.elettra.trieste.it/
       description: Synchrotron, Trieste.
       techniques: &id003
       - crystallography
     - name: MAX IV
+      access: [peer-review, paid]
       url: https://www.maxiv.lu.se/
       description: Synchrotron, Lund.
       techniques:
       - crystallography
       - saxs
     - name: SOLEIL
+      access: [peer-review, paid]
       url: https://www.synchrotron-soleil.fr/en
       description: Synchrotron, Paris-Saclay.
       techniques:
       - crystallography
       - saxs
     - name: Swiss Light Source (PSI)
+      access: [peer-review, paid]
       url: https://www.psi.ch/en
       description: Synchrotron at the Paul Scherrer Institute.
       techniques: *id003

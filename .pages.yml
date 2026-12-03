@@ -595,3 +595,4 @@ content:
                       - { name: url, label: URL, type: string, required: true }
                       - { name: description, label: Description, type: string }
                       - { name: techniques, component: techniques }
+                      - { name: access, label: Access (Facilities only), type: select, options: { multiple: true, values: [ { value: peer-review, label: Peer review }, { value: paid, label: Paid }, { value: collaboration, label: Collaboration } ] }, description: 'How users get in. Peer review = proposal, free at the point of use; Paid = charged (industry or service). Both if true. Leave empty for directories and networks.' }

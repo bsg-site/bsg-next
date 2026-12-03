@@ -43,11 +43,15 @@
   --color-brand-900: var(--color-teal-900);
   --color-brand-950: var(--color-teal-950);
 
+  --color-accent-50: var(--color-violet-50);
+  --color-accent-200: var(--color-violet-200);
   --color-accent-300: var(--color-violet-300);
   --color-accent-400: var(--color-violet-400);
   --color-accent-500: var(--color-violet-500);
   --color-accent-600: var(--color-violet-600);
   --color-accent-700: var(--color-violet-700);
+  --color-accent-800: var(--color-violet-800);
+  --color-accent-950: var(--color-violet-950);
 }
 
 @layer base {
