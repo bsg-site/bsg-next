@@ -12,3 +12,5 @@ The BSG is a special interest group of the British Crystallographic Association 
 Membership runs from January to December; if you join after 30 September, it covers the next year. Concessions are available for students, retired and unemployed members, and students can pay for four years at once.
 
 **What you get:** lower fees at BCA meetings, [Arnold Beevers Bursaries](https://www.crystallography.org.uk/prizes/bursaries) for students and postdocs, [Crystallography News](https://www.crystallography.org.uk/crystallography-news/) every quarter, and a vote in BSG committee and BCA council elections, with the chance to stand.
+
+> **Already a member?** Please [add your BCA membership to your ORCID record and LinkedIn profile](/about/show-your-membership/). It takes a few minutes, and each entry links back to the BSG.

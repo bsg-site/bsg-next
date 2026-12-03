@@ -1,0 +1,10 @@
+{{- /* Images in Markdown: lazy-loaded, framed, with width and height when the file is in static/ (no layout shift).
+  Files named *-2x.* (screenshots taken at double resolution) are shown at half their pixel size, so they stay sharp. */ -}}
+{{- $w := 0 }}{{ $h := 0 }}
+{{- if not (strings.HasPrefix .Destination "http") }}
+  {{- $file := printf "static/%s" (strings.TrimPrefix "/" .Destination) }}
+  {{- if fileExists $file }}{{ with images.Config $file }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}{{ end }}
+  {{- if strings.Contains (path.Base .Destination) "-2x." }}{{ $w = div $w 2 }}{{ $h = div $h 2 }}{{ end }}
+{{- end -}}
+<img src="{{ partial "fn/file-url.html" .Destination }}" alt="{{ .PlainText }}" loading="lazy"{{ with $w }} width="{{ . }}" height="{{ $h }}"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }} class="my-2 h-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700">
+{{- /* chomp */ -}}

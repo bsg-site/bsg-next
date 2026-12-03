@@ -1,0 +1,9 @@
+{{- /* Button that opens the reader's own LinkedIn "Add licence or certification" form, pre-filled.
+  Nothing is added unless they click Save on LinkedIn, and it only works when they are signed in.
+  organizationId 8131746 is the BCA LinkedIn Page, which shows the BCA logo on the entry.
+  name: the entry title; cert: the "Show credential" link (built into every saved entry, so never change it);
+  label: the button text; event: the GoatCounter click name. No issue date or expiry: readers add their own date.
+  Outputs only the link, so Markdown wraps it in a paragraph (also inside a list item). */ -}}
+{{- $url := printf "https://www.linkedin.com/profile/add?startTask=CERTIFICATION_NAME&name=%s&organizationId=8131746&certUrl=%s" (urlquery (.Get "name")) (urlquery (.Get "cert")) -}}
+<a href="{{ $url | safeURL }}" target="_blank" rel="noopener"{{ with .Get "event" }} data-goatcounter-click="{{ . }}"{{ end }} class="inline-block rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-white no-underline hover:bg-brand-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700 dark:bg-brand-500 dark:text-slate-950 dark:hover:bg-brand-400">{{ .Get "label" }}<span class="sr-only"> (opens LinkedIn in a new tab)</span></a>
+{{- /* chomp */ -}}

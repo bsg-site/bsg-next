@@ -50,6 +50,10 @@ Each data file has a comment block at the top describing its fields. `hugo new m
 
 Links inside Markdown can be written as site paths, e.g. `[Meetings](/meetings/)`; they are resolved to work wherever the site is hosted.
 
+Images inside Markdown are framed and lazy-loaded. A screenshot taken at double resolution and named `something-2x.webp` is shown at half its pixel size, so it stays sharp.
+
+`content/about/show-your-membership.md` uses the `linkedin-add` shortcode for its pre-filled LinkedIn "Add to profile" buttons. That makes it unsuitable for Pages CMS, so it is not in `.pages.yml`. The page address is saved in members' LinkedIn and ORCID entries, so do not rename or move it.
+
 ## Editing with Pages CMS
 
 Committee members edit the site in the browser at [app.pagescms.org](https://app.pagescms.org); no HTML or Markdown knowledge is needed. The forms are defined in `.pages.yml`.
