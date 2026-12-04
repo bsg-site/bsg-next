@@ -10,6 +10,7 @@
 # 3 Dec 2026: added Diamond B24 (industry page) and Manchester mass spectrometry and separations (moved from Resources: Facilities, which now lists peer-reviewed access).
 # University facilities are listed alphabetically by place (neutral order).
 # Imperial X-ray: rates for other universities as stated by the facility, 3 Dec 2026.
+# Cambridge Biochemistry Biophysics Facility added 4 Dec 2026 (access page: external academic/industrial users, service mode, quotes).
 # Imperial EM Centre: link and description updated 3 Dec 2026 from its new page (old URL 404s), at the facility's request.
 # Evotec: Abingdon (Milton Park) is closing in Evotec's 2026-27 restructuring;
 # UK protein production and crystallography moved to Alderley Park (not yet on
@@ -100,6 +101,11 @@ groups:
     url: https://www.bristol.ac.uk/gw4-electron-cryo-microscopy/
     description: Cryo-EM for academic and industrial researchers, from vitrified samples and screening to high-resolution data and processing.
     techniques: [cryo-em]
+  - name: Biophysics Facility, Department of Biochemistry, Cambridge
+    place: Cambridge
+    url: https://facilities.bioc.cam.ac.uk/biophysics/access
+    description: Open to external academic and industrial users, who run their own experiments with training or use service mode when staff time allows. SPR, ITC, BLI, mass photometry, AUC, SEC-MALS, CD, DLS and optical tweezers, plus service packages for thermal-shift and ligand-detected NMR screening and epitope binning. External users get a quote from the facility.
+    techniques: [biophysics, nmr]
   - name: Crystallographic X-ray Facility, Department of Biochemistry, Cambridge
     place: Cambridge
     url: https://facilities.bioc.cam.ac.uk/xray/Services
