@@ -40,7 +40,7 @@ courses:
   description: Courses and workshops on cryo-EM data processing and model building from the UK's collaborative computational project for cryo-EM.
 - title: EMBO Practical Courses and Workshops
   provider: EMBO
-  url: https://www.embo.org/funding/courses-workshops/
+  url: https://www.embo.org/conferences-training/courses-conferences/
   format: in-person
   level: intermediate
   techniques:
