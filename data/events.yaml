@@ -106,6 +106,14 @@ events:
   - cryo-em
   - mass-spec
   description: Live webinar at 15:00 UK time (16:00 CET) on new approaches to single-particle cryo-EM sample preparation still under development. Tim Esser (Thermo Fisher Scientific) on native soft-landing electrospray mass spectrometry for grid preparation, Claudio Alfieri (Institute of Cancer Research) on Cryo-tides, peptides that protect complexes and improve particle orientation, and Caleigh Azumaya (Genentech) on cryoSHIELDs, amphipathic peptides that counter the air-water interface. Register through the Thermo Fisher page.
+- title: 'Webinar: Determining metal redox states through spatially resolved anomalous dispersion refinement'
+  organiser: European Crystallographic Association (ECA)
+  url: https://ecanews.org/blog/2026/12/05/47th-eca-lunch-webinar/
+  start: '2026-12-10'
+  location: Online
+  techniques:
+  - crystallography
+  description: ECA lunch webinar at 12:00 UK time (13:00 CET), about an hour with questions. Frank Lennartz shows how diffraction data collected across a metal's absorption edge can assign oxidation states to individual metal atoms in proteins (SpReAD refinement), with best practice for data collection at MX beamlines and examples including iron-sulfur clusters. Free; register through the link on the ECA page.
 - title: 'Webinar: Biochemistry beyond academia, from small biotechs to big pharma'
   organiser: Biochemical Society
   url: https://www.biochemistry.org/events-and-training/events-calendar/biochemistry-beyond-academia-from-small-biotechs-to-big-pharma/
@@ -141,7 +149,7 @@ events:
   techniques:
   - drug-design
   - nmr
-  description: CCPBioSim industry talk, 14:00–15:30 UK time, on Zoom. Markus Schade and colleagues (AstraZeneca) show how an NMR method that classifies hydrogen-bond donors guided the design of orally available PROTACs, including the clinical androgen receptor degrader AZD9750. Free; the registration link is still to be posted on the CCPBioSim page.
+  description: CCPBioSim industry talk, 14:00–15:30 UK time, on Zoom. Markus Schade and colleagues (AstraZeneca) show how an NMR method that classifies hydrogen-bond donors guided the design of orally available PROTACs, including the clinical androgen receptor degrader AZD9750. Free; register through the Zoom link on the CCPBioSim page.
 - title: Advances in Fragment Screening & Structure-Based Drug Discovery
   organiser: EMBL, ESRF and Instruct-ERIC (Fragment-Screen project)
   url: https://instruct-eric.org/events/advances-in-fragment-screening--structure-based-drug-discovery-january-28th-and-29th-2027/
@@ -354,7 +362,7 @@ events:
   location: Prague, Czech Republic
   techniques:
   - crystallography
-  description: The European crystallography meeting, covering structural biology among all areas of crystallography. Free pre-registration is available on the meeting website; abstracts and paid registration open in November 2026. Key deadlines are very early-bird registration in January 2027, bursary applications by 31 March 2027, abstracts for talks by 15 April, early-bird registration by 31 May and poster abstracts by 15 June (see the meeting's deadlines page).
+  description: The European crystallography meeting, covering structural biology among all areas of crystallography. Free pre-registration is available on the meeting website; the call for abstracts and paid registration (with very early-bird rates) open in January 2027. Key deadlines are bursary applications by 31 March 2027, abstracts for talks by 15 April, early-bird registration by 31 May and poster abstracts by 15 June (see the meeting's deadlines page).
 - title: SAS2027, International Small-Angle Scattering Conference
   organiser: SAS2027 Organising Committee
   url: https://www.sas2027.se/home
@@ -401,7 +409,7 @@ events:
   techniques:
   - crystallography
   - cryo-em
-  description: CCP4's annual study weekend, this year on time-resolved crystallography, metalloproteins, serial data processing and refinement. In person or online (free online), with the Diamond MX User Meeting on 6 January and a student poster session that evening. Registration is open. In-person registration closes on 6 December 2026 (or earlier if places sell out), online registration on 8 January 2027. The early bird period, with its student bursaries, has ended.
+  description: CCP4's annual study weekend, this year on time-resolved crystallography, metalloproteins, serial data processing and refinement. In person or online (free online), with the Diamond MX User Meeting on 6 January and a student poster session that evening. In-person registration closed on 6 December 2026; free online registration is open until 8 January 2027.
 - title: Lorne Conference on Protein Structure and Function 2027
   organiser: Lorne Proteins
   url: https://www.lorneproteins.org/
@@ -445,4 +453,4 @@ events:
   - biophysics
   - imaging
   - modelling-ai
-  description: "The third biennial UK conference on biological physics, organised by the Physics of Life Network, the IOP Biological Physics Group, the British Biophysical Society and partners. Parallel sessions of interest to structural biologists include Protein Structure, Dynamics and Interactions (speakers include Briony Yorke and Alice Pyne), Imaging and Single Molecule Biology, and Biomolecular Assemblies and Condensates. Registration opens in November 2026. Oral abstracts by 13 December 2026, poster abstracts by 22 January 2027, early-bird registration by 19 February 2027, registration closes 12 March 2027."
+  description: "The third biennial UK conference on biological physics, organised by the Physics of Life Network, the IOP Biological Physics Group, the British Biophysical Society and partners. Parallel sessions of interest to structural biologists include Protein Structure, Dynamics and Interactions (speakers include Briony Yorke and Alice Pyne), Imaging and Single Molecule Biology, and Biomolecular Assemblies and Condensates. Registration is not open yet (register interest on the conference site). Oral abstracts by 13 December 2026, poster abstracts by 22 January 2027, early-bird registration by 19 February 2027, registration closes 12 March 2027."
