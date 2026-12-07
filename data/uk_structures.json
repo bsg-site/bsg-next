@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "entries": [
+  {
+   "id": "SASDYZ3",
+   "db": "SASBDB",
+   "title": "Cereblon-midi; 1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDYZ3/"
+  },
+  {
+   "id": "SASDYC4",
+   "db": "SASBDB",
+   "title": "1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione; CRBN-midi Q100A",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDYC4/"
+  },
+  {
+   "id": "SASDYB4",
+   "db": "SASBDB",
+   "title": "1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione; CRBN-midi L60A H378A",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDYB4/"
+  },
+  {
+   "id": "SASDYA4",
+   "db": "SASBDB",
+   "title": "1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione; CRBN-midi L60A",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDYA4/"
+  },
+  {
+   "id": "SASDY94",
+   "db": "SASBDB",
+   "title": "1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione; CRBN-midi H378N",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY94/"
+  },
+  {
+   "id": "SASDY84",
+   "db": "SASBDB",
+   "title": "1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione; CRBN-midi H378A",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY84/"
+  },
+  {
+   "id": "SASDY64",
+   "db": "SASBDB",
+   "title": "Cereblon-midi; 2-(4-(2,6-dioxopiperidin-3-yl)phenoxy)-N-methylacetamide",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY64/"
+  },
+  {
+   "id": "SASDY54",
+   "db": "SASBDB",
+   "title": "Cereblon-midi; 2-(5-chloro-1-(piperidin-4-yl)-1H-indol-4-yl)-2,5-diazaspiro[3.4]octan-6-one",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY54/"
+  },
+  {
+   "id": "SASDY44",
+   "db": "SASBDB",
+   "title": "Cereblon-midi; lenalidomide",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY44/"
+  },
+  {
+   "id": "SASDY34",
+   "db": "SASBDB",
+   "title": "Cereblon-midi; 7-(1-cyclohexyl-1H-benzo[d]imidazol-2-yl)-1H-pyrido[2,3-b][1,4]oxazin-2(3H)-one",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY34/"
+  },
+  {
+   "id": "SASDY24",
+   "db": "SASBDB",
+   "title": "Cereblon-midi",
+   "method": "Bio-SAXS",
+   "techniques": [
+    "saxs"
+   ],
+   "released": "2026-12-08",
+   "reasons": [
+    "Measured at Diamond Light Source B21"
+   ],
+   "url": "https://www.sasbdb.org/data/SASDY24/"
+  },
   {
    "id": "9U0D",
    "db": "PDB",
@@ -1576,344 +1730,6 @@
     "year": null,
     "doi": "",
     "authors": "Lampolska, A. … Komarov, I.V."
-   }
-  },
-  {
-   "id": "32KO",
-   "db": "PDB",
-   "title": "anti human Siglec 9 Fab",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "European Commission",
-     "country": "European Union"
-    },
-    {
-     "name": "La Caixa Foundation",
-     "country": "Spain"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32ko",
-   "image": "images/latest/32ko.jpeg",
-   "resolution": 1.8,
-   "paper": {
-    "title": "Sialic Acid Dependent Inhibition of T Cells via Siglec9 Limits Anti Tumor Immunity",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Bosh, A. … Palazon, A."
-   }
-  },
-  {
-   "id": "32DI",
-   "db": "PDB",
-   "title": "RAD52 N-terminal domain in complex with fragment Z369737780",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Not funded",
-     "country": ""
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32di",
-   "image": "images/latest/32di.jpeg",
-   "resolution": 2.1,
-   "paper": {
-    "title": "Integrating Fragment Screening and Covalent Chemistry to Drug DNA-Binding Proteins: RAD52 as a Case Study",
-    "journal": "J.Am.Chem.Soc.",
-    "year": 2026,
-    "doi": "10.1021/jacs.6c16278",
-    "authors": "Bocquet, N. … Lucking, U."
-   }
-  },
-  {
-   "id": "28KO",
-   "db": "PDB",
-   "title": "Cryo-EM structure of B. bacteriovorus Bd1152 2C mutant (I112C, L238C) residues 155-276",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Funded by BBSRC"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28ko",
-   "image": "images/latest/28ko.jpeg",
-   "resolution": 3.4,
-   "emdb": [
-    "EMD-56579"
-   ],
-   "paper": {
-    "title": "Dynamic ring rearrangements underlie transport by MCE proteins",
-    "journal": "Structure",
-    "year": 2026,
-    "doi": "10.1016/j.str.2026.10.005",
-    "authors": "Ratkeviciute, G. … Knowles, T.J."
-   }
-  },
-  {
-   "id": "28KN",
-   "db": "PDB",
-   "title": "X-ray structure of the B. bacteriovorus Bd1152 2C2A mutant (I112C, L238C, L228A, F229A).",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Funded by BBSRC"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28kn",
-   "image": "images/latest/28kn.jpeg",
-   "resolution": 2.63,
-   "paper": {
-    "title": "Dynamic ring rearrangements underlie transport by MCE proteins",
-    "journal": "Structure",
-    "year": 2026,
-    "doi": "10.1016/j.str.2026.10.005",
-    "authors": "Ratkeviciute, G. … Knowles, T.J."
-   }
-  },
-  {
-   "id": "9Z5K",
-   "db": "PDB",
-   "title": "Crystal structure of UFC1 at pH 5.5",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Not funded",
-     "country": "United States"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9z5k",
-   "image": "images/latest/9z5k.jpeg",
-   "resolution": 1.56,
-   "paper": {
-    "title": "Discovery and Characterization of a Novel Ligand-Binding Site in UFC1 Using Sulfa- and Sulfonate-Based Compounds",
-    "journal": "Biochemistry",
-    "year": 2026,
-    "doi": "10.1021/acs.biochem.5c00701",
-    "authors": "Mulligan, D. … Mahon, B.P."
-   }
-  },
-  {
-   "id": "9Z52",
-   "db": "PDB",
-   "title": "Crystal structure of UFC1 in complex with N-cyclohexyl-2-hydroxyl-3-aminopropanesulfonic acid (CAPS)",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Not funded",
-     "country": "United States"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9z52",
-   "image": "images/latest/9z52.jpeg",
-   "resolution": 2.0,
-   "paper": {
-    "title": "Discovery and Characterization of a Novel Ligand-Binding Site in UFC1 Using Sulfa- and Sulfonate-Based Compounds",
-    "journal": "Biochemistry",
-    "year": 2026,
-    "doi": "10.1021/acs.biochem.5c00701",
-    "authors": "Mulligan, D. … Mahon, B.P."
-   }
-  },
-  {
-   "id": "9T3W",
-   "db": "PDB",
-   "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with a benzoic acid inhibitor",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Funded by King's College London",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "King's College London",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3w",
-   "image": "images/latest/9t3w.jpeg",
-   "resolution": 2.3,
-   "paper": {
-    "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with a benzoic acid inhibitor",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Qiu, Q. … Conte, M.R."
-   }
-  },
-  {
-   "id": "9T3V",
-   "db": "PDB",
-   "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with an N-benzylpiperidine-based inhibitor",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Funded by King's College London",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "King's College London",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3v",
-   "image": "images/latest/9t3v.jpeg",
-   "resolution": 1.9,
-   "paper": {
-    "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with an N-benzylpiperidine-based inhibitor",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Qiu, Q. … Conte, M.R."
-   }
-  },
-  {
-   "id": "9T3U",
-   "db": "PDB",
-   "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with a TPPU-6-chlorotacrine hybrid",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Funded by King's College London",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "King's College London",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3u",
-   "image": "images/latest/9t3u.jpeg",
-   "resolution": 2.0,
-   "paper": {
-    "title": "Crystal structure of human soluble epoxide hydrolase C-terminal domain in complex with a TPPU-6-chlorotacrine hybrid",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Qiu, Q. … Conte, M.R."
-   }
-  },
-  {
-   "id": "9T3K",
-   "db": "PDB",
-   "title": "Crystal Structure of Phenylalanine Ammonia Lyase (PAL) from Petroselinum crispum bound to m-CF3 cinnamic acid",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Part-funded by MRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Union (EU)",
-     "country": "European Union"
-    },
-    {
-     "name": "National Authority for Scientific Research in Romania (ANCS)",
-     "country": "Romania"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t3k",
-   "image": "images/latest/9t3k.jpeg",
-   "resolution": 1.8,
-   "paper": {
-    "title": "Crystal Structure of Phenylalanine Ammonia Lyase (PAL) from Petroselinum crispum bound to m-CF3 cinnamic acid",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Lang, P.A. … Brem, J."
-   }
-  },
-  {
-   "id": "9RZW",
-   "db": "PDB",
-   "title": "Crystal structure of PNGase A from Bifidobacterium bifidum LMG13195",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-11",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9rzw",
-   "image": "images/latest/9rzw.jpeg",
-   "resolution": 1.9,
-   "paper": {
-    "title": "Structural basis for N-glycopeptide preference in an infant-derived Bifidobacterium bifidum PNGaseA",
-    "journal": "Nat Commun",
-    "year": 2026,
-    "doi": "10.1038/s41467-026-78972-1",
-    "authors": "Bakshani, C.R. … Crouch, L.I."
    }
   }
  ]
