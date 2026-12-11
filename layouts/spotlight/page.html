@@ -16,6 +16,15 @@
       {{- range $prize := hugo.Data.prizes }}{{ range $w := .winners }}{{ with $w.spotlight }}{{ if eq (path.Base (strings.TrimSuffix "/" .)) $slug }}
       <p class="mt-2 text-sm"><a href="{{ relref $ "/prizes" }}#{{ $prize.id }}" class="font-medium text-brand-700 hover:underline dark:text-brand-300">{{ $prize.name }} {{ $w.year }} <span aria-hidden="true">→</span></a></p>
       {{- end }}{{ end }}{{ end }}{{ end }}
+      {{- /* Talks at BSG meetings: found automatically from programmes that use the spotlight-link shortcode for this person,
+           plus any meeting pages listed in the optional "meetings" field (for programmes that are only PDFs). */}}
+      {{- $needle := printf `spotlight-link "%s"` $slug }}
+      {{- $talks := slice }}
+      {{- range where site.RegularPages "Section" "meetings" }}{{ if strings.Contains .RawContent $needle }}{{ $talks = $talks | append . }}{{ end }}{{ end }}
+      {{- range .Params.meetings }}{{ with site.GetPage . }}{{ $talks = $talks | append . }}{{ end }}{{ end }}
+      {{- range ($talks | uniq) }}
+      <p class="mt-2 text-sm"><a href="{{ .RelPermalink }}" class="font-medium text-brand-700 hover:underline dark:text-brand-300">Talk at {{ .Title }} <span aria-hidden="true">→</span></a></p>
+      {{- end }}
     </div>
   </div>
   {{- with .Params.image }}
