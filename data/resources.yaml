@@ -748,6 +748,11 @@ groups:
       techniques:
       - crystallography
       - drug-design
+    - name: Cortex Organics (Oxford)
+      url: https://cortexorganics.com/our-services/
+      description: Contract chemistry, including custom synthesis of small molecules, stable-isotope labelled compounds and bespoke reagents; an Oxford chemistry spin-out at Begbroke Science Park.
+      techniques:
+      - drug-design
     - name: Domainex (Cambridge)
       url: https://www.domainex.co.uk/
       description: Protein production, crystallography and medicinal chemistry services.
@@ -779,9 +784,6 @@ groups:
     - name: Calibre Scientific UK (Rotherham)
       url: https://uk.calibrescientific.com/en
       description: Protein science products from brands including Molecular Dimensions, Anatrace detergents and Protein Ark; its BioServUK services are listed under Contract research and protein production.
-    - name: Cortex Organics (Oxford)
-      url: https://cortexorganics.com/our-services/
-      description: Custom synthesis of small molecules, stable-isotope labelled compounds and bespoke reagents; an Oxford chemistry spin-out at Begbroke Science Park.
     - name: Hampton Research
       url: https://hamptonresearch.com/
       description: Crystallisation screens, optimisation reagents, plates and cryocrystallography supplies.
@@ -812,11 +814,8 @@ groups:
     - name: Rigaku
       url: https://www.rigaku.com/products/crystallography
       description: X-ray diffractometers for protein and small-molecule crystallography, and electron diffraction (microED) systems.
-    - name: Technology Networks
-      url: https://www.technologynetworks.com
-      description: Science news, webinars and product information (LabX Media Group); a media site rather than a supplier.
     - name: Xenocs
-      url: http://www.xenocs.com
+      url: https://www.xenocs.com/
       description: Laboratory SAXS/WAXS instruments, including systems for biological SAXS, and SAXS analysis software.
 - id: funding
   title: Funding
