@@ -774,39 +774,50 @@ groups:
   - title: ''
     links:
     - name: Bruker
-      url: http://www.bruker.com/
+      url: https://www.bruker.com/
+      description: NMR spectrometers, mass spectrometers and X-ray diffraction instruments for structural biology and chemistry.
+    - name: Calibre Scientific UK (Rotherham)
+      url: https://uk.calibrescientific.com/en
+      description: Protein science products from brands including Molecular Dimensions, Anatrace detergents and Protein Ark; its BioServUK services are listed under Contract research and protein production.
     - name: Cortex Organics (Oxford)
       url: https://cortexorganics.com/our-services/
       description: Custom synthesis of small molecules, stable-isotope labelled compounds and bespoke reagents; an Oxford chemistry spin-out at Begbroke Science Park.
-      techniques:
-      - drug-design
     - name: Hampton Research
-      url: http://www.hamptonresearch.com/
-    - name: Jena Bioscience
-      url: http://www.jenabioscience.com/
+      url: https://hamptonresearch.com/
+      description: Crystallisation screens, optimisation reagents, plates and cryocrystallography supplies.
+    - name: Jena Bioscience (Germany)
+      url: https://www.jenabioscience.com/
+      description: Crystallisation screens, phasing kits, nucleotide analogues, cryo-EM grids and protein expression systems.
     - name: Luminorum
-      url: http://www.luminorum.com
-    - name: marXperts
+      url: https://luminorum.com/
+      description: Laser-engraved glass blocks of protein structures from a PDB entry, for display and teaching.
+    - name: marXperts (Germany)
       url: https://www.marxperts.com/
+      description: X-ray diffraction hardware, including detectors, goniometers and data-collection systems.
     - name: MiTeGen
       url: https://www.mitegen.com/
+      description: Crystal mounts, loops and cryocooling tools, plus cryo-EM consumables, crystallisation screens and phasing compounds.
     - name: Molecular Dimensions (Calibre Scientific UK)
       url: https://moleculardimensions.com/en
-    - name: Oxford Cryosystems
+      description: Crystallisation screens such as Morpheus, plus plates and reagents for structural biology.
+    - name: Oxford Cryosystems (Long Hanborough, Oxford)
       url: https://oxcryo.com/
+      description: Cryostream sample coolers for X-ray diffraction, and cryostats.
     - name: P212121
-      url: http://store.p212121.com
+      url: https://store.p212121.com/
+      description: Lab chemicals and crystallography consumables, including crystal mounts, goniometer bases, heavy atoms and buffers.
     - name: Qiagen
       url: https://www.qiagen.com
+      description: Kits for DNA and RNA sample preparation, PCR and molecular biology, for example plasmid purification for cloning.
     - name: Rigaku
       url: https://www.rigaku.com/products/crystallography
+      description: X-ray diffractometers for protein and small-molecule crystallography, and electron diffraction (microED) systems.
     - name: Technology Networks
       url: https://www.technologynetworks.com
+      description: Science news, webinars and product information (LabX Media Group); a media site rather than a supplier.
     - name: Xenocs
       url: http://www.xenocs.com
-    - name: Calibre Scientific UK (Sheffield)
-      url: https://uk.calibrescientific.com/en
-      description: Protein science products; includes Molecular Dimensions, Protein Ark and BioServUK.
+      description: Laboratory SAXS/WAXS instruments, including systems for biological SAXS, and SAXS analysis software.
 - id: funding
   title: Funding
   intro: Funders that support structural biology research in the UK. Check each scheme's eligibility; many also fund fellowships and equipment.
