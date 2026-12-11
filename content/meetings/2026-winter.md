@@ -22,7 +22,7 @@ speakers:
   - { name: Sarah Rouse, affiliation: Imperial College London }
   - { name: Cyril Dominguez, affiliation: University of Leicester }
   - { name: Matthew Higgins, affiliation: University of Oxford }
-techniques: [crystallography, cryo-em, nmr, mass-spec]
+techniques: [crystallography, cryo-em, nmr, mass-spec, saxs]
 ---
 
 A one-day meeting on how structural biologists study proteins that move, from NMR and ion mobility mass spectrometry to cryo-EM and crystallography. Organised by Prof. Simon Newstead (University of Oxford) and Dr Rachael Wilkinson (University of Leicester).
@@ -38,27 +38,28 @@ Poster prizes will be awarded at the end of the day.
 
 ## Programme
 
-*Subject to change.*
+As printed for the day.
 
 | Time | |
 |---|---|
 | 10:30 | Registration, coffee and pastries |
 | 11:00 | Introductory remarks |
 | **11:05** | **Session 1** |
-| 11:05 | John Christodoulou (University College London) |
-| 11:35 | Short talks selected from abstracts |
+| 11:05 | John Christodoulou (University College London): *Protein folding dynamics on the ribosome* |
+| 11:35 | Andrew Cadzow (University of Exeter): *Mechanism-based inhibition of a novel herbicide target, transketolase* |
+| 11:55 | Paige Taylor (Diamond Light Source): *Integrative SAXS and cryo-EM unveil a novel NP–IMPα interaction in influenza nuclear import* |
 | 12:15 | Rebecca Beveridge (University of Strathclyde): *Ion mobility mass spectrometry insights into dynamic protein complexes and conformations* |
 | 12:45 | Lunch and poster session |
 | **14:00** | **Session 2** |
 | 14:00 | Sarah Rouse (Imperial College London): *Modulation of GPCRs by cardiolipin* |
-| 14:30 | Short talk selected from abstracts |
+| 14:30 | Tom Trainer (Imperial College London): *Cryo-electron tomography of prion-infected neurons* |
 | 14:50 | Cyril Dominguez (University of Leicester): *Structure and dynamics of the RNA-binding protein Sam68* |
 | 15:20 | Coffee |
 | **15:45** | **Session 3** |
-| 15:45 | Short talks selected from abstracts |
-| 16:25 | **Keynote lecture:** Prof. Matthew Higgins (University of Oxford): *Structural dynamics of host–parasite interactions in malaria* |
-| 17:00 | Drinks, posters and prizes |
-| 18:15 | Close |
+| 15:45 | Denis Lacabanne (University of Cambridge): *A carrier in motion: substrate recognition across the transport cycle of the mitochondrial citrate carrier* |
+| 16:05 | **Keynote lecture:** Prof. Matthew Higgins (University of Oxford): *Structural dynamics of host–parasite interactions in malaria* |
+| 16:40 | Drinks, posters and prizes |
+| 18:00 | Close |
 
 ## Sponsors
 
