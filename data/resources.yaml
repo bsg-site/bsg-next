@@ -739,6 +739,9 @@ groups:
       - saxs
       - imaging
       description: Industrial access to Diamond's facilities and services.
+    - name: BioServUK, part of Calibre Scientific (Rotherham)
+      url: https://bioservuk.com/expression-and-purification/
+      description: Gene synthesis and cloning, and recombinant protein expression and purification in bacterial, mammalian and insect cells; also custom antibodies and peptides.
     - name: Charles River (Chesterford Research Park)
       url: https://www.criver.com/products-services/discovery-services/discovery-facilities/cambridge-uk
       description: Crystallography and fragment screening within integrated drug discovery. Part of the Charles River discovery business that IQVIA agreed to acquire in 2026.
