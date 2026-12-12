@@ -6,8 +6,8 @@
     {{- range .Pages.ByDate.Reverse }}
     <li>
       <a href="{{ .RelPermalink }}" class="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 hover:border-brand-300 hover:shadow-md dark:border-slate-800 dark:hover:border-brand-700">
-        {{- with .Params.image }}
-        <img src="{{ partial "fn/file-url.html" . }}" alt="" loading="lazy" class="aspect-[4/3] w-full bg-white object-contain p-4">
+        {{- $alt := .Params.image_alt | default .Title }}{{ with .Params.image }}
+        <img src="{{ partial "fn/file-url.html" . }}" alt="{{ $alt }}" loading="lazy" class="aspect-[4/3] w-full bg-white object-contain p-4">
         {{- else }}
         <div aria-hidden="true" class="grid aspect-[4/3] w-full place-items-center bg-linear-to-br from-brand-50 to-violet-50 text-brand-600 dark:from-brand-950 dark:to-violet-950 dark:text-brand-400">{{ partial "logo.html" "size-20 opacity-60" }}</div>
         {{- end }}

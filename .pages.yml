@@ -235,6 +235,7 @@ content:
           - { name: role, label: Role, type: string }
           - { name: institution, label: Institution, type: string }
           - { name: link, label: Profile link, type: string, description: 'One public page about the person, e.g. their university staff page, company page or LinkedIn.' }
+          - { name: orcid, label: ORCID iD (optional), type: string, description: 'e.g. 0000-0002-1825-0097. Not shown on the page; helps search engines link the spotlight to the person''s publications. Only if the person gave or approved it.' }
           - { name: techniques, component: techniques }
           - { name: photo, label: Photo, type: image, description: "Shown as a round portrait. Only with the person's permission.", options: { media: images } }
           - { name: image, label: Photo at work (optional), type: image, description: "Shown large on the spotlight page. Only with the permission of everyone shown.", options: { media: images } }

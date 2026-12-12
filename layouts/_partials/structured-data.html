@@ -101,6 +101,29 @@
     "publisher" $orgRef
   }}
   {{- with .Params.image }}{{ $a = merge $a (dict "image" (strings.TrimPrefix "/" . | absURL)) }}{{ end }}
+  {{- if eq .Section "structures" }}
+    {{- /* Structure of the month: the paper(s) it is based on, the database entries shown and the techniques,
+      as on the page (citation, about, keywords). */}}
+    {{- $cites := slice }}
+    {{- range .Params.papers }}
+      {{- $c := dict "@type" "ScholarlyArticle" "name" .title }}
+      {{- with .doi }}{{ $c = merge $c (dict "url" (printf "https://doi.org/%s" .) "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" .)) }}{{ end }}
+      {{- with .citation }}{{ $c = merge $c (dict "description" .) }}{{ end }}
+      {{- $cites = $cites | append $c }}
+    {{- end }}
+    {{- with $cites }}{{ $a = merge $a (dict "citation" .) }}{{ end }}
+    {{- $entries := slice }}
+    {{- range slice (dict "name" "PDB" "ids" .Params.pdb "url" "https://www.ebi.ac.uk/pdbe/entry/pdb/%s") (dict "name" "EMDB" "ids" .Params.emdb "url" "https://www.ebi.ac.uk/emdb/%s") (dict "name" "SASBDB" "ids" .Params.sasbdb "url" "https://www.sasbdb.org/data/%s/") }}
+      {{- $db := . }}
+      {{- range .ids }}
+        {{- $entries = $entries | append (dict "@type" "Dataset" "name" (printf "%s entry %s" $db.name .) "identifier" . "url" (printf $db.url .) "includedInDataCatalog" (dict "@type" "DataCatalog" "name" $db.name)) }}
+      {{- end }}
+    {{- end }}
+    {{- with $entries }}{{ $a = merge $a (dict "about" .) }}{{ end }}
+    {{- $techs := slice }}
+    {{- range $id := .Params.techniques }}{{ range hugo.Data.techniques }}{{ if eq .id $id }}{{ $techs = $techs | append .label }}{{ end }}{{ end }}{{ end }}
+    {{- with $techs }}{{ $a = merge $a (dict "keywords" (delimit . ", ")) }}{{ end }}
+  {{- end }}
   {{- $graph = $graph | append $a }}
 
 {{- else if and .IsPage (eq .Type "spotlight") }}
@@ -112,7 +135,14 @@
   {{- with .Params.role }}{{ $person = merge $person (dict "jobTitle" .) }}{{ end }}
   {{- with .Params.institution }}{{ $person = merge $person (dict "affiliation" (dict "@type" "Organization" "name" .)) }}{{ end }}
   {{- with .Params.photo }}{{ $person = merge $person (dict "image" (strings.TrimPrefix "/" . | absURL)) }}{{ end }}
-  {{- with .Params.link }}{{ $person = merge $person (dict "sameAs" .) }}{{ end }}
+  {{- /* sameAs: the profile link, plus the ORCID iD only if the person gave or approved it (optional orcid field). */}}
+  {{- $same := slice }}{{ with .Params.link }}{{ $same = $same | append . }}{{ end }}
+  {{- with .Params.orcid }}
+    {{- $id := replaceRE `^https?://orcid\.org/` "" (strings.TrimSpace .) }}
+    {{- $same = $same | append (printf "https://orcid.org/%s" $id) }}
+    {{- $person = merge $person (dict "identifier" (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" $id)) }}
+  {{- end }}
+  {{- with $same }}{{ $person = merge $person (dict "sameAs" (cond (eq (len .) 1) (index . 0) .)) }}{{ end }}
   {{- with .Params.summary }}{{ $person = merge $person (dict "description" .) }}{{ end }}
   {{- $techs := slice }}
   {{- range $id := .Params.techniques }}{{ range hugo.Data.techniques }}{{ if eq .id $id }}{{ $techs = $techs | append .label }}{{ end }}{{ end }}{{ end }}
@@ -129,6 +159,31 @@
     "inLanguage" "en-GB"
     "publisher" $orgRef
     "mainEntity" $person
+  ) }}
+
+{{- else if and (eq .Layout "committee") hugo.Data.committee.confirmed }}
+  {{- /* Committee page: the members as people of the organisation, only once the Secretary has confirmed the list
+    (confirmed: true in data/committee.yaml), and only with what the page shows. */}}
+  {{- $c := hugo.Data.committee }}{{ $members := slice }}
+  {{- range $p := $c.officers | append $c.members }}
+    {{- $name := $p.name }}{{ $prefix := "" }}
+    {{- range slice "Dr " "Prof " "Professor " }}{{ if strings.HasPrefix $name . }}{{ $prefix = strings.TrimSpace . }}{{ $name = strings.TrimPrefix . $name }}{{ end }}{{ end }}
+    {{- $person := dict "@type" "Person" "name" $name }}
+    {{- with $prefix }}{{ $person = merge $person (dict "honorificPrefix" .) }}{{ end }}
+    {{- with $p.affiliation }}{{ $person = merge $person (dict "affiliation" (dict "@type" "Organization" "name" .)) }}{{ end }}
+    {{- with $p.url }}{{ $person = merge $person (dict "url" .) }}{{ end }}
+    {{- $role := dict "@type" "OrganizationRole" "member" $person "roleName" (delimit ($p.roles | default (slice "Committee member")) ", ") }}
+    {{- with $p.term_start }}{{ $role = merge $role (dict "startDate" (string .)) }}{{ end }}
+    {{- with $p.term_end }}{{ $role = merge $role (dict "endDate" (string .)) }}{{ end }}
+    {{- $members = $members | append $role }}
+  {{- end }}
+  {{- $graph = $graph | append (dict
+    "@type" "AboutPage"
+    "name" .Title
+    "description" .Description
+    "url" .Permalink
+    "inLanguage" "en-GB"
+    "mainEntity" (merge $orgRef (dict "member" $members))
   ) }}
 
 {{- else if eq .Layout "services" }}
