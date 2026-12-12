@@ -13,7 +13,8 @@ Run after each meeting, from the repository root:
     python3 scripts/stamp_programmes.py --dry-run  # list what would be stamped
 
 Needs pypdf and reportlab (pip install pypdf reportlab). Files already stamped
-carry /BSGArchiveStamp in their metadata and are skipped. The unstamped
+carry /BSGArchiveStamp in their metadata and are skipped, apart from getting a
+consistent document title (shown in search results) if theirs differs. The unstamped
 originals stay in the git history.
 """
 import argparse
@@ -135,6 +136,25 @@ def cover(w, h, boxes):
     return PdfReader(buf).pages[0]
 
 
+def pdf_title(title):
+    """Document title: shown in browser tabs and as the headline in search results."""
+    return f"{title}: programme (archive copy)"
+
+
+def retitle(path, title):
+    """Set the document title of an already stamped PDF, if it differs. Returns True if changed."""
+    reader = PdfReader(path)
+    if (reader.metadata or {}).get("/Title") == pdf_title(title):
+        return False
+    writer = PdfWriter(clone_from=reader)
+    meta = dict(reader.metadata or {})
+    meta["/Title"] = pdf_title(title)
+    writer.add_metadata(meta)
+    with open(path, "wb") as fh:
+        writer.write(fh)
+    return True
+
+
 def stamp(path, title, held):
     reader = PdfReader(path)
     writer = PdfWriter(clone_from=reader)
@@ -173,6 +193,7 @@ def stamp(path, title, held):
     meta = dict(reader.metadata or {})
     meta[MARK] = "1"
     meta["/Subject"] = f"Archive copy: programme for the {title} ({held})"
+    meta["/Title"] = pdf_title(title)
     writer.add_metadata(meta)
     with open(path, "wb") as fh:
         writer.write(fh)
@@ -193,6 +214,8 @@ def main():
         pdf = "static" + prog
         reader = PdfReader(pdf)
         if MARK in (reader.metadata or {}):
+            if not args.dry_run and retitle(pdf, fm.get("title", "BSG meeting")):
+                print(f"retitled {pdf}: {pdf_title(fm.get('title', 'BSG meeting'))}")
             continue
         held = held_text(fm)
         print(f"{'would stamp' if args.dry_run else 'stamping'} {pdf}: {fm.get('title')}, {held}")
