@@ -172,6 +172,10 @@
     {{- with $prefix }}{{ $person = merge $person (dict "honorificPrefix" .) }}{{ end }}
     {{- with $p.affiliation }}{{ $person = merge $person (dict "affiliation" (dict "@type" "Organization" "name" .)) }}{{ end }}
     {{- with $p.url }}{{ $person = merge $person (dict "url" .) }}{{ end }}
+    {{- with $p.orcid }}
+      {{- $id := replaceRE `^https?://orcid\.org/` "" (strings.TrimSpace .) }}
+      {{- $person = merge $person (dict "identifier" (dict "@type" "PropertyValue" "propertyID" "ORCID" "value" $id) "sameAs" (printf "https://orcid.org/%s" $id)) }}
+    {{- end }}
     {{- $role := dict "@type" "OrganizationRole" "member" $person "roleName" (delimit ($p.roles | default (slice "Committee member")) ", ") }}
     {{- with $p.term_start }}{{ $role = merge $role (dict "startDate" (string .)) }}{{ end }}
     {{- with $p.term_end }}{{ $role = merge $role (dict "endDate" (string .)) }}{{ end }}

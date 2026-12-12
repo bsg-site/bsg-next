@@ -3,7 +3,9 @@
 #
 # Fields: name, roles (officers only), affiliation, term_start, term_end,
 #         photo (optional, path under static/, only with the person's permission),
-#         url (optional, lab or profile page)
+#         url (optional, lab or profile page),
+#         orcid (optional, e.g. 0000-0002-1825-0097; not shown, used in the page's search
+#                information once confirmed: true; only with the person's agreement)
 confirmed: false
 
 officers:

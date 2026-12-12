@@ -530,6 +530,7 @@ content:
               - { name: term_end, label: Term end (year), type: number }
               - { name: photo, label: Photo, type: image, description: Only with the person's permission., options: { media: images } }
               - { name: url, label: Profile link, type: string }
+              - { name: orcid, label: ORCID iD (optional), type: string, description: 'Not shown on the page; used in its search information. Only with the person''s agreement.' }
           - name: members
             label: Ordinary members
             type: object
@@ -541,6 +542,7 @@ content:
               - { name: term_end, label: Term end (year), type: number }
               - { name: photo, label: Photo, type: image, description: Only with the person's permission., options: { media: images } }
               - { name: url, label: Profile link, type: string }
+              - { name: orcid, label: ORCID iD (optional), type: string, description: 'Not shown on the page; used in its search information. Only with the person''s agreement.' }
 
       - name: prizes
         label: Prizes
