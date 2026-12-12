@@ -7,7 +7,7 @@ end:
 city: "London"
 venue: "Birkbeck"
 theme: "Signal Transduction"
-programme: "/archive/programmes/BSG_winter_00.htm"
+programme: "/archive/programmes/BSG_winter_00.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting held on Monday 18 December 2000 in the Clore Lecture Theatre, 
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_00.htm).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_00.pdf).
 
 | Time | |
 |---|---|

@@ -7,7 +7,7 @@ end:
 city: "Birmingham"
 venue: ""
 theme: "Structural Biology of Pathogens"
-programme: "/archive/programmes/BSG_winter_06.rtf"
+programme: "/archive/programmes/BSG_winter_06.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting held on Monday 18 December 2006 in the School of Biosciences, 
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected; the programme gives session start times only); the original is in the [programme file](/archive/programmes/BSG_winter_06.rtf).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected; the programme gives session start times only); the original is in the [programme file](/archive/programmes/BSG_winter_06.pdf).
 
 | Time | |
 |---|---|

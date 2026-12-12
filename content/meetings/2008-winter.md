@@ -7,7 +7,7 @@ end:
 city: "Newcastle"
 venue: ""
 theme: "Protein:Nucleic Acid Interactions"
-programme: "/archive/programmes/BSG_winter_08.doc"
+programme: "/archive/programmes/BSG_winter_08.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting held on Tuesday 16 December 2008 in Newcastle, on protein–nu
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected; the programme gives speakers without affiliations); the original is in the [programme file](/archive/programmes/BSG_winter_08.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected; the programme gives speakers without affiliations); the original is in the [programme file](/archive/programmes/BSG_winter_08.pdf).
 
 | Time | |
 |---|---|

@@ -7,7 +7,7 @@ end:
 city: "Canterbury"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_07.doc"
+programme: "/archive/programmes/BSG_spring_07.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Canterbury, 2007: from expression 
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_07.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_07.pdf).
 
 **Keynote lecture**
 

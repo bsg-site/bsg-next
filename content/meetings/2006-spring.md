@@ -7,7 +7,7 @@ end: 2006-04-06
 city: "Lancaster"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_06.doc"
+programme: "/archive/programmes/BSG_spring_06.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Lancaster, April 2006, all about p
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_06.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_06.pdf).
 
 **Tuesday 4 April: Introduction to protein crystallography workshop**, organised by Tony Savill (Molecular Dimensions): Allan D'Arcy and Terese Bergfors on protein crystallisation for beginners.
 

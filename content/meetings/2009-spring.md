@@ -7,7 +7,7 @@ end: 2009-04-23
 city: "Loughborough"
 venue: ""
 theme: "Dynamic Crystallography"
-programme: "/archive/programmes/BSG_spring_09.doc"
+programme: "/archive/programmes/BSG_spring_09.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Loughborough, 21–23 April 2009, 
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_09.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_09.pdf).
 
 **Tuesday 21 April**
 

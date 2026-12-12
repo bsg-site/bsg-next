@@ -7,7 +7,7 @@ end:
 city: "London"
 venue: "School of Pharmacy"
 theme: "Gene Regulation"
-programme: "/archive/programmes/BSG_winter_07.doc"
+programme: "/archive/programmes/BSG_winter_07.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting held on Tuesday 18 December 2007 at the School of Pharmacy, Un
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_07.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_07.pdf).
 
 | Time | |
 |---|---|

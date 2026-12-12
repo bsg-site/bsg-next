@@ -140,6 +140,10 @@ def stamp(path, title, held):
     writer = PdfWriter(clone_from=reader)
     redact = REDACT.get(path.rsplit("/", 1)[-1], [])
     for i, page in enumerate(writer.pages):
+        # Viewers show only the crop box; stamp what they show.
+        crop = page.cropbox
+        if [float(v) for v in crop] != [float(v) for v in page.mediabox]:
+            page.mediabox = crop
         boxes = [b[1:6] for b in redact if b[0] == i]
         markers = [b[6] for b in redact if b[0] == i]
         if markers:

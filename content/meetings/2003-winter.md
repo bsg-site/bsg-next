@@ -7,7 +7,7 @@ end:
 city: "London"
 venue: "Birkbeck"
 theme: "Protein Complexes"
-programme: "/archive/programmes/BSG_winter_03.doc"
+programme: "/archive/programmes/BSG_winter_03.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting held on Friday 19 December 2003 at Birkbeck College, London, o
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_03.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_03.pdf).
 
 | Time | |
 |---|---|

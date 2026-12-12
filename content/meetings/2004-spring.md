@@ -7,7 +7,7 @@ end:
 city: "Manchester"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_04.rtf"
+programme: "/archive/programmes/BSG_spring_04.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Manchester, 2004: molecules in med
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_04.rtf).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_04.pdf).
 
 **Joint BSG/CCG session: Molecules in medicine**, chaired by Christine Cardin (Reading)
 

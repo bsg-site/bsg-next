@@ -7,7 +7,7 @@ end: 2003-04-17
 city: "York"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_03.doc"
+programme: "/archive/programmes/BSG_spring_03.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in York, April 2003: high throughput,
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_03.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_03.pdf).
 
 **Wednesday 16 April: High throughput, databases and data mining in biology and chemistry**
 

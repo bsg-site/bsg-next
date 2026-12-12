@@ -7,7 +7,7 @@ end: 2001-04-09
 city: "Reading"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_01.html"
+programme: "/archive/programmes/BSG_spring_01.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting at the University of Reading, April 2
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_01.html).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_01.pdf).
 
 **Plenary lectures on visualisation** (Saturday 7 April)
 

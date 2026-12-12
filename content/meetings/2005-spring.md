@@ -7,7 +7,7 @@ end: 2005-04-14
 city: "Loughborough"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_05.doc"
+programme: "/archive/programmes/BSG_spring_05.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Loughborough, April 2005: membrane
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_05.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_05.pdf).
 
 **Wednesday 13 April: At and in the membrane**, chaired by Steve Prince (Manchester)
 

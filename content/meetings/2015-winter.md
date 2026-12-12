@@ -7,7 +7,7 @@ end:
 city: "Manchester"
 venue: "Manchester Institute of Biotechnology"
 theme: "Reactive Macromolecules"
-programme: "/archive/programmes/programme_v1.jpg"
+programme: "/archive/programmes/BSG_winter_15.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ A one-day meeting in the Manchester Institute of Biotechnology (MIB), University
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme image](/archive/programmes/programme_v1.jpg).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_winter_15.pdf).
 
 | Time | |
 |---|---|

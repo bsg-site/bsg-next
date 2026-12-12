@@ -7,7 +7,7 @@ end: 2002-03-28
 city: "Nottingham"
 venue: ""
 theme: ""
-programme: "/archive/programmes/BSG_spring_02.doc"
+programme: "/archive/programmes/BSG_spring_02.pdf"
 registration: ""
 ---
 
@@ -15,7 +15,7 @@ The BSG sessions at the BCA Spring Meeting in Nottingham, March 2002: DNA recomb
 
 ## Programme
 
-From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_02.doc).
+From the programme circulated for the meeting (names, affiliations and titles as printed there, with obvious misspellings corrected); the original is in the [programme file](/archive/programmes/BSG_spring_02.pdf).
 
 **Tuesday 26 March: DNA recombination and repair**
 
