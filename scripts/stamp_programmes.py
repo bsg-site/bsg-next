@@ -24,11 +24,26 @@ import re
 import sys
 
 from pypdf import PdfReader, PdfWriter, Transformation
+from pypdf.generic import DecodedStreamObject
 from reportlab.lib.colors import Color
 from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.pdfgen import canvas
 
 SITE = "biostructures.org.uk/meetings"
+
+# Web addresses in old programmes that now belong to someone else are removed
+# before stamping: file name -> list of (page index, x0, y0, x1, y1, note, marker).
+# The text block that starts with "marker" (its position operator in the page's
+# content stream) is deleted, so viewers cannot turn it into a link, and a white
+# box with the note is drawn over the spot (coordinates of the original page).
+REDACT = {
+    # The BCA's old meetings domain lapsed and was re-registered by an unrelated
+    # party in December 2026 (gambling links).
+    "BSG_spring_08.pdf": [
+        (0, 300, 363, 594, 384, "[former BCA meetings website: address no longer in use]", b"304.7 368.2 Td"),
+        (0, 300, 110, 594, 131, "[former BCA meetings website: address no longer in use]", b"312.1 114.8 Td"),
+    ],
+}
 MARK = "/BSGArchiveStamp"
 SCALE = 0.90          # page content is shrunk to this size
 BAND = 0.075          # band height as a fraction of page height
@@ -105,10 +120,41 @@ def overlay(w, h, title, held):
     return PdfReader(buf).pages[0]
 
 
+def cover(w, h, boxes):
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=(w, h))
+    for x0, y0, x1, y1, text in boxes:
+        c.setFillColor(Color(1, 1, 1))
+        c.rect(x0, y0, x1 - x0, y1 - y0, stroke=0, fill=1)
+        c.setFillColor(Color(0.4, 0.45, 0.5))
+        size = fit(text, "Helvetica-Oblique", 9, x1 - x0 - 4)
+        c.setFont("Helvetica-Oblique", size)
+        c.drawString(x0 + 2, y0 + (y1 - y0 - size) / 2 + 1, text)
+    c.save()
+    buf.seek(0)
+    return PdfReader(buf).pages[0]
+
+
 def stamp(path, title, held):
     reader = PdfReader(path)
     writer = PdfWriter(clone_from=reader)
-    for page in writer.pages:
+    redact = REDACT.get(path.rsplit("/", 1)[-1], [])
+    for i, page in enumerate(writer.pages):
+        boxes = [b[1:6] for b in redact if b[0] == i]
+        markers = [b[6] for b in redact if b[0] == i]
+        if markers:
+            data = page.get_contents().get_data()
+            for marker in markers:
+                data, n = re.subn(rb"BT\s*" + re.escape(marker) + rb".*?ET", b"", data, count=1, flags=re.S)
+                if n != 1:
+                    sys.exit(f"{path}: text block {marker!r} not found")
+            stream = DecodedStreamObject()
+            stream.set_data(data)
+            page.replace_contents(stream)
+        if boxes:
+            box = page.mediabox
+            page.merge_transformed_page(cover(float(box.width), float(box.height), boxes),
+                                        Transformation().translate(float(box.left), float(box.bottom)))
         rot = int(page.get("/Rotate") or 0) % 360
         if rot:
             page.transfer_rotation_to_content()
