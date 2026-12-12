@@ -71,7 +71,13 @@
     {{- $offer := dict "@type" "Offer" "url" . "availability" "https://schema.org/InStock" }}
     {{- range $.Params.deadlines }}{{ if in (lower .label) "registration closes" }}{{ $offer = merge $offer (dict "validThrough" (time.Format "2006-01-02" .date)) }}{{ end }}{{ end }}
     {{- with $.Params.registrationOpens }}{{ $offer = merge $offer (dict "validFrom" (time.Format "2006-01-02" .)) }}{{ end }}
-    {{- with $.Params.price }}{{ $offer = merge $offer (dict "price" . "priceCurrency" "GBP") }}{{ end }}
+    {{- /* Fee: "price" (standard), or "priceEarly" until the early bird deadline passes (the nightly build switches it). */}}
+    {{- $price := $.Params.price }}
+    {{- with $.Params.priceEarly }}
+      {{- $early := . }}
+      {{- range $.Params.deadlines }}{{ if and (in (lower .label) "early bird") (not (time.Now.After ((time.AsTime .date).AddDate 0 0 1))) }}{{ $price = $early }}{{ end }}{{ end }}
+    {{- end }}
+    {{- with $price }}{{ $offer = merge $offer (dict "price" . "priceCurrency" "GBP") }}{{ end }}
     {{- $event = merge $event (dict "offers" $offer) }}
   {{- end }}
   {{- /* Performers: the invited speakers. */}}
