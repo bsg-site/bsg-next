@@ -24,6 +24,8 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.payload }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -46,6 +48,13 @@ jobs:
         env:
           HUGO_ENVIRONMENT: production
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: List pages whose content changed (for IndexNow)
+        id: indexnow
+        continue-on-error: true
+        run: |
+          python3 scripts/indexnow.py changes --old "${{ steps.pages.outputs.base_url }}/sitemap.xml" \
+            --new public/sitemap.xml --payload indexnow.json
+          echo "payload=$(cat indexnow.json)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ./public
@@ -59,3 +68,16 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+      # Tell Bing and other IndexNow search engines about pages whose content changed.
+      # Skipped when nothing changed (CSS, layouts, nightly rebuilds); never fails the deploy.
+      - name: Notify search engines (IndexNow)
+        if: needs.build.outputs.indexnow != ''
+        continue-on-error: true
+        env:
+          PAYLOAD: ${{ needs.build.outputs.indexnow }}
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data "$PAYLOAD")
+          echo "IndexNow answered HTTP $code for:"
+          echo "$PAYLOAD" | python3 -c 'import json,sys; print("\n".join(json.load(sys.stdin)["urlList"]))'
+          case "$code" in 200|202) ;; *) echo "::warning::IndexNow submission not accepted (HTTP $code)" ;; esac

@@ -1,6 +1,6 @@
 {{- /*
   Page description for search results and link previews. Uses, in order:
-  the description field, the summary field, a generated line for meetings,
+  the description field, the summary field (short structure summaries get the month added), a generated line for meetings,
   the start of the page text, and finally the site description.
 */ -}}
 {{- $d := "" }}
@@ -17,6 +17,9 @@
   {{- $d = printf "%s A meeting of the Biological Structures Group of the British Crystallographic Association." $d }}
 {{- else if .Plain }}
   {{- $d = .Plain | truncate 160 }}
+{{- end }}
+{{- if and .IsPage (eq .Section "structures") (lt (len (plainify $d)) 120) }}
+  {{- $d = printf "%s Structure of the month for %s from the Biological Structures Group." (strings.TrimRight " " $d) (.Date.Format "January 2006") }}
 {{- end }}
 {{- $d = $d | default site.Params.description | plainify | strings.TrimSpace }}
 {{- return $d }}
