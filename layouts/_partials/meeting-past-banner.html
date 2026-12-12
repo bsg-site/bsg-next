@@ -1,0 +1,23 @@
+{{- /* Shown at the top of a meeting page once the meeting is over, so visitors arriving from search or old links
+  see straight away that it is a past meeting, with a link to the next one. Context: the meeting page. */ -}}
+{{- $page := . }}
+{{- $next := false }}
+{{- range sort (where site.RegularPages "Section" "meetings") "Params.start" "asc" }}
+  {{- if and (not $next) (ne .RelPermalink $page.RelPermalink) .Params.start (partial "fn/is-upcoming.html" .Params) }}{{ $next = . }}{{ end }}
+{{- end }}
+<div class="border-b border-slate-700 bg-slate-800 text-slate-100 dark:border-slate-700 dark:bg-slate-950" role="note" aria-label="Past meeting">
+  <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+    <p class="flex items-start gap-3 text-sm sm:items-center">
+      {{ partial "icon.html" (dict "name" "clock" "class" "size-6 shrink-0 text-slate-300") }}
+      <span><strong class="font-semibold text-white">This meeting has taken place.</strong>
+      {{- if .Params.start }} It was held on {{ partial "fn/meeting-when.html" . }}{{ with .Params.city }} in {{ . }}{{ end }}.
+      {{- else }} It was held in {{ .Params.year }}{{ with .Params.city }} in {{ . }}{{ end }}.{{ end }}
+      {{- if or .Params.registration .Params.deadlines }} Registration and deadlines on this page are no longer current.{{ end }}</span>
+    </p>
+    {{- with $next }}
+    <a href="{{ .RelPermalink }}" class="shrink-0 rounded-lg bg-white px-4 py-2 text-center text-sm font-semibold text-slate-900 hover:bg-brand-50">Next: {{ .Params.short | default .Title }}, {{ partial "fn/meeting-when.html" . }} <span aria-hidden="true">→</span></a>
+    {{- else }}
+    <a href="{{ relref $page "/meetings" }}" class="shrink-0 rounded-lg bg-white px-4 py-2 text-center text-sm font-semibold text-slate-900 hover:bg-brand-50">Upcoming meetings <span aria-hidden="true">→</span></a>
+    {{- end }}
+  </div>
+</div>

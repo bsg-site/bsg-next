@@ -1,0 +1,4 @@
+{{- /* Content shown only until the meeting is over (registration, deadlines, calls for abstracts).
+  Usage in a meeting page: {{% before-meeting %}} ...markdown... {{% /before-meeting %}}
+  The site rebuilds every night, so the text disappears the day after the meeting without anyone editing the page. */ -}}
+{{- if partial "fn/is-upcoming.html" .Page.Params }}{{ .Inner }}{{ end -}}

@@ -25,16 +25,9 @@ speakers:
 techniques: [crystallography, cryo-em, nmr, mass-spec, saxs]
 ---
 
-A one-day meeting on how structural biologists study proteins that move, from NMR and ion mobility mass spectrometry to cryo-EM and crystallography. Organised by Prof. Simon Newstead (University of Oxford) and Dr Rachael Wilkinson (University of Leicester).
+A one-day meeting held on Friday 11 December 2026 at the University of Leicester, on how structural biologists study proteins that move, from NMR and ion mobility mass spectrometry to cryo-EM, cryo-electron tomography and crystallography. Organised by Prof. Simon Newstead (University of Oxford) and Dr Rachael Wilkinson (University of Leicester).
 
-## Registration
-
-**[Registration is open](https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=161036&eventID=388)**: £80, including refreshments, lunch, and drinks at the evening poster session. Places are limited to 120.
-
-- **20 November 2026, 17:00:** abstract deadline for short-talk selection. Short talks are chosen from abstracts received by then; later abstracts might still be presented as posters
-- **10 December 2026, 23:59:** online registration closes, the evening before the meeting (extended from 26 November)
-
-Poster prizes will be awarded at the end of the day.
+Short talks were selected from abstracts, and poster prizes were awarded at the end of the day.
 
 ## Programme
 

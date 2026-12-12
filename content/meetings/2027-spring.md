@@ -24,6 +24,7 @@ speakers:
 
 The BSG will run sessions at the BCA Spring Meeting 2027. The meeting, *Diversity in Diffraction*, takes place in person at the University of York from Monday 22 to Wednesday 24 March 2027.
 
+{{% before-meeting %}}
 ## Registration and abstracts
 
 **[Registration](https://registrations.hg3conferences.co.uk/hg3/frontend/reg/thome.csp?pageID=156758&eventID=380) and abstract submission are open** on the conference website, which also has the venue and accommodation.
@@ -34,6 +35,7 @@ The BSG will run sessions at the BCA Spring Meeting 2027. The meeting, *Diversit
 - **18 March 2027, 23:59:** registration closes
 
 Questions about registration: [events@hg3.co.uk](mailto:events@hg3.co.uk).
+{{% /before-meeting %}}
 
 ## Programme
 

@@ -1,0 +1,3 @@
+{{- /* Content shown only once the meeting is over (e.g. "How it went", prize winners, photos).
+  Usage in a meeting page: {{% after-meeting %}} ...markdown... {{% /after-meeting %}} */ -}}
+{{- if not (partial "fn/is-upcoming.html" .Page.Params) }}{{ .Inner }}{{ end -}}
