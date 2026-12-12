@@ -26,7 +26,7 @@
 
   <section aria-labelledby="archive" class="mt-16">
     <h2 id="archive" class="text-2xl font-semibold">Archive</h2>
-    <p class="mt-2 text-slate-600 dark:text-slate-400">Past BSG meetings, with programmes where we have them.</p>
+    <p class="mt-2 text-slate-600 dark:text-slate-400">Past BSG meetings. Each meeting has its own page; programmes are on the page where we have typed them up, otherwise in the original file.</p>
     <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">
       <table class="w-full text-left text-sm">
         <thead class="bg-slate-50 text-xs tracking-wide text-slate-500 uppercase dark:bg-slate-900 dark:text-slate-400">
@@ -35,17 +35,26 @@
             <th scope="col" class="px-4 py-3">Meeting</th>
             <th scope="col" class="px-4 py-3">Where</th>
             <th scope="col" class="px-4 py-3">Theme</th>
-            <th scope="col" class="px-4 py-3"><span class="sr-only">Programme</span></th>
+            <th scope="col" class="px-4 py-3">Programme</th>
           </tr>
         </thead>
         <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
           {{- range $past }}
           <tr class="hover:bg-slate-50 dark:hover:bg-slate-900/60">
             <td class="px-4 py-3 font-medium whitespace-nowrap text-slate-900 dark:text-white">{{ .Params.year }}</td>
-            <td class="px-4 py-3 whitespace-nowrap"><a href="{{ .RelPermalink }}" class="text-brand-700 hover:underline dark:text-brand-300">{{ if eq .Params.kind "winter" }}Winter{{ else }}Spring{{ end }}</a></td>
+            <td class="px-4 py-3 whitespace-nowrap"><a href="{{ .RelPermalink }}" class="font-semibold text-brand-700 underline decoration-brand-300 underline-offset-4 hover:decoration-2 dark:text-brand-300 dark:decoration-brand-700">{{ if eq .Params.kind "winter" }}Winter Meeting{{ else }}Spring Meeting{{ end }} <span aria-hidden="true">→</span></a></td>
             <td class="px-4 py-3">{{ partial "fn/place.html" .Params }}</td>
             <td class="px-4 py-3 text-slate-600 italic dark:text-slate-400">{{ .Params.theme }}</td>
-            <td class="px-4 py-3 whitespace-nowrap">{{ with .Params.programme }}<a href="{{ partial "fn/file-url.html" . }}" class="font-medium text-brand-700 hover:underline dark:text-brand-300">Programme</a>{{ end }}</td>
+            <td class="px-4 py-3 whitespace-nowrap">
+              {{- /* Web programme on the meeting page when there is one; otherwise the original file, labelled by type. */}}
+              {{- $web := strings.Contains .RawContent "## Programme" }}
+              {{- if $web }}<a href="{{ .RelPermalink }}#programme" class="font-medium text-brand-700 underline decoration-brand-300 underline-offset-4 hover:decoration-2 dark:text-brand-300 dark:decoration-brand-700">On the page</a>{{ end }}
+              {{- with .Params.programme }}
+              {{- $ext := lower (path.Ext .) }}
+              {{- $label := index (dict ".pdf" "PDF" ".doc" "Word" ".rtf" "RTF" ".jpg" "Image" ".htm" "Web page" ".html" "Web page") $ext | default "File" }}
+              {{- if $web }}<span class="text-slate-400"> · </span>{{ end }}<a href="{{ partial "fn/file-url.html" . }}" class="{{ if $web }}text-slate-500 hover:text-brand-700 dark:text-slate-400{{ else }}font-medium text-brand-700 dark:text-brand-300{{ end }} underline decoration-slate-300 underline-offset-4 hover:decoration-2 dark:decoration-slate-600">{{ $label }}</a>
+              {{- end }}
+            </td>
           </tr>
           {{- end }}
         </tbody>
