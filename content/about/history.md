@@ -1,6 +1,6 @@
 ---
 title: "History of the BSG"
-description: "The Biological Structures Group through its meetings, its prizes and the people who built it."
+description: "The Biological Structures Group through its meetings, its prizes and the people who built it, from the early Winter Meetings to today's integrative structural biology."
 weight: 30
 layout: history
 ---

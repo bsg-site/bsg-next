@@ -1,6 +1,6 @@
 ---
 title: "Member spotlights"
-description: "Short profiles of people across the BSG community: their science, their techniques and their career paths."
+description: "Short profiles of people across the BSG community: their science, the techniques they use and their career paths in structural biology."
 weight: 40
 icon: spotlight
 cascade:

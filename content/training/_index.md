@@ -1,6 +1,6 @@
 ---
 title: "Training and learning"
-description: "Summer schools, courses, online resources and textbooks across structural biology techniques."
+description: "Summer schools, courses, online resources and textbooks across structural biology, from crystallography and cryo-EM to SAXS, modelling and AlphaFold, for every career stage."
 aliases: ["/education.html"]
 ---
 

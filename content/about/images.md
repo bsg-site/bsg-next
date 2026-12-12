@@ -1,6 +1,6 @@
 ---
 title: "About the home page images"
-description: "The structures shown on the BSG home page, the techniques and UK facilities behind them, and full credits."
+description: "The structures shown on the BSG home page, the techniques and UK facilities behind them, and full credits for the data and images."
 weight: 50
 layout: hero-credits
 ---

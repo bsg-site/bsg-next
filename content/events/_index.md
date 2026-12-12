@@ -1,6 +1,6 @@
 ---
 title: "Events calendar"
-description: "Conferences, schools and workshops across the structural biology community."
+description: "Conferences, schools and workshops across structural biology, from crystallography and cryo-EM to SAXS, NMR and modelling, in the UK and abroad. Subscribe to the calendar."
 outputs: [html, calendar]
 ---
 
