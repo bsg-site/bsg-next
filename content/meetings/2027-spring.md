@@ -17,6 +17,7 @@ short: "BCA Spring Meeting 2027"
 deadlines:
   - { label: "Abstracts due", date: 2027-01-18 }
   - { label: "Early bird registration ends", date: 2027-02-26 }
+  - { label: "ESCG session co-chair applications due", date: 2027-02-26 }
   - { label: "Registration closes", date: 2027-03-18 }
 techniques: [crystallography, cryo-em, imaging, modelling-ai]
 speakers:
