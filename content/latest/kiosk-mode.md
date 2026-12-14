@@ -12,7 +12,7 @@ The display mode shows the [new UK structures](/latest/) on a screen that runs b
 - **Each entry in turn, enlarged**: the picture, what it is, when it was released, why it is in the list, the paper and its authors. Two QR codes, well apart, let visitors open the database entry and the paper on their phones. Entries released together in a series are shown once.
 - **An invitation to join the BSG**, with the next BSG meeting.
 
-Each entry stays on screen for 14 seconds, so a full cycle takes five or six minutes with a typical week's list. After each cycle the page reloads itself, so a screen left running picks up the weekly update. If the connection drops, it keeps showing what it has.
+Each entry stays on screen for 25 seconds, so a full cycle takes about ten minutes with a typical week's list. After each cycle the page reloads itself, so a screen left running picks up the weekly update. If the connection drops, it keeps showing what it has.
 
 The page keeps the screen awake where the browser allows it, and hides the mouse pointer after a few seconds.
 
@@ -24,10 +24,10 @@ https://biostructures.org.uk/latest/kiosk/
 
 [Open the display →](/latest/kiosk/)
 
-To change how long each entry stays up, add the number of seconds, from 5 to 20:
+To change how long each entry stays up, add the number of seconds, from 5 to 30:
 
 ```
-https://biostructures.org.uk/latest/kiosk/?seconds=20
+https://biostructures.org.uk/latest/kiosk/?seconds=15
 ```
 
 On a keyboard, **Space** pauses and resumes, and the **arrow keys** step back and forward.

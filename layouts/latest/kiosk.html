@@ -6,7 +6,7 @@
 
   Slide order comes from the feed's "kiosk" list (scripts/uk_structures.py): one slide per series
   released together, alternating between techniques. Keys: Space pauses, arrows step.
-  URL options: ?seconds=N (time per entry, default 14).
+  URL options: ?seconds=N (time per entry, 5–30, default 25); ?rotate=on (3D, in testing).
   Styles switched on by the script live in the <style> block below, because the site's CSS is
   built only from classes that appear in the generated pages.
 */ -}}
@@ -212,7 +212,7 @@
   if (document.getElementById("k-summary")) seq.push({ card: "k-summary" });
   seq = seq.concat(slides, [{ card: "k-join" }]);
   var params = new URLSearchParams(location.search);
-  var SLIDE = Math.min(20, Math.max(5, Number(params.get("seconds")) || 14)) * 1000;   // never more than 20 s an entry
+  var SLIDE = Math.min(30, Math.max(5, Number(params.get("seconds")) || 25)) * 1000;   // 5 to 30 s an entry
   var GRID = 7000;   // the overview, at the start and end of each cycle
   var GAP = 1200;    // back to the grid between entries, with the next tiles lit
 
@@ -306,7 +306,7 @@
     return viewerReady;
   }
   function spin(on) {
-    if (viewer && viewer.plugin.canvas3d) viewer.plugin.canvas3d.setProps({ trackball: { animate: on ? { name: "spin", params: { speed: 0.12 } } : { name: "off", params: {} } } });
+    if (viewer && viewer.plugin.canvas3d) viewer.plugin.canvas3d.setProps({ trackball: { animate: on ? { name: "spin", params: { speed: 0.05, axis: [0, -1, 0] } } : { name: "off", params: {} } } });
   }
   // Turn slowly for 6 s, rest for 2.5 s, and so on, so people can take in the view.
   function rhythm() { clearTimeout(spinTimer); spin(true); spinTimer = setTimeout(function () { spin(false); spinTimer = setTimeout(rhythm, 2500); }, 6000); }
@@ -316,11 +316,42 @@
     if (e.db !== "PDB" || params.get("rotate") !== "on") return;   // 3D rotation: work in progress, off unless ?rotate=on
     getViewer().then(function (v) {
       if (my !== token) return;
+      var started = Date.now();
       return v.plugin.clear().then(function () { return v.loadPdb(e.id.toLowerCase()); }).then(function () {
-        if (my !== token) return;
+        return colour(v);
+      }).then(function () {
+        return drawn(v, started + 10000);
+      }).then(function (ok) {
+        // Too slow (large assemblies): keep the picture for this entry rather than show a blank.
+        if (my !== token || !ok) return;
+        // Leave the picture up for at least 4 s before the model takes over.
+        return new Promise(function (r) { setTimeout(r, Math.max(0, started + 4000 - Date.now())); }).then(function () { return my === token; });
+      }).then(function (ok) {
+        if (!ok) return;
         box.classList.add("ready"); $("k-3d-note").textContent = "3D: Mol* · coordinates from PDBe"; rhythm();
       });
     }).catch(function () { /* keep the static picture */ });
+  }
+  // Colours like the RCSB pictures: a rainbow along a single chain, otherwise one colour per chain
+  // copy ("unit-index": chain labels are sometimes shared between copies, e.g. 50RU's ring).
+  function colour(v) {
+    var m = v.plugin.managers.structure;
+    return Promise.all(m.hierarchy.current.structures.map(function (st) {
+      var data = st.cell.obj && st.cell.obj.data, chains = data ? data.polymerUnitCount : 2;
+      return m.component.updateRepresentationsTheme(st.components, { color: chains <= 1 ? "sequence-id" : "unit-index" });
+    }));
+  }
+  // Resolves true once the model has been drawn on screen, or false if that takes past `until`.
+  function drawn(v, until) {
+    return new Promise(function (done) {
+      (function check() {
+        var c = v.plugin.canvas3d;
+        if (c && c.reprCount.value > 0 && c.boundingSphereVisible.radius > 0) {
+          requestAnimationFrame(function () { requestAnimationFrame(function () { done(Date.now() < until); }); });
+        } else if (Date.now() > until) done(false);
+        else setTimeout(check, 200);
+      })();
+    });
   }
   function hide3d() { token++; $("k-3d").classList.remove("ready"); clearTimeout(spinTimer); spin(false); }
 
