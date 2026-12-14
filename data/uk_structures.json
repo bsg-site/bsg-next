@@ -8,6 +8,19 @@
   {
    "id": "SASDYZ3",
    "count": 11,
+   "ids": [
+    "SASDYZ3",
+    "SASDYC4",
+    "SASDYB4",
+    "SASDYA4",
+    "SASDY94",
+    "SASDY84",
+    "SASDY64",
+    "SASDY54",
+    "SASDY44",
+    "SASDY34",
+    "SASDY24"
+   ],
    "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
   },
   {
@@ -17,21 +30,39 @@
   {
    "id": "9U16",
    "count": 2,
+   "ids": [
+    "9U16",
+    "9U15"
+   ],
    "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
   },
   {
    "id": "33YQ",
    "count": 2,
+   "ids": [
+    "33YQ",
+    "33XT"
+   ],
    "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
   },
   {
    "id": "9TZR",
    "count": 3,
+   "ids": [
+    "9TZR",
+    "9TZO",
+    "9TZN"
+   ],
    "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
   },
   {
    "id": "31CG",
    "count": 3,
+   "ids": [
+    "31CG",
+    "31CE",
+    "31CD"
+   ],
    "series_title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly"
   },
   {
@@ -45,11 +76,36 @@
   {
    "id": "9TDP",
    "count": 2,
+   "ids": [
+    "9TDP",
+    "9TDO"
+   ],
    "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
   },
   {
    "id": "30FY",
    "count": 19,
+   "ids": [
+    "30FY",
+    "30FX",
+    "30FL",
+    "30FE",
+    "30FD",
+    "30EI",
+    "30EF",
+    "30EE",
+    "30ED",
+    "30DV",
+    "30DU",
+    "30DT",
+    "30DS",
+    "30DP",
+    "30DN",
+    "30DM",
+    "30DK",
+    "30DH",
+    "30DE"
+   ],
    "series_title": "Molecular basis of dynein adaptor recognition"
   },
   {
@@ -57,6 +113,230 @@
    "count": 1
   }
  ],
+ "kiosk": [
+  {
+   "id": "9TGB",
+   "count": 1
+  },
+  {
+   "id": "SASDYZ3",
+   "count": 11,
+   "ids": [
+    "SASDYZ3",
+    "SASDYC4",
+    "SASDYB4",
+    "SASDYA4",
+    "SASDY94",
+    "SASDY84",
+    "SASDY64",
+    "SASDY54",
+    "SASDY44",
+    "SASDY34",
+    "SASDY24"
+   ],
+   "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+  },
+  {
+   "id": "50RU",
+   "count": 1
+  },
+  {
+   "id": "9U16",
+   "count": 2,
+   "ids": [
+    "9U16",
+    "9U15"
+   ],
+   "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
+  },
+  {
+   "id": "33YQ",
+   "count": 2,
+   "ids": [
+    "33YQ",
+    "33XT"
+   ],
+   "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
+  },
+  {
+   "id": "9TZR",
+   "count": 3,
+   "ids": [
+    "9TZR",
+    "9TZO",
+    "9TZN"
+   ],
+   "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
+  },
+  {
+   "id": "31CG",
+   "count": 3,
+   "ids": [
+    "31CG",
+    "31CE",
+    "31CD"
+   ],
+   "series_title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly"
+  },
+  {
+   "id": "9TEM",
+   "count": 1
+  },
+  {
+   "id": "31AH",
+   "count": 1
+  },
+  {
+   "id": "9TDP",
+   "count": 2,
+   "ids": [
+    "9TDP",
+    "9TDO"
+   ],
+   "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
+  },
+  {
+   "id": "30FY",
+   "count": 19,
+   "ids": [
+    "30FY",
+    "30FX",
+    "30FL",
+    "30FE",
+    "30FD",
+    "30EI",
+    "30EF",
+    "30EE",
+    "30ED",
+    "30DV",
+    "30DU",
+    "30DT",
+    "30DS",
+    "30DP",
+    "30DN",
+    "30DM",
+    "30DK",
+    "30DH",
+    "30DE"
+   ],
+   "series_title": "Molecular basis of dynein adaptor recognition"
+  },
+  {
+   "id": "9RCT",
+   "count": 1
+  },
+  {
+   "id": "30FW",
+   "count": 3,
+   "ids": [
+    "30FW",
+    "30FU",
+    "30EM"
+   ],
+   "series_title": "Structural basis of dynein interaction with diverse activating adaptors"
+  },
+  {
+   "id": "33SN",
+   "count": 1
+  },
+  {
+   "id": "28NA",
+   "count": 1
+  },
+  {
+   "id": "32CS",
+   "count": 1
+  },
+  {
+   "id": "28KR",
+   "count": 2,
+   "ids": [
+    "28KR",
+    "28KF"
+   ],
+   "series_title": "CryoEM structure of FATP2 with adenylate intermediate"
+  },
+  {
+   "id": "9U0D",
+   "count": 3,
+   "ids": [
+    "9U0D",
+    "9U0C",
+    "9U0B"
+   ],
+   "series_title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor…"
+  },
+  {
+   "id": "9T9T",
+   "count": 1
+  },
+  {
+   "id": "9T9Q",
+   "count": 1
+  }
+ ],
+ "summary": {
+  "days": 12,
+  "entries": 60,
+  "series": 20,
+  "methods": [
+   {
+    "name": "Cryo-EM",
+    "count": 32
+   },
+   {
+    "name": "X-ray crystallography",
+    "count": 16
+   },
+   {
+    "name": "Bio-SAXS",
+    "count": 11
+   },
+   {
+    "name": "NMR",
+    "count": 1
+   }
+  ],
+  "funders": [
+   {
+    "name": "Wellcome",
+    "count": 31
+   },
+   {
+    "name": "MRC",
+    "count": 28
+   },
+   {
+    "name": "UKRI",
+    "count": 24
+   },
+   {
+    "name": "BBSRC",
+    "count": 10
+   },
+   {
+    "name": "Royal Society",
+    "count": 1
+   },
+   {
+    "name": "Cancer Research UK",
+    "count": 1
+   }
+  ],
+  "places": [
+   {
+    "name": "X-ray datasets from Diamond's MX beamlines",
+    "count": 16,
+    "detail": "I04 (5) · I03 (4) · I24 (4) · I04-1 (2) · I23 (1)"
+   },
+   {
+    "name": "SAXS datasets from Diamond's B21",
+    "count": 11,
+    "detail": ""
+   }
+  ],
+  "with_paper": 44
+ },
  "entries": [
   {
    "id": "9U16",
@@ -68,7 +348,7 @@
    ],
    "released": "2026-12-09",
    "reasons": [
-    "Data collected at Diamond"
+    "Data collected at Diamond I04"
    ],
    "funders": [
     {
@@ -85,7 +365,10 @@
     "year": null,
     "doi": "10.1016/j.ibmbio.2026.100003",
     "authors": "Gregory, K.S. … Acharya, K.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I04"
+   ]
   },
   {
    "id": "9U15",
@@ -97,7 +380,7 @@
    ],
    "released": "2026-12-09",
    "reasons": [
-    "Data collected at Diamond"
+    "Data collected at Diamond I04"
    ],
    "funders": [
     {
@@ -114,7 +397,10 @@
     "year": null,
     "doi": "10.1016/j.ibmbio.2026.100003",
     "authors": "Gregory, K.S. … Acharya, K.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I04"
+   ]
   },
   {
    "id": "9TZR",
@@ -127,7 +413,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by BBSRC, Royal Society",
-    "Data collected at Diamond"
+    "Data collected at Diamond I04"
    ],
    "funders": [
     {
@@ -148,7 +434,10 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I04"
+   ]
   },
   {
    "id": "9TZO",
@@ -161,7 +450,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I04"
    ],
    "funders": [
     {
@@ -178,7 +467,10 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I04"
+   ]
   },
   {
    "id": "9TZN",
@@ -191,7 +483,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I04"
    ],
    "funders": [
     {
@@ -208,7 +500,10 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I04"
+   ]
   },
   {
    "id": "9TGB",
@@ -257,7 +552,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by Wellcome",
-    "Data collected at Diamond"
+    "Data collected at Diamond I04-1"
    ],
    "funders": [
     {
@@ -274,7 +569,10 @@
     "year": null,
     "doi": "",
     "authors": "Ward, S.E. … Roe, S.M."
-   }
+   },
+   "beamlines": [
+    "Diamond I04-1"
+   ]
   },
   {
    "id": "9TDP",
@@ -287,7 +585,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I03"
    ],
    "funders": [
     {
@@ -304,7 +602,10 @@
     "year": null,
     "doi": "",
     "authors": "Kaur, A. … Williams, S.J."
-   }
+   },
+   "beamlines": [
+    "Diamond I03"
+   ]
   },
   {
    "id": "9TDO",
@@ -317,7 +618,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I03"
    ],
    "funders": [
     {
@@ -334,7 +635,10 @@
     "year": null,
     "doi": "",
     "authors": "Kaur, A. … Williams, S.J."
-   }
+   },
+   "beamlines": [
+    "Diamond I03"
+   ]
   },
   {
    "id": "9RCT",
@@ -347,7 +651,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Part-funded by BBSRC, UKRI, EPSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I03"
    ],
    "funders": [
     {
@@ -376,7 +680,10 @@
     "year": null,
     "doi": "",
     "authors": "Berreur, J. … Green, A."
-   }
+   },
+   "beamlines": [
+    "Diamond I03"
+   ]
   },
   {
    "id": "50RU",
@@ -485,7 +792,7 @@
    "released": "2026-12-09",
    "reasons": [
     "Funded by British Heart Foundation",
-    "Data collected at Diamond"
+    "Data collected at Diamond I24"
    ],
    "funders": [
     {
@@ -502,7 +809,10 @@
     "year": null,
     "doi": "10.64898/2026.07.07.736929",
     "authors": "Otani, Y. … Goult, B.T."
-   }
+   },
+   "beamlines": [
+    "Diamond I24"
+   ]
   },
   {
    "id": "32CS",
@@ -514,7 +824,7 @@
    ],
    "released": "2026-12-09",
    "reasons": [
-    "Data collected at Diamond"
+    "Data collected at Diamond I04-1"
    ],
    "funders": [
     {
@@ -531,7 +841,10 @@
     "year": 2026,
     "doi": "10.1021/jacs.6c16278",
     "authors": "Bocquet, N. … Lucking, U."
-   }
+   },
+   "beamlines": [
+    "Diamond I04-1"
+   ]
   },
   {
    "id": "31CG",
@@ -1876,7 +2189,7 @@
    "released": "2026-12-02",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I24"
    ],
    "funders": [
     {
@@ -1893,7 +2206,10 @@
     "year": null,
     "doi": "10.1021/acs.biochem.6c00635",
     "authors": "Zukowska, J. … Acharya, K.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I24"
+   ]
   },
   {
    "id": "9U0C",
@@ -1906,7 +2222,7 @@
    "released": "2026-12-02",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I24"
    ],
    "funders": [
     {
@@ -1923,7 +2239,10 @@
     "year": null,
     "doi": "10.1021/acs.biochem.6c00635",
     "authors": "Zukowska, J. … Acharya, K.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I24"
+   ]
   },
   {
    "id": "9U0B",
@@ -1936,7 +2255,7 @@
    "released": "2026-12-02",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I24"
    ],
    "funders": [
     {
@@ -1953,7 +2272,10 @@
     "year": null,
     "doi": "10.1021/acs.biochem.6c00635",
     "authors": "Zukowska, J. … Acharya, K.R."
-   }
+   },
+   "beamlines": [
+    "Diamond I24"
+   ]
   },
   {
    "id": "9T9T",
@@ -1966,7 +2288,7 @@
    "released": "2026-12-02",
    "reasons": [
     "Funded by UKRI",
-    "Data collected at Diamond"
+    "Data collected at Diamond I23"
    ],
    "funders": [
     {
@@ -1983,7 +2305,10 @@
     "year": null,
     "doi": "",
     "authors": "Frustaci, S. … Isupov, M.N."
-   }
+   },
+   "beamlines": [
+    "Diamond I23"
+   ]
   },
   {
    "id": "9T9Q",
@@ -1996,7 +2321,7 @@
    "released": "2026-12-02",
    "reasons": [
     "Funded by BBSRC",
-    "Data collected at Diamond"
+    "Data collected at Diamond I03"
    ],
    "funders": [
     {
@@ -2013,7 +2338,10 @@
     "year": null,
     "doi": "",
     "authors": "Zhang, Z. … Schofield, C.J."
-   }
+   },
+   "beamlines": [
+    "Diamond I03"
+   ]
   }
  ]
 }
