@@ -71,6 +71,7 @@ content:
       - { name: author, label: Author, type: string }
       - { name: summary, label: Summary, type: text, description: One or two sentences for lists and the home page. }
       - { name: image, label: Image, type: image, description: Optional. Only use photos of people with their permission., options: { media: images } }
+      - { name: image_alt, label: Image description (for screen readers), type: string, description: Optional. One sentence saying what the image shows. }
       - name: attachments
         label: Attachments (PDFs, posters, programmes)
         type: object
