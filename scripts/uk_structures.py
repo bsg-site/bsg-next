@@ -397,10 +397,38 @@ def backfill_sasbdb(entries: list[dict]) -> None:
         time.sleep(0.2)
 
 
+def summary(entries: list[dict], updated: str) -> dict:
+    """Headline numbers for the display mode's summary slide."""
+    from collections import Counter
+    dates = sorted(e["released"] for e in entries if e.get("released"))
+    days = (dt.date.fromisoformat(updated) - dt.date.fromisoformat(dates[0])).days if dates and updated else None
+    methods = Counter(e.get("method", "") for e in entries)
+    funders = Counter()
+    for e in entries:
+        names = {funder_short(f["name"]) for f in e.get("funders", []) if f.get("country") in UK_COUNTRIES}
+        funders.update(n for n in names if n)
+    places = Counter()
+    for e in entries:
+        for r in e.get("reasons", []):
+            if "Diamond" in r:
+                places["Diamond Light Source"] += 1
+            elif r.startswith("Measured at "):
+                places[r.removeprefix("Measured at ")] += 1
+    real_paper = sum(1 for e in entries if ((e.get("paper") or {}).get("title") or "").strip().lower() not in ("", *PLACEHOLDER_TITLES))
+    return {
+        "days": days, "entries": len(entries), "series": len(cards(entries)),
+        "methods": [{"name": m, "count": n} for m, n in methods.most_common()],
+        "funders": [{"name": m, "count": n} for m, n in funders.most_common(6)],
+        "places": [{"name": m, "count": n} for m, n in places.most_common(3)],
+        "with_paper": real_paper,
+    }
+
+
 def write_feed(entries: list[dict], updated: str) -> None:
     # "home": the home page strip; "kiosk": every card, in the same alternating order, for /latest/kiosk/.
     FEED.write_text(json.dumps({"updated": updated, "home": home_selection(entries),
-                                "kiosk": home_selection(entries, None), "entries": entries},
+                                "kiosk": home_selection(entries, None), "summary": summary(entries, updated),
+                                "entries": entries},
                                indent=1, ensure_ascii=False) + "\n")
 
 

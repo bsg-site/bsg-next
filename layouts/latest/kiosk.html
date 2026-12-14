@@ -15,13 +15,22 @@
 {{- range $feed.entries }}
   {{- $img := "" }}
   {{- with .image }}{{ if fileExists (printf "static/%s" .) }}{{ $img = . | relURL }}{{ end }}{{ end }}
+  {{- $qr := (images.QR .url (dict "level" "medium" "scale" 4 "targetDir" "images/qr")).RelPermalink }}
+  {{- $qrPaper := "" }}
+  {{- with .paper }}{{ with .doi }}{{ $qrPaper = (images.QR (printf "https://doi.org/%s" .) (dict "level" "medium" "scale" 4 "targetDir" "images/qr")).RelPermalink }}{{ end }}{{ end }}
   {{- $entries = $entries | append (dict
       "id" .id "db" .db "title" .title "method" .method "resolution" .resolution
       "released" .released "reasons" .reasons "url" .url "img" $img "paper" .paper
+      "qr" $qr "qrPaper" $qrPaper
       "tech" (index (.techniques | default (slice "other")) 0)) }}
 {{- end }}
 {{- $slides := $feed.kiosk | default slice }}
 {{- if not $slides }}{{ range $feed.entries }}{{ $slides = $slides | append (dict "id" .id "count" 1) }}{{ end }}{{ end }}
+{{- $qrOpts := dict "level" "medium" "scale" 4 "targetDir" "images/qr" }}
+{{- $siteQR := (images.QR (absURL "latest/") $qrOpts).RelPermalink }}
+{{- $joinQR := (images.QR (absURL "about/join/") $qrOpts).RelPermalink }}
+{{- $sum := $feed.summary }}
+{{- $nextMeeting := index (partial "fn/upcoming-meetings.html" .) 0 }}
 {{- $counts := dict }}
 {{- range $entries }}{{ $counts = merge $counts (dict .method (add (index $counts .method | default 0) 1)) }}{{ end }}
 <!doctype html>
@@ -49,6 +58,12 @@
   #k-progress.run { transition: transform linear; }
   .k-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .k-clamp-4 { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  #k-3d { opacity: 0; transition: opacity 1.2s; pointer-events: none; }
+  #k-3d.ready { opacity: 1; }
+  #k-3d .msp-layout-standard { border: 0 !important; }
+  #k-3d .msp-viewport-controls, #k-3d .msp-highlight-toast-wrapper { display: none !important; }
+  #k-card.on, #k-card .on { display: flex; }
+  #k-overlay > * { grid-area: 1 / 1; }
   #k-paused { display: none; }
   body.paused #k-paused { display: block; }
 </style>
@@ -61,6 +76,7 @@
       <h1 class="font-display text-[2.3em] leading-tight font-semibold text-white">New from UK structural biology</h1>
       <p class="text-[1.05em] text-slate-300">Released in the PDB and SASBDB in recent weeks · from UK-funded research or measured at UK facilities</p>
     </div>
+    <img src="{{ $siteQR }}" alt="QR code for biostructures.org.uk/latest" class="h-[8vh] w-auto rounded-md bg-white p-1">
     <div class="text-right text-[1em] text-slate-300">
       <p class="font-display text-[1.6em] font-semibold text-brand-300">biostructures.org.uk/latest</p>
       <p>{{ len $entries }} entries:{{ range $m, $n := $counts }} <span class="whitespace-nowrap">{{ $n }} {{ $m }}</span>{{ end }}</p>
@@ -83,10 +99,80 @@
     </ul>
 
     <div id="k-overlay" class="absolute inset-0 grid place-items-center bg-slate-950/60">
+      <article id="k-card" class="hidden h-[86%] w-[86%] overflow-hidden rounded-3xl bg-white p-[3.5%] text-slate-900 shadow-2xl">
+        {{- with $sum }}
+        <section id="k-summary" class="hidden h-full flex-col gap-[2.5vh]">
+          <div class="flex items-start gap-[2vw]">
+            <div class="flex-1">
+              <p class="text-[1.15em] font-semibold tracking-wide text-accent-600 uppercase">{{ with .days }}The last {{ . }} days{{ else }}Recent weeks{{ end }}</p>
+              <h2 class="font-display text-[2.6em] leading-tight font-semibold text-slate-900">{{ .entries }} new structures and datasets from UK science</h2>
+              <p class="mt-[1vh] text-[1.2em] text-slate-600">Released in the PDB and SASBDB by UK-funded groups or measured at UK facilities{{ with .with_paper }}; {{ . }} already come with a published paper{{ end }}.</p>
+            </div>
+            <figure class="text-center"><img src="{{ $siteQR }}" alt="" class="h-[14vh] w-auto"><figcaption class="text-[0.85em] text-slate-500">See them all</figcaption></figure>
+          </div>
+          <div class="grid min-h-0 flex-1 grid-cols-2 gap-[3vw]">
+            <div>
+              <h3 class="mb-[1.2vh] text-[1em] font-semibold text-slate-500 uppercase">By technique</h3>
+              {{- $max := 1 }}{{ range .methods }}{{ $max = math.Max $max .count }}{{ end }}
+              <ul class="space-y-[1vh]">
+                {{- range .methods }}
+                <li>
+                  <p class="flex justify-between text-[1.2em] font-semibold"><span>{{ .name }}</span><span class="tabular-nums">{{ .count }}</span></p>
+                  <div class="mt-[0.3vh] h-[1.3vh] rounded-full bg-slate-100"><div class="h-full rounded-full bg-brand-500" style="width:{{ math.Max 2 (div (mul 100.0 .count) $max) }}%"></div></div>
+                </li>
+                {{- end }}
+              </ul>
+            </div>
+            <div class="space-y-[3vh]">
+              {{- with .funders }}
+              <div>
+                <h3 class="mb-[1.2vh] text-[1em] font-semibold text-slate-500 uppercase">UK funders named most often</h3>
+                <ul class="flex flex-wrap gap-[0.6em]">
+                  {{- range . }}<li class="rounded-full bg-brand-50 px-[0.9em] py-[0.3em] text-[1.15em] font-semibold text-brand-800">{{ .name }} <span class="font-normal text-brand-700 tabular-nums">{{ .count }}</span></li>{{ end }}
+                </ul>
+              </div>
+              {{- end }}
+              {{- with .places }}
+              <div>
+                <h3 class="mb-[1.2vh] text-[1em] font-semibold text-slate-500 uppercase">Data from UK facilities</h3>
+                <ul class="space-y-1 text-[1.3em]">{{ range . }}<li><span class="font-semibold tabular-nums">{{ .count }}</span> measured at {{ .name }}</li>{{ end }}</ul>
+              </div>
+              {{- end }}
+            </div>
+          </div>
+        </section>
+        {{- end }}
+        <section id="k-join" class="hidden h-full flex-col gap-[2.5vh]">
+          <div class="flex items-start gap-[2vw]">
+            <img src="{{ "images/bsg-logo.png" | relURL }}" alt="" class="h-[11vh] w-auto">
+            <div class="flex-1">
+              <p class="text-[1.15em] font-semibold tracking-wide text-accent-600 uppercase">Many techniques, one community</p>
+              <h2 class="font-display text-[2.6em] leading-tight font-semibold text-slate-900">Join the Biological Structures Group</h2>
+            </div>
+            <figure class="text-center"><img src="{{ $joinQR }}" alt="" class="h-[14vh] w-auto"><figcaption class="text-[0.85em] text-slate-500">How to join</figcaption></figure>
+          </div>
+          <p class="max-w-[62ch] text-[1.3em] text-slate-700">The UK home for structural biology in all its forms: crystallography, cryo-EM, SAXS, NMR, mass spectrometry, imaging, modelling and drug design. Meetings, prizes for early-career scientists, training and news.</p>
+          <p class="max-w-[62ch] text-[1.15em] text-slate-600">There is no separate fee: join the British Crystallographic Association and choose Biological Structure as your group.</p>
+          <div class="mt-auto flex items-end gap-[2vw]">
+            {{- with $nextMeeting }}{{ $m := . }}
+            {{- $mQR := (images.QR .Permalink $qrOpts).RelPermalink }}
+            <figure class="text-center"><img src="{{ $mQR }}" alt="" class="h-[14vh] w-auto"><figcaption class="text-[0.85em] text-slate-500">Next meeting</figcaption></figure>
+            <div class="pb-[0.5vh]">
+              <p class="text-[0.95em] font-semibold text-slate-500 uppercase">Next meeting</p>
+              <p class="font-display text-[1.5em] font-semibold text-slate-900">{{ .Params.short | default .Title }}</p>
+              <p class="text-[1.15em] text-slate-600">{{ with .Params.start }}{{ $a := time.AsTime . }}{{ with $m.Params.end }}{{ $b := time.AsTime . }}{{ if eq ($a.Format "2006-01") ($b.Format "2006-01") }}{{ $a.Day }}–{{ $b | time.Format "2 January 2006" }}{{ else }}{{ $a | time.Format "2 January" }}–{{ $b | time.Format "2 January 2006" }}{{ end }}{{ else }}{{ $a | time.Format "2 January 2006" }}{{ end }}{{ else }}Date to be confirmed{{ end }}{{ with .Params.venue }} · {{ . }}{{ end }}</p>
+            </div>
+            {{- end }}
+            <p class="ml-auto pb-[0.5vh] font-display text-[1.7em] font-semibold text-brand-700">biostructures.org.uk</p>
+          </div>
+        </section>
+      </article>
       <article id="k-panel" class="grid h-[86%] w-[86%] grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] overflow-hidden rounded-3xl bg-white text-slate-900 shadow-2xl">
-        <div class="grid min-h-0 place-items-center bg-white p-[3%]">
+        <div class="relative grid min-h-0 place-items-center bg-white p-[3%]">
           <img id="k-img" src="data:," alt="" class="max-h-full max-w-full object-contain">
           <div id="k-noimg" class="hidden font-display text-[3em] font-semibold text-brand-700"></div>
+          <div id="k-3d" class="absolute inset-0"></div>
+          <p id="k-3d-note" class="absolute bottom-2 left-3 text-[0.75em] text-slate-400"></p>
         </div>
         <div class="flex min-h-0 flex-col gap-[1.6vh] border-l border-slate-200 p-[3%]">
           <p id="k-meta" class="text-[1.15em] font-semibold tracking-wide text-accent-600 uppercase"></p>
@@ -94,7 +180,11 @@
           <p id="k-series" class="text-[1em] text-slate-600"></p>
           <div id="k-reasons" class="space-y-1 text-[1.1em] text-slate-700"></div>
           <div id="k-paper" class="mt-auto border-t border-slate-200 pt-[1.6vh] text-[1em] text-slate-600"></div>
-          <p class="text-[0.95em] text-slate-500"><span id="k-url" class="font-semibold text-brand-700"></span></p>
+          <div class="flex items-end justify-between gap-[1.2vw]">
+            <figure class="text-center"><img id="k-qr" src="data:," alt="" class="h-[12vh] w-auto"><figcaption id="k-qr-label" class="text-[0.8em] text-slate-500"></figcaption></figure>
+            <p class="min-w-0 flex-1 pb-[0.4em] text-center text-[0.95em] text-slate-500"><span id="k-url" class="font-semibold break-all text-brand-700"></span></p>
+            <figure id="k-qr-paper-box" class="text-center"><img id="k-qr-paper" src="data:," alt="" class="h-[12vh] w-auto"><figcaption class="text-[0.8em] text-slate-500">Paper</figcaption></figure>
+          </div>
         </div>
       </article>
     </div>
@@ -108,6 +198,7 @@
   <div class="mt-[0.8vh] h-1 w-full overflow-hidden rounded bg-slate-800"><div id="k-progress" class="h-full w-full bg-brand-400" style="transform:scaleX(0)"></div></div>
 </div>
 
+<script>window.KIOSK_MOLSTAR = {{ dict "js" ("vendor/molstar/molstar.js" | relURL) "css" ("vendor/molstar/molstar.css" | relURL) | jsonify | safeJS }};</script>
 <script type="application/json" id="k-data">{{ dict "entries" $entries "slides" $slides | jsonify | safeJS }}</script>
 <script>
 (function () {
@@ -116,8 +207,12 @@
   var byId = {};
   data.entries.forEach(function (e) { byId[e.id] = e; });
   var slides = data.slides.filter(function (s) { return byId[s.id]; });
+  // Summary first, entries, then the invitation to join.
+  var seq = [];
+  if (document.getElementById("k-summary")) seq.push({ card: "k-summary" });
+  seq = seq.concat(slides, [{ card: "k-join" }]);
   var params = new URLSearchParams(location.search);
-  var SLIDE = Math.max(5, Number(params.get("seconds")) || 14) * 1000;
+  var SLIDE = Math.min(20, Math.max(5, Number(params.get("seconds")) || 14)) * 1000;   // never more than 20 s an entry
   var GRID = 7000;   // the overview, at the start and end of each cycle
   var GAP = 1200;    // back to the grid between entries, with the next tiles lit
 
@@ -176,7 +271,58 @@
       p.appendChild(el("p", "Paper not yet published"));
     }
     $("k-url").textContent = e.url.replace(/^https?:\/\/(www\.)?/, "");
+    $("k-qr").src = e.qr; $("k-qr-label").textContent = e.db + " entry";
+    var hasPaper = e.qrPaper && e.paper && !/^to be published$/i.test(e.paper.title || "");
+    $("k-qr-paper-box").style.visibility = hasPaper ? "visible" : "hidden";
+    if (hasPaper) $("k-qr-paper").src = e.qrPaper;
+    show3d(e);
   }
+
+  // ---- Slow rotation for PDB entries (Mol*), over the static picture once loaded ----
+  // One viewer is kept for the whole cycle and reused; the page reloads after each cycle.
+  var M = window.KIOSK_MOLSTAR, viewer = null, viewerReady = null, token = 0, spinTimer = null;
+  function loadScript(src, css) {
+    return new Promise(function (ok, fail) {
+      var l = document.createElement("link"); l.rel = "stylesheet"; l.href = css; document.head.appendChild(l);
+      var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s);
+    });
+  }
+  function getViewer() {
+    if (!viewerReady) {
+      viewerReady = loadScript(M.js, M.css).then(function () {
+        return window.molstar.Viewer.create($("k-3d"), {
+          layoutIsExpanded: false, layoutShowControls: false, layoutShowRemoteState: false,
+          layoutShowSequence: false, layoutShowLog: false, layoutShowLeftPanel: false,
+          viewportShowExpand: false, viewportShowControls: false, viewportShowSettings: false,
+          viewportShowSelectionMode: false, viewportShowAnimation: false, viewportShowTrajectoryControls: false,
+          pdbProvider: "pdbe"
+        });
+      }).then(function (v) {
+        viewer = v; window.kioskViewer = v;   // for checking from the browser console
+        v.plugin.canvas3d && v.plugin.canvas3d.setProps({ renderer: { backgroundColor: 0xffffff }, camera: { helper: { axes: { name: "off", params: {} } } } });
+        return v;
+      });
+    }
+    return viewerReady;
+  }
+  function spin(on) {
+    if (viewer && viewer.plugin.canvas3d) viewer.plugin.canvas3d.setProps({ trackball: { animate: on ? { name: "spin", params: { speed: 0.12 } } : { name: "off", params: {} } } });
+  }
+  // Turn slowly for 6 s, rest for 2.5 s, and so on, so people can take in the view.
+  function rhythm() { clearTimeout(spinTimer); spin(true); spinTimer = setTimeout(function () { spin(false); spinTimer = setTimeout(rhythm, 2500); }, 6000); }
+  function show3d(e) {
+    var my = ++token, box = $("k-3d");
+    box.classList.remove("ready"); clearTimeout(spinTimer); spin(false); $("k-3d-note").textContent = "";
+    if (e.db !== "PDB" || params.get("rotate") !== "on") return;   // 3D rotation: work in progress, off unless ?rotate=on
+    getViewer().then(function (v) {
+      if (my !== token) return;
+      return v.plugin.clear().then(function () { return v.loadPdb(e.id.toLowerCase()); }).then(function () {
+        if (my !== token) return;
+        box.classList.add("ready"); $("k-3d-note").textContent = "3D: Mol* · coordinates from PDBe"; rhythm();
+      });
+    }).catch(function () { /* keep the static picture */ });
+  }
+  function hide3d() { token++; $("k-3d").classList.remove("ready"); clearTimeout(spinTimer); spin(false); }
 
   function light(ids) {
     Array.prototype.forEach.call(grid.children, function (li) { li.classList.remove("on"); });
@@ -211,7 +357,7 @@
   function schedule(fn, ms) { clearTimeout(timer); timer = setTimeout(fn, ms); }
 
   function showGrid() {
-    phase = "grid"; overlay.classList.remove("show"); light(null);
+    phase = "grid"; overlay.classList.remove("show"); hide3d(); light(null);
     $("k-count").textContent = slides.length + " highlights from " + data.entries.length + " entries";
     runProgress(GRID);
     schedule(next, GRID);
@@ -219,15 +365,20 @@
 
   function next() {
     i += 1;
-    if (i >= slides.length) { endCycle(); return; }
-    var s = slides[i];
-    phase = "gap"; overlay.classList.remove("show"); light(s.ids || [s.id]);
+    if (i >= seq.length) { endCycle(); return; }
+    var s = seq[i];
+    phase = "gap"; overlay.classList.remove("show"); hide3d(); light(s.card ? null : (s.ids || [s.id]));
     schedule(function () { show(s); }, GAP);
   }
 
   function show(s) {
-    phase = "slide"; fill(s); overlay.classList.add("show"); zoomFrom(s.id);
-    $("k-count").textContent = (i + 1) + " / " + slides.length;
+    phase = "slide";
+    var card = $("k-card");
+    card.classList.toggle("on", !!s.card); panel.classList.toggle("hidden", !!s.card);
+    ["k-summary", "k-join"].forEach(function (id) { var x = $(id); if (x) x.classList.toggle("on", s.card === id); });
+    overlay.classList.add("show");
+    if (s.card) { $("k-count").textContent = ""; }
+    else { fill(s); zoomFrom(s.id); $("k-count").textContent = (slides.indexOf(s) + 1) + " / " + slides.length; }
     runProgress(SLIDE);
     schedule(next, SLIDE);
   }
@@ -245,9 +396,9 @@
 
   function step(d) {
     if (phase === "grid" && d < 0) return;
-    i = Math.max(-1, Math.min(slides.length - 1, i + (d > 0 ? 0 : -2)));
+    i = Math.max(-1, Math.min(seq.length - 1, i + (d > 0 ? 0 : -2)));
     next();
-    if (paused) { clearTimeout(timer); if (phase === "gap") show(slides[i]); clearTimeout(timer); progress.classList.remove("run"); }
+    if (paused) { clearTimeout(timer); if (phase === "gap") show(seq[i]); clearTimeout(timer); progress.classList.remove("run"); }
   }
   document.addEventListener("keydown", function (ev) {
     if (ev.key === " ") {
