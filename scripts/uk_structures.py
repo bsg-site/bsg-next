@@ -443,6 +443,9 @@ def download_images(dest: Path) -> None:
     dest.mkdir(parents=True, exist_ok=True)
     feed = json.loads(FEED.read_text()) if FEED.exists() else {"entries": []}
     wanted, failed = 0, {"RCSB": 0, "SASBDB": 0}
+    # A whole run normally takes seconds. On 14 Dec 2026 one download hung for over ten
+    # minutes and held up the deploy, so stop after a few minutes and build with what we have.
+    deadline = time.monotonic() + 240
     for e in feed["entries"]:
         if e.get("db") == "PDB":
             source, url = "RCSB", RCSB_IMAGE.format(id=e["id"].lower())
@@ -454,9 +457,12 @@ def download_images(dest: Path) -> None:
         target = dest / Path(e.get("image") or f"{e['id'].lower()}.jpeg").name
         if target.exists():
             continue
+        if time.monotonic() > deadline:
+            failed[source] += 1
+            continue
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "bsg-website-feed"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 target.write_bytes(r.read())
         except Exception as err:
             failed[source] += 1

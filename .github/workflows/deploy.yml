@@ -42,6 +42,8 @@ jobs:
         run: npm ci
       - name: Download images for the UK structures feed
         run: python3 scripts/uk_structures.py --images static/images/latest
+        timeout-minutes: 6       # a hung download must not hold up the deploy;
+        continue-on-error: true  # cards without an image show the method name instead
       - id: pages
         uses: actions/configure-pages@v6
       - name: Build
