@@ -3,7 +3,17 @@
 {{- $feed := hugo.Data.uk_structures }}
 <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
   <div class="prose-bsg">{{ .Content }}</div>
-  {{- with $feed.updated }}<p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated {{ time.AsTime . | time.Format "2 January 2006" }}.</p>{{ end }}
+  <div class="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+    {{- with $feed.updated }}<p class="text-sm text-slate-500 dark:text-slate-400">Last updated {{ time.AsTime . | time.Format "2 January 2006" }}.</p>{{ end }}
+    {{- /* Display mode for screens at open days and meetings: the display itself, and how to set a screen up */}}
+    <p class="flex flex-wrap items-center gap-3 text-sm">
+      <a href="{{ "latest/kiosk/" | relURL }}" class="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-3 py-1.5 font-semibold text-white hover:bg-brand-700 dark:bg-brand-500 dark:text-slate-950 dark:hover:bg-brand-400">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        Show on a screen
+      </a>
+      <a href="{{ "latest/kiosk-mode/" | relURL }}" class="font-semibold text-brand-700 hover:underline dark:text-brand-300">How to set up a screen</a>
+    </p>
+  </div>
   <div class="mt-8">{{ partial "technique-filter.html" "#latest-list" }}</div>
   <ul id="latest-list" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
     {{- range $feed.entries }}
