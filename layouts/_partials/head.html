@@ -25,6 +25,9 @@
 {{- /* Link previews (social media, chat apps, email) */}}
 {{- $img := "images/social-card.png" }}
 {{- with .Params.image }}{{ $img = strings.TrimPrefix "/" . }}{{ end }}
+{{- /* social_image: a picture made for link previews only (not shown on the page), e.g. larger
+       structures that stay readable in LinkedIn's small thumbnail */}}
+{{- with .Params.social_image }}{{ $img = strings.TrimPrefix "/" . }}{{ end }}
 <meta property="og:site_name" content="{{ site.Title }}">
 <meta property="og:title" content="{{ cond .IsHome site.Title .Title }}">
 <meta property="og:description" content="{{ $desc }}">

@@ -5,6 +5,7 @@ author: "David Aragao"
 summary: "A free display of the latest structures from UK science, for screens at open days, meetings, department corridors and facility foyers: open one web address and it runs by itself."
 image: /images/news/2026-12-14-display-mode.jpg
 image_alt: "The display: a dark screen with a grid of colourful protein structures and SAXS curves, headed 'New from UK structural biology'."
+social_image: /images/news/2026-12-14-display-mode-card.jpg
 ---
 
 Every week this site collects the structures and datasets newly released from UK science: entries in the Protein Data Bank funded by UK organisations or with data collected at Diamond, and SAXS datasets measured at UK facilities. They are listed on the [New UK structures](/latest/) page, and now there is also a version made for screens.

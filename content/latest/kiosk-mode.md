@@ -1,6 +1,7 @@
 ---
 title: "Show new UK structures on a screen"
 description: "Run the BSG's display of new UK structures on a screen at an open day, a meeting or in a corridor: full screen in any browser, with set-up steps for Windows, Mac, Linux, Raspberry Pi and tablets."
+social_image: /images/news/2026-12-14-display-mode-card.jpg
 ---
 
 The display mode shows the [new UK structures](/latest/) on a screen that runs by itself: at an open day, on a meeting stand, in a departmental corridor or a facility's foyer. It needs only a browser and an internet connection, and there is nothing to install, log into or pay for.
