@@ -1,5 +1,62 @@
 {
  "updated": "2026-12-14",
+ "home": [
+  {
+   "id": "9TGB",
+   "count": 1
+  },
+  {
+   "id": "SASDYZ3",
+   "count": 11,
+   "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+  },
+  {
+   "id": "50RU",
+   "count": 1
+  },
+  {
+   "id": "9U16",
+   "count": 2,
+   "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
+  },
+  {
+   "id": "33YQ",
+   "count": 2,
+   "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
+  },
+  {
+   "id": "9TZR",
+   "count": 3,
+   "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
+  },
+  {
+   "id": "31CG",
+   "count": 3,
+   "series_title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly"
+  },
+  {
+   "id": "9TEM",
+   "count": 1
+  },
+  {
+   "id": "31AH",
+   "count": 1
+  },
+  {
+   "id": "9TDP",
+   "count": 2,
+   "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
+  },
+  {
+   "id": "30FY",
+   "count": 19,
+   "series_title": "Molecular basis of dynein adaptor recognition"
+  },
+  {
+   "id": "9RCT",
+   "count": 1
+  }
+ ],
  "entries": [
   {
    "id": "9U16",
@@ -1600,7 +1657,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDYZ3/"
+   "url": "https://www.sasbdb.org/data/SASDYZ3/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdyz3.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDYZ3_dat_img.png"
   },
   {
    "id": "SASDYC4",
@@ -1614,7 +1677,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDYC4/"
+   "url": "https://www.sasbdb.org/data/SASDYC4/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdyc4.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDYC4_dat_img.png"
   },
   {
    "id": "SASDYB4",
@@ -1628,7 +1697,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDYB4/"
+   "url": "https://www.sasbdb.org/data/SASDYB4/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdyb4.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDYB4_dat_img.png"
   },
   {
    "id": "SASDYA4",
@@ -1642,7 +1717,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDYA4/"
+   "url": "https://www.sasbdb.org/data/SASDYA4/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdya4.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDYA4_dat_img.png"
   },
   {
    "id": "SASDY94",
@@ -1656,7 +1737,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY94/"
+   "url": "https://www.sasbdb.org/data/SASDY94/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy94.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY94_dat_img.png"
   },
   {
    "id": "SASDY84",
@@ -1670,7 +1757,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY84/"
+   "url": "https://www.sasbdb.org/data/SASDY84/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy84.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY84_dat_img.png"
   },
   {
    "id": "SASDY64",
@@ -1684,7 +1777,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY64/"
+   "url": "https://www.sasbdb.org/data/SASDY64/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy64.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY64_dat_img.png"
   },
   {
    "id": "SASDY54",
@@ -1698,7 +1797,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY54/"
+   "url": "https://www.sasbdb.org/data/SASDY54/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy54.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY54_dat_img.png"
   },
   {
    "id": "SASDY44",
@@ -1712,7 +1817,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY44/"
+   "url": "https://www.sasbdb.org/data/SASDY44/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy44.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY44_dat_img.png"
   },
   {
    "id": "SASDY34",
@@ -1726,7 +1837,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY34/"
+   "url": "https://www.sasbdb.org/data/SASDY34/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy34.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY34_dat_img.png"
   },
   {
    "id": "SASDY24",
@@ -1740,7 +1857,13 @@
    "reasons": [
     "Measured at Diamond Light Source B21"
    ],
-   "url": "https://www.sasbdb.org/data/SASDY24/"
+   "url": "https://www.sasbdb.org/data/SASDY24/",
+   "series": {
+    "key": "sasbdb-project:tuning the open-close equilibrium of cereblon with small molecules influences protein degradation",
+    "title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
+   },
+   "image": "images/latest/sasdy24.png",
+   "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY24_dat_img.png"
   },
   {
    "id": "9U0D",
