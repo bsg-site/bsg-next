@@ -277,6 +277,7 @@ def sasbdb_new(since: dt.date, max_fetch: int) -> list[dict]:
             }
             if project.get("title"):
                 entry["series"] = {"key": f"sasbdb-project:{series_title.lower()}", "title": series_title}
+            add_sasbdb_plot(entry, d)
             if pub.get("title"):
                 entry["paper"] = {"title": pub.get("title", "").rstrip("."), "journal": pub.get("journal") or "",
                                   "year": (pub.get("published_date") or "")[:4], "doi": pub.get("doi") or "",
@@ -366,19 +367,30 @@ def keep(items: dict, keep_days: int, max_items: int, today: dt.date) -> list[di
     return [e for e in newest_first if e["id"] in chosen]
 
 
-def backfill_sasbdb_series(entries: list[dict]) -> None:
-    """Add the SASBDB project title to entries saved before series were recorded (one request each)."""
+def add_sasbdb_plot(entry: dict, summary: dict) -> None:
+    """Use SASBDB's scattering-curve plot (log intensity against q) as the card image."""
+    url = summary.get("intensities_log_plot") or ""
+    if url.startswith("https://"):
+        entry["image"] = f"images/latest/{entry['id'].lower()}.png"
+        entry["image_url"] = url
+
+
+def backfill_sasbdb(entries: list[dict]) -> None:
+    """Add the project title and scattering plot to SASBDB entries saved before these were recorded (one request each)."""
     for e in entries:
-        if e.get("db") != "SASBDB" or e.get("series"):
+        if e.get("db") != "SASBDB" or (e.get("series") and e.get("image")):
             continue
         try:
-            project = (http_json(SASBDB_SUMMARY.format(code=e["id"])) or {}).get("project") or {}
+            d = http_json(SASBDB_SUMMARY.format(code=e["id"])) or {}
         except Exception as err:
             print(f"  SASBDB {e['id']}: {err}", file=sys.stderr)
             continue
-        if project.get("title"):
+        project = d.get("project") or {}
+        if project.get("title") and not e.get("series"):
             t = project["title"].strip().rstrip(".")
             e["series"] = {"key": f"sasbdb-project:{t.lower()}", "title": t}
+        if not e.get("image"):
+            add_sasbdb_plot(e, d)
         time.sleep(0.2)
 
 
@@ -407,7 +419,7 @@ def update(days: int, keep_days: int, max_items: int) -> None:
         print(f"SASBDB skipped: {e}", file=sys.stderr)
 
     entries = keep(items, keep_days, max_items, today)
-    backfill_sasbdb_series(entries)
+    backfill_sasbdb(entries)
     write_feed(entries, today.isoformat())
     print(f"Feed: {len(entries)} entries written to {FEED.relative_to(ROOT)}")
 
@@ -415,7 +427,7 @@ def update(days: int, keep_days: int, max_items: int) -> None:
 def rebalance() -> None:
     """Recompute the home selection from the saved feed, without looking for new releases."""
     feed = json.loads(FEED.read_text())
-    backfill_sasbdb_series(feed["entries"])
+    backfill_sasbdb(feed["entries"])
     write_feed(feed["entries"], feed.get("updated", ""))
     for c in feed_home():
         print(f"  {c['id']:8} x{c['count']:<3} {c.get('series_title', '')[:70]}")
@@ -426,28 +438,34 @@ def feed_home() -> list[dict]:
 
 
 def download_images(dest: Path) -> None:
-    """Fetch the RCSB image for each PDB entry in the feed (build time only, not committed)."""
+    """Fetch the card images for the feed (build time only, not committed): the RCSB image
+    for PDB entries and the SASBDB scattering-curve plot for SASBDB entries."""
     dest.mkdir(parents=True, exist_ok=True)
     feed = json.loads(FEED.read_text()) if FEED.exists() else {"entries": []}
-    wanted = failed = 0
+    wanted, failed = 0, {"RCSB": 0, "SASBDB": 0}
     for e in feed["entries"]:
-        if e.get("db") != "PDB":
+        if e.get("db") == "PDB":
+            source, url = "RCSB", RCSB_IMAGE.format(id=e["id"].lower())
+        elif e.get("db") == "SASBDB" and e.get("image_url"):
+            source, url = "SASBDB", e["image_url"]
+        else:
             continue
         wanted += 1
-        target = dest / f"{e['id'].lower()}.jpeg"
+        target = dest / Path(e.get("image") or f"{e['id'].lower()}.jpeg").name
         if target.exists():
             continue
         try:
-            req = urllib.request.Request(RCSB_IMAGE.format(id=e["id"].lower()), headers={"User-Agent": "bsg-website-feed"})
+            req = urllib.request.Request(url, headers={"User-Agent": "bsg-website-feed"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 target.write_bytes(r.read())
         except Exception as err:
-            failed += 1
+            failed[source] += 1
             print(f"  no image for {e['id']}: {err}", file=sys.stderr)
-    print(f"Images: {wanted - failed} of {wanted} available")
-    if failed:
-        # Shows as a warning on the GitHub Actions run summary; cards without an image show the method instead.
-        print(f"::warning::{failed} of {wanted} feed images could not be downloaded from RCSB (check RCSB_IMAGE in scripts/uk_structures.py)")
+    print(f"Images: {wanted - sum(failed.values())} of {wanted} available")
+    for source, n in failed.items():
+        if n:
+            # Shows as a warning on the GitHub Actions run summary; cards without an image show the method instead.
+            print(f"::warning::{n} feed images could not be downloaded from {source} (check RCSB_IMAGE or the SASBDB plot address in scripts/uk_structures.py)")
 
 
 if __name__ == "__main__":
