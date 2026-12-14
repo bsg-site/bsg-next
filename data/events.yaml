@@ -185,6 +185,24 @@ events:
   - cryo-em
   - modelling-ai
   description: The Biophysical Society's annual meeting, one of the largest biophysics conferences, with strong structural biology, cryo-EM and simulation sessions. The regular abstract deadline has passed; late abstracts (with a handling fee) and early-bird registration close on 5 January 2027.
+- title: 'MX On-site User Training: Introduction to MX at Diamond'
+  organiser: Diamond Light Source
+  url: https://www.diamond.ac.uk/Home/Events/2027/MX-On-site-User-Training--Introduction-to-MX-at-Diamond.html
+  start: '2027-02-24'
+  end: '2027-02-25'
+  location: Diamond Light Source, Harwell, UK
+  techniques:
+  - crystallography
+  description: 'Two days for new academic and industrial MX users at Diamond: shipping samples, automated and room-temperature data collection, interpreting results in ISPyB, the crystallisation facility and Membrane Protein Laboratory, and a tour of the specialised beamlines (VMXm, I23, XChem, XFEL-Hub). Free, including lunches, one night''s accommodation if needed and reasonable UK travel; 25 places. Apply by 12:00 on Monday 11 January 2027.'
+- title: Cryo-Electron Microscopy 2027 (Cold Spring Harbor course)
+  organiser: Cold Spring Harbor Laboratory
+  url: https://meetings.cshl.edu/courses.aspx?course=c-cryoem
+  start: '2027-03-10'
+  end: '2027-03-24'
+  location: Cold Spring Harbor, New York, USA
+  techniques:
+  - cryo-em
+  description: Two-week hands-on course in single-particle cryo-EM, from sample preparation and microscope alignment to data collection, image processing and model building, with supervised use of a Titan Krios. Open worldwide to graduate students, postdocs, PIs and industry scientists who will apply cryo-EM in their own research. Apply by 8 January 2027; the fee of $4,935 includes food and housing, and financial aid can be requested.
 - title: 'FEBS Workshop: Time-resolved Spectroscopy Meets Time-resolved Crystallography'
   organiser: FEBS
   url: https://dynamicphotobiology2027.febsevents.org/
@@ -198,6 +216,15 @@ events:
   - biophysics
   - modelling-ai
   description: 'Advances and challenges in time-resolved spectroscopy, serial crystallography at synchrotrons and XFELs, solution scattering and cryo-EM, with MD and QM/MM methods and triggering strategies beyond light (mixing, photocages, temperature jumps). Lectures, tutorials and a visit to the ALBA synchrotron; limited to 80 participants. Apply with an abstract by 18 December 2026 (also the deadline for FEBS Young Scientist travel grants); fees of €660–850 include four nights'' accommodation and meals, with some reduced-fee rooms for PhD students and postdocs in need.'
+- title: 'EMBO Practical Course: Small angle neutron and X-ray scattering from biomacromolecules in solution'
+  organiser: EMBO
+  url: https://meetings.embo.org/event/27-biomacromolecules
+  start: '2027-04-12'
+  end: '2027-04-17'
+  location: Grenoble, France
+  techniques:
+  - saxs
+  description: Lectures, tutorials and practicals on SAXS and SANS of biological macromolecules in solution, from theory and sample requirements to data analysis, modelling, isotope labelling for SANS and combining scattering with NMR and SEC-MALLS. Participants can measure a few of their own samples on SAXS and SANS beamlines at the ESRF and ILL. Apply by 15 January 2027; fees of €200 (students and postdocs), €300 (academics) or €1,500 (industry) include accommodation and meals, and EMBO travel grants and fee waivers are available.
 - title: ISCB UK 2027
   organiser: International Society for Computational Biology
   url: https://www.iscb.org/uk2027/home
@@ -311,7 +338,7 @@ events:
   location: Riga, Latvia
   techniques:
   - biophysics
-  description: Europe's largest biochemistry and molecular biology congress, preceded by the FEBS Young Scientists' Forum (1–3 July) for PhD students and postdocs. Abstract submission opened at the end of October 2026. Key deadlines are YSF applications by 9 December 2026, the Sprinzl and Neighbours support schemes by 11 January 2027, abstracts and FEBS bursaries by 1 March 2027 and early-bird registration by 3 March. The reduced Young Scientist rate is for those aged up to 35.
+  description: Europe's largest biochemistry and molecular biology congress, preceded by the FEBS Young Scientists' Forum (1–3 July) for PhD students and postdocs. Abstract submission opened at the end of October 2026. Key deadlines are the Sprinzl and Neighbours support schemes by 11 January 2027, the new FEBS Family Support Grant (up to €400 towards bringing someone to look after children aged 9 or under; for abstract-submitting members of a FEBS constituent society) by 1 February, abstracts and FEBS bursaries by 1 March 2027 and early-bird registration by 3 March. The reduced Young Scientist rate is for those aged up to 35.
 - title: The Protein Society 41st Annual Symposium
   organiser: The Protein Society
   url: https://www.proteinsociety.org/meetings
@@ -381,6 +408,16 @@ events:
   techniques:
   - modelling-ai
   description: EMBL-EBI's week-long online course for scientists who generate or use structural data; no prior structural bioinformatics experience needed. 35 places by application (2 March to 13 June 2027); fee £250 academic, £350 industry.
+- title: Macromolecular Crystallography 2027 (Cold Spring Harbor course)
+  organiser: Cold Spring Harbor Laboratory
+  url: https://meetings.cshl.edu/courses.aspx?course=c-crys
+  start: '2027-10-11'
+  end: '2027-10-27'
+  location: Cold Spring Harbor, New York, USA
+  techniques:
+  - crystallography
+  - modelling-ai
+  description: Intensive laboratory and computational course for scientists new to macromolecular crystallography, from diffraction theory, phasing and molecular replacement to model building, refinement, validation and deposition, including the use of predicted models. Apply by 16 July 2027; the fee is $5,640, and stipends are available.
 - title: 'EMBO Workshop: Computational structural biology'
   organiser: EMBO and EMBL
   url: https://www.embl.org/about/info/course-and-conference-office/events/csb27-01/
@@ -391,6 +428,15 @@ events:
   - modelling-ai
   - drug-design
   description: Integrative and all-atom modelling, nucleic acid–protein interactions, physics-based and machine-learned dynamics, biomolecular design and drug discovery. Includes short talks chosen from abstracts, posters and a job fair. Registration not yet open (register interest on the EMBL page).
+- title: Icknield Model Building Workshop 2027
+  organiser: CCP-EM
+  url: https://www.ccpem.ac.uk/training/courses/
+  start: '2027-11-15'
+  end: '2027-11-19'
+  location: Rutherford Appleton Laboratory, Harwell, UK
+  techniques:
+  - cryo-em
+  description: Five-day course on model building into cryo-EM maps, where participants work on their own data. Further details to be announced.
 - title: CCP4/DLS Data Collection and Structure Solution Workshop 2026
   organiser: CCP4 and Diamond Light Source
   url: https://www.ccp4.ac.uk/workshop/ccp4-workshop-2-2-2-2/
