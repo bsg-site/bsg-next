@@ -6,7 +6,8 @@
 
   Slide order comes from the feed's "kiosk" list (scripts/uk_structures.py): one slide per series
   released together, alternating between techniques. Keys: Space pauses, arrows step.
-  URL options: ?seconds=N (time per entry, 5–30, default 25); ?rotate=on (3D, in testing).
+  URL options: ?seconds=N (time per entry, 5–30, default 25); ?rotate=on / ?rotate=off forces 3D
+  on or off (without it the page decides: see "3D" in the script).
   Styles switched on by the script live in the <style> block below, because the site's CSS is
   built only from classes that appear in the generated pages.
 */ -}}
@@ -173,7 +174,7 @@
       </article>
       <article id="k-panel" class="grid h-[86%] w-[86%] grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] overflow-hidden rounded-3xl bg-white text-slate-900 shadow-2xl">
         <div class="relative grid min-h-0 place-items-center bg-white p-[3%]">
-          <img id="k-img" src="data:," alt="" class="max-h-full max-w-full object-contain">
+          <img id="k-img" src="data:," alt="" class="absolute inset-0 h-full w-full object-contain p-[3%]">
           <div id="k-noimg" class="hidden font-display text-[3em] font-semibold text-brand-700"></div>
           <div id="k-3d" class="absolute inset-0"></div>
           <p id="k-3d-note" class="absolute bottom-2 left-3 text-[0.75em] text-slate-400"></p>
@@ -301,7 +302,7 @@
 
   // ---- Slow rotation for PDB entries (Mol*), over the static picture once loaded ----
   // One viewer is kept for the whole cycle and reused; the page reloads after each cycle.
-  var M = window.KIOSK_MOLSTAR, viewer = null, viewerReady = null, token = 0, spinTimer = null;
+  var M = window.KIOSK_MOLSTAR, viewer = null, viewerReady = null, token = 0, slow = 0;
   function loadScript(src, css) {
     return new Promise(function (ok, fail) {
       var l = document.createElement("link"); l.rel = "stylesheet"; l.href = css; document.head.appendChild(l);
@@ -329,12 +330,49 @@
   function spin(on) {
     if (viewer && viewer.plugin.canvas3d) viewer.plugin.canvas3d.setProps({ trackball: { animate: on ? { name: "spin", params: { speed: 0.05, axis: [0, -1, 0] } } : { name: "off", params: {} } } });
   }
-  // Turn slowly for 6 s, rest for 2.5 s, and so on, so people can take in the view.
-  function rhythm() { clearTimeout(spinTimer); spin(true); spinTimer = setTimeout(function () { spin(false); spinTimer = setTimeout(rhythm, 2500); }, 6000); }
+  // 3D. ?rotate=on or ?rotate=off forces it. Without either the page decides: 3D on screens wider
+  // than 2000 physical pixels (1440p, 4K), where the pictures look soft, with a graphics card rather
+  // than software drawing. Small screens and Raspberry Pis keep the pictures and never load Mol*.
+  // window.kiosk3d says what was decided and why, for checking from the browser console.
+  var rot = (params.get("rotate") || "auto").toLowerCase();
+  var k3d = window.kiosk3d = { mode: rot, on: false, why: "", fps: [] };
+  function gpuOK() {
+    try {
+      var gl = document.createElement("canvas").getContext("webgl2");
+      if (!gl) return false;
+      var ext = gl.getExtension("WEBGL_debug_renderer_info");
+      k3d.gpu = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+      var lose = gl.getExtension("WEBGL_lose_context"); if (lose) lose.loseContext();
+      return !/swiftshader|llvmpipe|softpipe|software|basic render/i.test(k3d.gpu);
+    } catch (x) { return false; }
+  }
+  if (rot === "on") { k3d.on = true; k3d.why = "rotate=on"; }
+  else if (rot === "off") k3d.why = "rotate=off";
+  else {
+    k3d.px = Math.round(Math.max(screen.width, window.innerWidth) * (window.devicePixelRatio || 1));
+    if (k3d.px < 2000) k3d.why = "screen " + k3d.px + " px wide";
+    else if ((navigator.hardwareConcurrency || 4) < 4) k3d.why = "few processor cores";
+    else if (!gpuOK()) k3d.why = "no graphics card";
+    else { k3d.on = true; k3d.why = "large screen with a graphics card"; }
+  }
+  // Frames per second over the first 4 s of turning. Below 20 the entry goes back to its picture;
+  // after two such entries the rest of the cycle keeps the pictures (unless ?rotate=on).
+  function watchFps(my) {
+    var n = 0, t0 = 0;
+    requestAnimationFrame(function tick(t) {
+      if (my !== token) return;
+      if (!t0) t0 = t;
+      if (t - t0 < 4000) { n++; requestAnimationFrame(tick); return; }
+      var fps = Math.round(n * 1000 / (t - t0)); k3d.fps.push(fps);
+      if (fps >= 20 || rot === "on") return;
+      hide3d();
+      if (++slow >= 2) { k3d.on = false; k3d.why = "turning too slowly (" + k3d.fps.join(", ") + " fps)"; }
+    });
+  }
   function show3d(e) {
     var my = ++token, box = $("k-3d");
-    box.classList.remove("ready"); clearTimeout(spinTimer); spin(false); $("k-3d-note").textContent = "";
-    if (e.db !== "PDB" || params.get("rotate") !== "on") return;   // 3D rotation: work in progress, off unless ?rotate=on
+    box.classList.remove("ready"); spin(false); $("k-3d-note").textContent = "";
+    if (e.db !== "PDB" || !k3d.on) return;
     getViewer().then(function (v) {
       if (my !== token) return;
       var started = Date.now();
@@ -349,7 +387,7 @@
         return new Promise(function (r) { setTimeout(r, Math.max(0, started + 4000 - Date.now())); }).then(function () { return my === token; });
       }).then(function (ok) {
         if (!ok) return;
-        box.classList.add("ready"); $("k-3d-note").textContent = "3D: Mol* · coordinates from PDBe"; rhythm();
+        box.classList.add("ready"); $("k-3d-note").textContent = "3D: Mol* · coordinates from PDBe"; spin(true); watchFps(my);
       });
     }).catch(function () { /* keep the static picture */ });
   }
@@ -374,7 +412,7 @@
       })();
     });
   }
-  function hide3d() { token++; $("k-3d").classList.remove("ready"); clearTimeout(spinTimer); spin(false); }
+  function hide3d() { token++; $("k-3d").classList.remove("ready"); spin(false); $("k-3d-note").textContent = ""; }
 
   function light(ids) {
     Array.prototype.forEach.call(grid.children, function (li) { li.classList.remove("on"); });
