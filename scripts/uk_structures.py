@@ -335,8 +335,10 @@ def shared_start(a: str, b: str) -> str:
     return common if n == len(wa) == len(wb) else common + "…"
 
 
-def home_selection(entries: list[dict], n: int = HOME_CARDS) -> list[dict]:
-    """Up to n cards, taking one card per technique in turn, the technique with fewest cards first."""
+def home_selection(entries: list[dict], n: int | None = HOME_CARDS) -> list[dict]:
+    """Up to n cards (all of them if n is None), taking one card per technique in turn,
+    the technique with fewest cards first."""
+    n = n if n is not None else len(entries)
     buckets: dict[str, list[dict]] = {}
     for c in cards(entries):
         buckets.setdefault(c["tech"], []).append(c)
@@ -346,7 +348,8 @@ def home_selection(entries: list[dict], n: int = HOME_CARDS) -> list[dict]:
         for t in order:
             if buckets[t] and len(picked) < n:
                 picked.append(buckets[t].pop(0))
-    return [{"id": c["ids"][0], "count": len(c["ids"]), **({"series_title": c["title"]} if len(c["ids"]) > 1 and c["title"] else {})}
+    return [{"id": c["ids"][0], "count": len(c["ids"]), **({"ids": c["ids"]} if len(c["ids"]) > 1 else {}),
+             **({"series_title": c["title"]} if len(c["ids"]) > 1 and c["title"] else {})}
             for c in picked]
 
 
@@ -395,7 +398,9 @@ def backfill_sasbdb(entries: list[dict]) -> None:
 
 
 def write_feed(entries: list[dict], updated: str) -> None:
-    FEED.write_text(json.dumps({"updated": updated, "home": home_selection(entries), "entries": entries},
+    # "home": the home page strip; "kiosk": every card, in the same alternating order, for /latest/kiosk/.
+    FEED.write_text(json.dumps({"updated": updated, "home": home_selection(entries),
+                                "kiosk": home_selection(entries, None), "entries": entries},
                                indent=1, ensure_ascii=False) + "\n")
 
 
