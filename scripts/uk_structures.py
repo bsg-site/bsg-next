@@ -31,16 +31,19 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FEED = ROOT / "data" / "uk_structures.json"
 SASBDB_SEEN = ROOT / "data" / "sasbdb_seen.json"
+PDB_SHOWN = ROOT / "data" / "pdb_shown.json"  # every PDB entry the feed has listed, so none is shown twice
 
 RCSB_SEARCH = "https://search.rcsb.org/rcsbsearch/v2/query"
 RCSB_GRAPHQL = "https://data.rcsb.org/graphql"
 RCSB_IMAGE = "https://cdn.rcsb.org/images/structures/pdb/{id}_assembly-1.jpeg"  # RCSB added /pdb/ in Nov 2026
+EUROPEPMC_SEARCH = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 SASBDB_CODES = "https://www.sasbdb.org/rest-api/entry/codes/all/"
 SASBDB_SUMMARY = "https://www.sasbdb.org/rest-api/entry/summary/{code}/"
 
@@ -240,6 +243,73 @@ def pdb_entry(e: dict) -> dict:
     return entry
 
 
+# --------------------------------------------------------------- eBIC (via papers)
+# The PDB and EMDB do not record where cryo-EM data were collected, so cryo-EM at eBIC (Diamond)
+# is only caught above when a UK funder is named. Papers usually thank eBIC in their
+# acknowledgements, and Europe PMC can search that section of open-access papers: entries whose
+# own primary citation is such a paper are added, labelled "Data collected at Diamond eBIC".
+EBIC_ACK = ('ACK_FUND:"Electron Bio-Imaging Centre" OR ACK_FUND:"Electron Bio-imaging Centre" '
+            'OR ACK_FUND:"Electron Bioimaging Centre" OR ACK_FUND:"eBIC"')
+EBIC_REASON = "Data collected at Diamond eBIC"
+
+
+def ebic_papers(since: dt.date, today: dt.date) -> list[dict]:
+    """Open-access papers first published since `since` that thank eBIC and link to PDB or EMDB."""
+    query = (f"({EBIC_ACK}) AND (ACCESSION_TYPE:pdb OR ACCESSION_TYPE:emdb) "
+             f"AND FIRST_PDATE:[{since.isoformat()} TO {today.isoformat()}]")
+    papers, cursor = [], "*"
+    while True:
+        url = EUROPEPMC_SEARCH + "?" + urllib.parse.urlencode(
+            {"query": query, "format": "json", "pageSize": 100, "cursorMark": cursor, "resultType": "lite"})
+        res = http_json(url) or {}
+        batch = (res.get("resultList") or {}).get("result") or []
+        papers += batch
+        if not batch or res.get("nextCursorMark") in (None, cursor):
+            return papers
+        cursor = res["nextCursorMark"]
+
+
+def entries_citing(paper: dict) -> set[str]:
+    """PDB entries whose primary citation is this paper (not entries the paper merely mentions).
+    Matched by DOI: the RCSB search does not offer the PubMed ID of the primary citation."""
+    doi = (paper.get("doi") or "").lower()
+    if not doi:
+        return set()
+    try:
+        res = http_json(RCSB_SEARCH, {"query": {"type": "terminal", "service": "text", "parameters": {
+            "attribute": "rcsb_primary_citation.pdbx_database_id_DOI", "operator": "exact_match", "value": doi}},
+            "return_type": "entry", "request_options": {"return_all_hits": True}}, retries=1)
+    except Exception as err:
+        print(f"  eBIC: lookup failed for {doi}: {err}", file=sys.stderr)
+        return set()
+    return {r["identifier"] for r in (res or {}).get("result_set", [])}
+
+
+def add_ebic(items: dict, shown: set[str], today: dt.date, days: int = 120) -> None:
+    """Label entries in the feed whose paper thanks eBIC, and add those never shown before.
+    The window is wide because Europe PMC indexes full text some weeks after publication."""
+    papers = ebic_papers(today - dt.timedelta(days=days), today)
+    found = set()
+    for paper in papers:
+        found |= entries_citing(paper)
+    new = sorted(i for i in found if i not in items and i not in shown)
+    for e in pdb_details(new):
+        if "cryo-em" not in e.get("techniques", []):
+            continue  # eBIC is cryo-EM; skip any X-ray entries from the same paper
+        e["listed"] = today.isoformat()  # kept from the day it was found, not from its release
+        items[e["id"]] = e
+    for i in found:
+        if i in items and EBIC_REASON not in items[i].get("reasons", []):
+            items[i].setdefault("reasons", []).append(EBIC_REASON)
+    print(f"eBIC: {len(papers)} papers thanking eBIC since {today - dt.timedelta(days=days)}, "
+          f"{len(found)} entries cite them, {len(new)} not shown before")
+
+
+def listed_on(e: dict) -> str:
+    """The date an entry counts from: its release, or the day it was found if later (eBIC papers)."""
+    return max(e.get("released", ""), e.get("listed", ""))
+
+
 # --------------------------------------------------------------- SASBDB
 
 def sasbdb_new(since: dt.date, max_fetch: int) -> list[dict]:
@@ -363,15 +433,15 @@ def home_selection(entries: list[dict], n: int | None = HOME_CARDS) -> list[dict
 def keep(items: dict, keep_days: int, max_items: int, today: dt.date) -> list[dict]:
     """Entries released within keep_days, plus the latest MIN_CARDS_PER_TECH cards of each
     technique within MIN_KEEP_DAYS, so a quiet month still shows every technique."""
-    newest_first = sorted(items.values(), key=lambda e: (e.get("released", ""), e["id"]), reverse=True)
+    newest_first = sorted(items.values(), key=lambda e: (listed_on(e), e["id"]), reverse=True)
     cutoff = (today - dt.timedelta(days=keep_days)).isoformat()
     floor = (today - dt.timedelta(days=MIN_KEEP_DAYS)).isoformat()
     protected, per_tech = set(), {}
-    for c in cards([e for e in newest_first if e.get("released", "") >= floor]):
+    for c in cards([e for e in newest_first if listed_on(e) >= floor]):
         if per_tech.get(c["tech"], 0) < MIN_CARDS_PER_TECH:
             per_tech[c["tech"]] = per_tech.get(c["tech"], 0) + 1
             protected.update(c["ids"])
-    recent = [e for e in newest_first if e.get("released", "") >= cutoff and e["id"] not in protected]
+    recent = [e for e in newest_first if listed_on(e) >= cutoff and e["id"] not in protected]
     room = max(max_items - len(protected), 0)
     chosen = protected | {e["id"] for e in recent[:room]}
     return [e for e in newest_first if e["id"] in chosen]
@@ -407,7 +477,7 @@ def backfill_sasbdb(entries: list[dict]) -> None:
 def summary(entries: list[dict], updated: str) -> dict:
     """Headline numbers for the display mode's summary slide."""
     from collections import Counter
-    dates = sorted(e["released"] for e in entries if e.get("released"))
+    dates = sorted(listed_on(e) for e in entries if listed_on(e))
     days = (dt.date.fromisoformat(updated) - dt.date.fromisoformat(dates[0])).days if dates and updated else None
     methods = Counter(e.get("method", "") for e in entries)
     funders = Counter()
@@ -420,7 +490,9 @@ def summary(entries: list[dict], updated: str) -> dict:
     places, details = Counter(), {}
     for e in entries:
         for r in e.get("reasons", []):
-            if r.startswith("Data collected at "):
+            if r == EBIC_REASON:
+                places["Cryo-EM datasets from Diamond's eBIC (named in the paper)"] += 1
+            elif r.startswith("Data collected at "):
                 site = next((x for x in UK_SYNCHROTRONS if r.startswith(f"Data collected at {x}")), "")
                 key = f"X-ray datasets from {site}'s MX beamlines"
                 places[key] += 1
@@ -461,6 +533,12 @@ def update(days: int, keep_days: int, max_items: int) -> None:
     for e in pdb_details(ids):
         items[e["id"]] = e
 
+    shown = set(json.loads(PDB_SHOWN.read_text())) if PDB_SHOWN.exists() else set()
+    try:
+        add_ebic(items, shown, today)
+    except Exception as e:  # keep the rest of the feed even if Europe PMC is down
+        print(f"eBIC skipped: {e}", file=sys.stderr)
+
     try:
         for e in sasbdb_new(since, max_fetch=300):
             items[e["id"]] = e
@@ -471,19 +549,21 @@ def update(days: int, keep_days: int, max_items: int) -> None:
     backfill_sasbdb(entries)
     backfill_beamlines(entries)
     write_feed(entries, today.isoformat())
+    PDB_SHOWN.write_text(json.dumps(sorted(shown | {e["id"] for e in entries if e.get("db") == "PDB"}), indent=0) + "\n")
     print(f"Feed: {len(entries)} entries written to {FEED.relative_to(ROOT)}")
 
 
 def backfill_beamlines(entries: list[dict]) -> None:
     """Add the beamline to X-ray entries saved before it was recorded (December 2026)."""
     old = [e["id"] for e in entries if e.get("db") == "PDB" and "beamlines" not in e
-           and any(r.startswith("Data collected at ") for r in e.get("reasons", []))]
+           and any(r.startswith("Data collected at ") and r != EBIC_REASON for r in e.get("reasons", []))]
     if not old:
         return
     fresh = {x["id"]: x for x in pdb_details(old)}
     for e in entries:
         if e["id"] in fresh:
-            e["reasons"], e["beamlines"] = fresh[e["id"]]["reasons"], fresh[e["id"]].get("beamlines", [])
+            extra = [r for r in e.get("reasons", []) if r == EBIC_REASON]
+            e["reasons"], e["beamlines"] = fresh[e["id"]]["reasons"] + extra, fresh[e["id"]].get("beamlines", [])
 
 
 def rebalance() -> None:

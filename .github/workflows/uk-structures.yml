@@ -34,7 +34,7 @@ jobs:
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/uk_structures.json data/sasbdb_seen.json
+            git add data/uk_structures.json data/sasbdb_seen.json data/pdb_shown.json
             git commit -m "Update UK structures feed ($(date -u +%F))"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

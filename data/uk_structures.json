@@ -24,10 +24,6 @@
    "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
   },
   {
-   "id": "50RU",
-   "count": 1
-  },
-  {
    "id": "9U16",
    "count": 2,
    "ids": [
@@ -37,13 +33,8 @@
    "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
   },
   {
-   "id": "33YQ",
-   "count": 2,
-   "ids": [
-    "33YQ",
-    "33XT"
-   ],
-   "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
+   "id": "9X9Y",
+   "count": 1
   },
   {
    "id": "9TZR",
@@ -56,22 +47,21 @@
    "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
   },
   {
-   "id": "31CG",
-   "count": 3,
-   "ids": [
-    "31CG",
-    "31CE",
-    "31CD"
-   ],
-   "series_title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly"
+   "id": "9TZF",
+   "count": 1
   },
   {
    "id": "9TEM",
    "count": 1
   },
   {
-   "id": "31AH",
-   "count": 1
+   "id": "9TMS",
+   "count": 2,
+   "ids": [
+    "9TMS",
+    "9TMN"
+   ],
+   "series_title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus"
   },
   {
    "id": "9TDP",
@@ -83,33 +73,20 @@
    "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
   },
   {
-   "id": "30FY",
-   "count": 19,
+   "id": "9T9V",
+   "count": 2,
    "ids": [
-    "30FY",
-    "30FX",
-    "30FL",
-    "30FE",
-    "30FD",
-    "30EI",
-    "30EF",
-    "30EE",
-    "30ED",
-    "30DV",
-    "30DU",
-    "30DT",
-    "30DS",
-    "30DP",
-    "30DN",
-    "30DM",
-    "30DK",
-    "30DH",
-    "30DE"
+    "9T9V",
+    "9T9R"
    ],
-   "series_title": "Molecular basis of dynein adaptor recognition"
+   "series_title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement"
   },
   {
    "id": "9RCT",
+   "count": 1
+  },
+  {
+   "id": "50RU",
    "count": 1
   }
  ],
@@ -137,10 +114,6 @@
    "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
   },
   {
-   "id": "50RU",
-   "count": 1
-  },
-  {
    "id": "9U16",
    "count": 2,
    "ids": [
@@ -150,13 +123,8 @@
    "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
   },
   {
-   "id": "33YQ",
-   "count": 2,
-   "ids": [
-    "33YQ",
-    "33XT"
-   ],
-   "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
+   "id": "9X9Y",
+   "count": 1
   },
   {
    "id": "9TZR",
@@ -169,6 +137,66 @@
    "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
   },
   {
+   "id": "9TZF",
+   "count": 1
+  },
+  {
+   "id": "9TEM",
+   "count": 1
+  },
+  {
+   "id": "9TMS",
+   "count": 2,
+   "ids": [
+    "9TMS",
+    "9TMN"
+   ],
+   "series_title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus"
+  },
+  {
+   "id": "9TDP",
+   "count": 2,
+   "ids": [
+    "9TDP",
+    "9TDO"
+   ],
+   "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
+  },
+  {
+   "id": "9T9V",
+   "count": 2,
+   "ids": [
+    "9T9V",
+    "9T9R"
+   ],
+   "series_title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement"
+  },
+  {
+   "id": "9RCT",
+   "count": 1
+  },
+  {
+   "id": "50RU",
+   "count": 1
+  },
+  {
+   "id": "33SN",
+   "count": 1
+  },
+  {
+   "id": "33YQ",
+   "count": 2,
+   "ids": [
+    "33YQ",
+    "33XT"
+   ],
+   "series_title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC"
+  },
+  {
+   "id": "32CS",
+   "count": 1
+  },
+  {
    "id": "31CG",
    "count": 3,
    "ids": [
@@ -179,21 +207,8 @@
    "series_title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly"
   },
   {
-   "id": "9TEM",
-   "count": 1
-  },
-  {
    "id": "31AH",
    "count": 1
-  },
-  {
-   "id": "9TDP",
-   "count": 2,
-   "ids": [
-    "9TDP",
-    "9TDO"
-   ],
-   "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
   },
   {
    "id": "30FY",
@@ -222,10 +237,6 @@
    "series_title": "Molecular basis of dynein adaptor recognition"
   },
   {
-   "id": "9RCT",
-   "count": 1
-  },
-  {
    "id": "30FW",
    "count": 3,
    "ids": [
@@ -236,57 +247,26 @@
    "series_title": "Structural basis of dynein interaction with diverse activating adaptors"
   },
   {
-   "id": "33SN",
-   "count": 1
-  },
-  {
    "id": "28NA",
    "count": 1
   },
   {
-   "id": "32CS",
-   "count": 1
-  },
-  {
    "id": "28KR",
-   "count": 2,
-   "ids": [
-    "28KR",
-    "28KF"
-   ],
-   "series_title": "CryoEM structure of FATP2 with adenylate intermediate"
-  },
-  {
-   "id": "9U0D",
-   "count": 3,
-   "ids": [
-    "9U0D",
-    "9U0C",
-    "9U0B"
-   ],
-   "series_title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor…"
-  },
-  {
-   "id": "9T9T",
-   "count": 1
-  },
-  {
-   "id": "9T9Q",
    "count": 1
   }
  ],
  "summary": {
-  "days": 12,
+  "days": 6,
   "entries": 60,
-  "series": 20,
+  "series": 21,
   "methods": [
    {
     "name": "Cryo-EM",
-    "count": 32
+    "count": 37
    },
    {
     "name": "X-ray crystallography",
-    "count": 16
+    "count": 11
    },
    {
     "name": "Bio-SAXS",
@@ -300,19 +280,19 @@
   "funders": [
    {
     "name": "Wellcome",
-    "count": 31
+    "count": 30
    },
    {
     "name": "MRC",
-    "count": 28
+    "count": 29
    },
    {
     "name": "UKRI",
-    "count": 24
+    "count": 23
    },
    {
     "name": "BBSRC",
-    "count": 10
+    "count": 6
    },
    {
     "name": "Royal Society",
@@ -326,18 +306,263 @@
   "places": [
    {
     "name": "X-ray datasets from Diamond's MX beamlines",
-    "count": 16,
-    "detail": "I04 (5) · I03 (4) · I24 (4) · I04-1 (2) · I23 (1)"
+    "count": 11,
+    "detail": "I04 (5) · I03 (3) · I04-1 (2) · I24 (1)"
    },
    {
     "name": "SAXS datasets from Diamond's B21",
     "count": 11,
     "detail": ""
+   },
+   {
+    "name": "Cryo-EM datasets from Diamond's eBIC (named in the paper)",
+    "count": 6,
+    "detail": ""
    }
   ],
-  "with_paper": 44
+  "with_paper": 47
  },
  "entries": [
+  {
+   "id": "9X9Y",
+   "db": "PDB",
+   "title": "Cryo-EM Structure of the SCRIB-PP1 Complex",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-11-04",
+   "reasons": [
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Other private",
+     "country": "Saudi Arabia"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9x9y",
+   "image": "images/latest/9x9y.jpeg",
+   "resolution": 3.8,
+   "emdb": [
+    "EMD-66672"
+   ],
+   "paper": {
+    "title": "SCRIB inhibits PP1 phosphatase activity without blocking or structurally altering its active site",
+    "journal": "J.Biol.Chem.",
+    "year": 2026,
+    "doi": "10.1016/j.jbc.2026.113599",
+    "authors": "Alharbi, S. … Arold, S.T."
+   },
+   "listed": "2026-12-14"
+  },
+  {
+   "id": "9TZF",
+   "db": "PDB",
+   "title": "Vibrio cholerae DnaB-DciA open ring complex",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-11-04",
+   "reasons": [
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Spanish Ministry of Science, Innovation, and Universities",
+     "country": "Spain"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzf",
+   "image": "images/latest/9tzf.jpeg",
+   "resolution": 3.5,
+   "emdb": [
+    "EMD-56467"
+   ],
+   "paper": {
+    "title": "Structural basis of DnaB ring opening by the ancestral helicase loader DciA",
+    "journal": "Nucleic Acids Res.",
+    "year": 2026,
+    "doi": "10.1093/nar/gkag977",
+    "authors": "Araujo-Bazan, L. … Arias-Palomo, E."
+   },
+   "listed": "2026-12-14"
+  },
+  {
+   "id": "9TMS",
+   "db": "PDB",
+   "title": "Human sperm 20S-PA200 proteasome complex isolated from native source",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-09-09",
+   "reasons": [
+    "Funded by MRC",
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tms",
+   "image": "images/latest/9tms.jpeg",
+   "resolution": 2.9,
+   "emdb": [
+    "EMD-56074"
+   ],
+   "paper": {
+    "title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus",
+    "journal": "Nat.Struct.Mol.Biol.",
+    "year": 2026,
+    "doi": "10.1038/s41594-026-01870-z",
+    "authors": "Kolata, P. … Allegretti, M."
+   },
+   "listed": "2026-12-14"
+  },
+  {
+   "id": "9TMN",
+   "db": "PDB",
+   "title": "Human sperm 20S proteasome complex isolated from native source",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-09-09",
+   "reasons": [
+    "Funded by MRC",
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tmn",
+   "image": "images/latest/9tmn.jpeg",
+   "resolution": 1.85,
+   "emdb": [
+    "EMD-56072"
+   ],
+   "paper": {
+    "title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus",
+    "journal": "Nat.Struct.Mol.Biol.",
+    "year": 2026,
+    "doi": "10.1038/s41594-026-01870-z",
+    "authors": "Kolata, P. … Allegretti, M."
+   },
+   "listed": "2026-12-14"
+  },
+  {
+   "id": "9T9V",
+   "db": "PDB",
+   "title": "Structure of bacteriophage NO16",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-08-19",
+   "reasons": [
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Agencia Estatal de Investigacion (AEI)",
+     "country": "Spain"
+    },
+    {
+     "name": "European Regional Development Fund",
+     "country": "European Union"
+    },
+    {
+     "name": "Other government",
+     "country": ""
+    },
+    {
+     "name": "Ministerio de Ciencia e Innovacion (MCIN)",
+     "country": "Spain"
+    },
+    {
+     "name": "European Union (EU)",
+     "country": "European Union"
+    },
+    {
+     "name": "Danish National Research Foundation",
+     "country": "Denmark"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9v",
+   "image": "images/latest/9t9v.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-55739"
+   ],
+   "paper": {
+    "title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement",
+    "journal": "Plos Pathog.",
+    "year": 2026,
+    "doi": "10.1371/journal.ppat.1014525",
+    "authors": "Otaegi-Ugartemendia, S. … San Martin, C."
+   },
+   "listed": "2026-12-14"
+  },
+  {
+   "id": "9T9R",
+   "db": "PDB",
+   "title": "Structure of bacteriophage NO16",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-08-19",
+   "reasons": [
+    "Data collected at Diamond eBIC"
+   ],
+   "funders": [
+    {
+     "name": "Agencia Estatal de Investigacion (AEI)",
+     "country": "Spain"
+    },
+    {
+     "name": "European Regional Development Fund",
+     "country": "European Union"
+    },
+    {
+     "name": "Other government",
+     "country": ""
+    },
+    {
+     "name": "Spanish Ministry of Science, Innovation, and Universities",
+     "country": "Spain"
+    },
+    {
+     "name": "European Union (EU)",
+     "country": "European Union"
+    },
+    {
+     "name": "Danish National Research Foundation",
+     "country": "Denmark"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9r",
+   "image": "images/latest/9t9r.jpeg",
+   "resolution": 3.9,
+   "emdb": [
+    "EMD-55728"
+   ],
+   "paper": {
+    "title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement",
+    "journal": "Plos Pathog.",
+    "year": 2026,
+    "doi": "10.1371/journal.ppat.1014525",
+    "authors": "Otaegi-Ugartemendia, S. … San Martin, C."
+   },
+   "listed": "2026-12-14"
+  },
   {
    "id": "9U16",
    "db": "PDB",
@@ -358,6 +583,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u16",
    "image": "images/latest/9u16.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
    "resolution": 2.7,
    "paper": {
     "title": "To Be Published",
@@ -365,10 +593,7 @@
     "year": null,
     "doi": "10.1016/j.ibmbio.2026.100003",
     "authors": "Gregory, K.S. … Acharya, K.R."
-   },
-   "beamlines": [
-    "Diamond I04"
-   ]
+   }
   },
   {
    "id": "9U15",
@@ -390,6 +615,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u15",
    "image": "images/latest/9u15.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
    "resolution": 2.6,
    "paper": {
     "title": "To Be Published",
@@ -397,10 +625,7 @@
     "year": null,
     "doi": "10.1016/j.ibmbio.2026.100003",
     "authors": "Gregory, K.S. … Acharya, K.R."
-   },
-   "beamlines": [
-    "Diamond I04"
-   ]
+   }
   },
   {
    "id": "9TZR",
@@ -427,6 +652,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzr",
    "image": "images/latest/9tzr.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
    "resolution": 1.79,
    "paper": {
     "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
@@ -434,10 +662,7 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   },
-   "beamlines": [
-    "Diamond I04"
-   ]
+   }
   },
   {
    "id": "9TZO",
@@ -460,6 +685,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzo",
    "image": "images/latest/9tzo.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
    "resolution": 2.27,
    "paper": {
     "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
@@ -467,10 +695,7 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   },
-   "beamlines": [
-    "Diamond I04"
-   ]
+   }
   },
   {
    "id": "9TZN",
@@ -493,6 +718,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzn",
    "image": "images/latest/9tzn.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
    "resolution": 1.55,
    "paper": {
     "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
@@ -500,10 +728,7 @@
     "year": null,
     "doi": "",
     "authors": "Yang, S. … Race, P.R."
-   },
-   "beamlines": [
-    "Diamond I04"
-   ]
+   }
   },
   {
    "id": "9TGB",
@@ -562,6 +787,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tem",
    "image": "images/latest/9tem.jpeg",
+   "beamlines": [
+    "Diamond I04-1"
+   ],
    "resolution": 2.55,
    "paper": {
     "title": "Heteroaryl substituted (hetero)aryl amides as orally active AMPA positive allosteric modulators",
@@ -569,10 +797,7 @@
     "year": null,
     "doi": "",
     "authors": "Ward, S.E. … Roe, S.M."
-   },
-   "beamlines": [
-    "Diamond I04-1"
-   ]
+   }
   },
   {
    "id": "9TDP",
@@ -595,6 +820,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdp",
    "image": "images/latest/9tdp.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
    "resolution": 2.8,
    "paper": {
     "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
@@ -602,10 +830,7 @@
     "year": null,
     "doi": "",
     "authors": "Kaur, A. … Williams, S.J."
-   },
-   "beamlines": [
-    "Diamond I03"
-   ]
+   }
   },
   {
    "id": "9TDO",
@@ -628,6 +853,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdo",
    "image": "images/latest/9tdo.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
    "resolution": 2.85,
    "paper": {
     "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
@@ -635,10 +863,7 @@
     "year": null,
     "doi": "",
     "authors": "Kaur, A. … Williams, S.J."
-   },
-   "beamlines": [
-    "Diamond I03"
-   ]
+   }
   },
   {
    "id": "9RCT",
@@ -673,6 +898,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9rct",
    "image": "images/latest/9rct.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
    "resolution": 1.3,
    "paper": {
     "title": "Crystal structure of PEC1.3",
@@ -680,10 +908,7 @@
     "year": null,
     "doi": "",
     "authors": "Berreur, J. … Green, A."
-   },
-   "beamlines": [
-    "Diamond I03"
-   ]
+   }
   },
   {
    "id": "50RU",
@@ -802,6 +1027,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33sn",
    "image": "images/latest/33sn.jpeg",
+   "beamlines": [
+    "Diamond I24"
+   ],
    "resolution": 1.87,
    "paper": {
     "title": "An internal PDZ-binding motif in Densin-180 promotes activity-dependent SHANK scaffold remodelling",
@@ -809,10 +1037,7 @@
     "year": null,
     "doi": "10.64898/2026.07.07.736929",
     "authors": "Otani, Y. … Goult, B.T."
-   },
-   "beamlines": [
-    "Diamond I24"
-   ]
+   }
   },
   {
    "id": "32CS",
@@ -834,6 +1059,9 @@
    ],
    "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32cs",
    "image": "images/latest/32cs.jpeg",
+   "beamlines": [
+    "Diamond I04-1"
+   ],
    "resolution": 2.1,
    "paper": {
     "title": "Integrating Fragment Screening and Covalent Chemistry to Drug DNA-Binding Proteins: RAD52 as a Case Study",
@@ -841,10 +1069,7 @@
     "year": 2026,
     "doi": "10.1021/jacs.6c16278",
     "authors": "Bocquet, N. … Lucking, U."
-   },
-   "beamlines": [
-    "Diamond I04-1"
-   ]
+   }
   },
   {
    "id": "31CG",
@@ -1923,42 +2148,6 @@
    }
   },
   {
-   "id": "28KF",
-   "db": "PDB",
-   "title": "FATP2 with adenylate intermediate",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28kf",
-   "image": "images/latest/28kf.jpeg",
-   "resolution": 3.7,
-   "emdb": [
-    "EMD-56574"
-   ],
-   "paper": {
-    "title": "CryoEM structure of FATP2 with adenylate intermediate",
-    "journal": "Nat.Struct.Mol.Biol.",
-    "year": 2026,
-    "doi": "10.1038/s41594-026-01935-z",
-    "authors": "Song, H. … Robinson, C.V."
-   }
-  },
-  {
    "id": "SASDYZ3",
    "db": "SASBDB",
    "title": "Cereblon-midi; 1-(1-(piperidin-4-yl)-1H-indol-4-yl)dihydropyrimidine-2,4(1H,3H)-dione",
@@ -2177,171 +2366,6 @@
    },
    "image": "images/latest/sasdy24.png",
    "image_url": "https://www.sasbdb.org/media/intensities_files/scattering_plots/SASDY24_dat_img.png"
-  },
-  {
-   "id": "9U0D",
-   "db": "PDB",
-   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD019",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I24"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0d",
-   "image": "images/latest/9u0d.jpeg",
-   "resolution": 1.55,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1021/acs.biochem.6c00635",
-    "authors": "Zukowska, J. … Acharya, K.R."
-   },
-   "beamlines": [
-    "Diamond I24"
-   ]
-  },
-  {
-   "id": "9U0C",
-   "db": "PDB",
-   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD018",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I24"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0c",
-   "image": "images/latest/9u0c.jpeg",
-   "resolution": 1.6,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1021/acs.biochem.6c00635",
-    "authors": "Zukowska, J. … Acharya, K.R."
-   },
-   "beamlines": [
-    "Diamond I24"
-   ]
-  },
-  {
-   "id": "9U0B",
-   "db": "PDB",
-   "title": "Crystal structure of Angiotensin-1 converting enzyme C-domain in complex with dual ACE/NEP inhibitor AD017",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I24"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0b",
-   "image": "images/latest/9u0b.jpeg",
-   "resolution": 1.7,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1021/acs.biochem.6c00635",
-    "authors": "Zukowska, J. … Acharya, K.R."
-   },
-   "beamlines": [
-    "Diamond I24"
-   ]
-  },
-  {
-   "id": "9T9T",
-   "db": "PDB",
-   "title": "STRUCTURE OF THE ADP MG COMPLEX OF THE 3-PHOSPHOGLYCERATE KINASE FROM GEOBACILLUS STEAROTHERMOPHILUS",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by UKRI",
-    "Data collected at Diamond I23"
-   ],
-   "funders": [
-    {
-     "name": "UK Research and Innovation (UKRI)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9t",
-   "image": "images/latest/9t9t.jpeg",
-   "resolution": 1.14,
-   "paper": {
-    "title": "STRUCTURE OF THE ADP MG COMPLEX OF THE 3-PHOSPHOGLYCERATE KINASE FROM BACILLUS STEAROTHERMOPHILUS",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Frustaci, S. … Isupov, M.N."
-   },
-   "beamlines": [
-    "Diamond I23"
-   ]
-  },
-  {
-   "id": "9T9Q",
-   "db": "PDB",
-   "title": "Crystal structure of Amborella trichopoda ACCO2 in complex with Cobalt and Tartrate",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I03"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9q",
-   "image": "images/latest/9t9q.jpeg",
-   "resolution": 1.35,
-   "paper": {
-    "title": "Structures and Mechanisms of Amborella ACC oxidase",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Zhang, Z. … Schofield, C.J."
-   },
-   "beamlines": [
-    "Diamond I03"
-   ]
   }
  ]
 }
