@@ -1,6 +1,1593 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "entries": [
+  {
+   "id": "9U16",
+   "db": "PDB",
+   "title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": ""
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u16",
+   "image": "images/latest/9u16.jpeg",
+   "resolution": 2.7,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1016/j.ibmbio.2026.100003",
+    "authors": "Gregory, K.S. … Acharya, K.R."
+   }
+  },
+  {
+   "id": "9U15",
+   "db": "PDB",
+   "title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": ""
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u15",
+   "image": "images/latest/9u15.jpeg",
+   "resolution": 2.6,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1016/j.ibmbio.2026.100003",
+    "authors": "Gregory, K.S. … Acharya, K.R."
+   }
+  },
+  {
+   "id": "9TZR",
+   "db": "PDB",
+   "title": "Cyclase AbyU mutant Y76F in complex with reaction product",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by BBSRC, Royal Society",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzr",
+   "image": "images/latest/9tzr.jpeg",
+   "resolution": 1.79,
+   "paper": {
+    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Yang, S. … Race, P.R."
+   }
+  },
+  {
+   "id": "9TZO",
+   "db": "PDB",
+   "title": "Diels-Alderase AbyU mutant - M126F",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by BBSRC",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzo",
+   "image": "images/latest/9tzo.jpeg",
+   "resolution": 2.27,
+   "paper": {
+    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Yang, S. … Race, P.R."
+   }
+  },
+  {
+   "id": "9TZN",
+   "db": "PDB",
+   "title": "AbyU cyclase mutant - F95L",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by BBSRC",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzn",
+   "image": "images/latest/9tzn.jpeg",
+   "resolution": 1.55,
+   "paper": {
+    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Yang, S. … Race, P.R."
+   }
+  },
+  {
+   "id": "9TGB",
+   "db": "PDB",
+   "title": "Capsid flexibility during Ty1 virus-like particle assembly",
+   "method": "NMR",
+   "techniques": [
+    "nmr"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Cancer Research UK +2"
+   ],
+   "funders": [
+    {
+     "name": "Cancer Research UK",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tgb",
+   "image": "images/latest/9tgb.jpeg",
+   "paper": {
+    "title": "Probing the molecular determinants of Ty1 retrotransposon restriction specificity in yeast",
+    "journal": "PLoS Genet",
+    "year": 2025,
+    "doi": "10.1016/j.ab.2003.12.014",
+    "authors": "Beckwith, S.L. … Garfinkel, D.J."
+   }
+  },
+  {
+   "id": "9TEM",
+   "db": "PDB",
+   "title": "AMPA bound to a allosteric modulator",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tem",
+   "image": "images/latest/9tem.jpeg",
+   "resolution": 2.55,
+   "paper": {
+    "title": "Heteroaryl substituted (hetero)aryl amides as orally active AMPA positive allosteric modulators",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Ward, S.E. … Roe, S.M."
+   }
+  },
+  {
+   "id": "9TDP",
+   "db": "PDB",
+   "title": "Crystal structure of pseudomonas putida KDSG aldolase from Sulfo-ED pathway in complex with cobalt and pyruvate",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by BBSRC",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdp",
+   "image": "images/latest/9tdp.jpeg",
+   "resolution": 2.8,
+   "paper": {
+    "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Kaur, A. … Williams, S.J."
+   }
+  },
+  {
+   "id": "9TDO",
+   "db": "PDB",
+   "title": "Crystal structure of apo KDSG aldolase from pseudomonas putida from Sulfo-ED pathway",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by BBSRC",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdo",
+   "image": "images/latest/9tdo.jpeg",
+   "resolution": 2.85,
+   "paper": {
+    "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Kaur, A. … Williams, S.J."
+   }
+  },
+  {
+   "id": "9RCT",
+   "db": "PDB",
+   "title": "Crystal structure of PEC1.3",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Part-funded by BBSRC, UKRI, EPSRC",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Engineering and Physical Sciences Research Council",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Human Frontier Science Program (HFSP)",
+     "country": "France"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9rct",
+   "image": "images/latest/9rct.jpeg",
+   "resolution": 1.3,
+   "paper": {
+    "title": "Crystal structure of PEC1.3",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Berreur, J. … Green, A."
+   }
+  },
+  {
+   "id": "50RU",
+   "db": "PDB",
+   "title": "Cryo-EM structure of the S135C mutant of the portal protein from Geobacillus phage GBSV1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/50ru",
+   "image": "images/latest/50ru.jpeg",
+   "resolution": 2.3,
+   "emdb": [
+    "EMD-100856"
+   ],
+   "paper": {
+    "title": "Cryo-EM structure of the S135C mutant of the portal protein from Geobacillus phage GBSV1",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Fuller, A. … Antson, A.A."
+   }
+  },
+  {
+   "id": "33YQ",
+   "db": "PDB",
+   "title": "Chaperone modulation and the structural basis for sRNA recognition in the conserved ribonuclease YicC",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33yq",
+   "image": "images/latest/33yq.jpeg",
+   "resolution": 3.35,
+   "emdb": [
+    "EMD-59668"
+   ],
+   "paper": {
+    "title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC",
+    "journal": "Proc.Natl.Acad.Sci.USA",
+    "year": 2026,
+    "doi": "10.1073/pnas.2621133123",
+    "authors": "Katsuya-Gaviria, K. … Lulla, A."
+   }
+  },
+  {
+   "id": "33XT",
+   "db": "PDB",
+   "title": "YicC complex with MicA",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33xt",
+   "image": "images/latest/33xt.jpeg",
+   "resolution": 3.35,
+   "emdb": [
+    "EMD-59668"
+   ],
+   "paper": {
+    "title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC",
+    "journal": "Proc.Natl.Acad.Sci.USA",
+    "year": 2026,
+    "doi": "10.1073/pnas.2621133123",
+    "authors": "Katsuya-Gaviria, K. … Lulla, A."
+   }
+  },
+  {
+   "id": "33SN",
+   "db": "PDB",
+   "title": "SHANK3 PDZ (570-664) in complex with an internal PDZ binding motif (849-863) in Densin-180",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by British Heart Foundation",
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "British Heart Foundation",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33sn",
+   "image": "images/latest/33sn.jpeg",
+   "resolution": 1.87,
+   "paper": {
+    "title": "An internal PDZ-binding motif in Densin-180 promotes activity-dependent SHANK scaffold remodelling",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.64898/2026.07.07.736929",
+    "authors": "Otani, Y. … Goult, B.T."
+   }
+  },
+  {
+   "id": "32CS",
+   "db": "PDB",
+   "title": "RAD52 N-terminal domain in complex with fragment Z227975416",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Data collected at Diamond"
+   ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": ""
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32cs",
+   "image": "images/latest/32cs.jpeg",
+   "resolution": 2.1,
+   "paper": {
+    "title": "Integrating Fragment Screening and Covalent Chemistry to Drug DNA-Binding Proteins: RAD52 as a Case Study",
+    "journal": "J.Am.Chem.Soc.",
+    "year": 2026,
+    "doi": "10.1021/jacs.6c16278",
+    "authors": "Bocquet, N. … Lucking, U."
+   }
+  },
+  {
+   "id": "31CG",
+   "db": "PDB",
+   "title": "Structure of Human MCM binding protein MCMBP bound to MCM2-6-4-7-3",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31cg",
+   "image": "images/latest/31cg.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-58271"
+   ],
+   "paper": {
+    "title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly",
+    "journal": "Embo J.",
+    "year": 2026,
+    "doi": "10.1038/s44318-026-00950-6",
+    "authors": "Pelliciari, S. … Deegan, T.D."
+   }
+  },
+  {
+   "id": "31CE",
+   "db": "PDB",
+   "title": "Structure of the human MCM2-6-4-7 tetramer in conformation 2",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31ce",
+   "image": "images/latest/31ce.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-58269"
+   ],
+   "paper": {
+    "title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly",
+    "journal": "Embo J.",
+    "year": 2026,
+    "doi": "10.1038/s44318-026-00950-6",
+    "authors": "Pelliciari, S. … Deegan, T.D."
+   }
+  },
+  {
+   "id": "31CD",
+   "db": "PDB",
+   "title": "Structure of the human MCM2-6-4-7 tetramer in conformation 1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31cd",
+   "image": "images/latest/31cd.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-58268"
+   ],
+   "paper": {
+    "title": "Mechanism of MCMBP-dependent MCM2-7 replicative helicase assembly",
+    "journal": "Embo J.",
+    "year": 2026,
+    "doi": "10.1038/s44318-026-00950-6",
+    "authors": "Pelliciari, S. … Deegan, T.D."
+   }
+  },
+  {
+   "id": "31AH",
+   "db": "PDB",
+   "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIb fibril structure",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31ah",
+   "image": "images/latest/31ah.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-58197"
+   ],
+   "paper": {
+    "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIb fibril structure",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Thacker, D. … Radford, S.E.R."
+   }
+  },
+  {
+   "id": "30FY",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - composite",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fy",
+   "image": "images/latest/30fy.jpeg",
+   "resolution": 10.0,
+   "emdb": [
+    "EMD-57724"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FX",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-A and dynein-B1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fx",
+   "image": "images/latest/30fx.jpeg",
+   "resolution": 4.3,
+   "emdb": [
+    "EMD-57722"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FW",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - HBS2/3 interactions",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fw",
+   "image": "images/latest/30fw.jpeg",
+   "resolution": 3.9,
+   "emdb": [
+    "EMD-57720"
+   ],
+   "paper": {
+    "title": "Structural basis of dynein interaction with diverse activating adaptors",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FU",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-BICD2 complex - one-dynein complex consensus",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fu",
+   "image": "images/latest/30fu.jpeg",
+   "resolution": 10.0,
+   "emdb": [
+    "EMD-57716"
+   ],
+   "paper": {
+    "title": "Structural basis of dynein interaction with diverse activating adaptors",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FL",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-BICD2 complex - composite",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fl",
+   "image": "images/latest/30fl.jpeg",
+   "resolution": 10.0,
+   "emdb": [
+    "EMD-57697"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FE",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-A and dynein-A2",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fe",
+   "image": "images/latest/30fe.jpeg",
+   "resolution": 4.2,
+   "emdb": [
+    "EMD-57690"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30FD",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-BICD2 complex - pointed end",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30fd",
+   "image": "images/latest/30fd.jpeg",
+   "resolution": 3.4,
+   "emdb": [
+    "EMD-57689"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30EM",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-B and dynein-A1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30em",
+   "image": "images/latest/30em.jpeg",
+   "resolution": 4.7,
+   "emdb": [
+    "EMD-57671"
+   ],
+   "paper": {
+    "title": "Structural basis of dynein interaction with diverse activating adaptors",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30EI",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-HOOK3 complex - Pointed end",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ei",
+   "image": "images/latest/30ei.jpeg",
+   "resolution": 3.7,
+   "emdb": [
+    "EMD-57664"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30EF",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-TRAK1 complex - composite",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ef",
+   "image": "images/latest/30ef.jpeg",
+   "resolution": 10.0,
+   "emdb": [
+    "EMD-57662"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30EE",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-TRAK1 complex - HBS1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ee",
+   "image": "images/latest/30ee.jpeg",
+   "resolution": 4.0,
+   "emdb": [
+    "EMD-57661"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30ED",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-TRAK1 complex - HBS2-3",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ed",
+   "image": "images/latest/30ed.jpeg",
+   "resolution": 4.4,
+   "emdb": [
+    "EMD-57658"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DV",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-NIN complex - composite",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dv",
+   "image": "images/latest/30dv.jpeg",
+   "resolution": 10.0,
+   "emdb": [
+    "EMD-57649"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DU",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-NIN complex - pointed end",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30du",
+   "image": "images/latest/30du.jpeg",
+   "resolution": 3.4,
+   "emdb": [
+    "EMD-57648"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DT",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-NIN complex - HBS1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dt",
+   "image": "images/latest/30dt.jpeg",
+   "resolution": 3.6,
+   "emdb": [
+    "EMD-57647"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DS",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-NIN complex - HBS2-3",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome, MRC, UKRI"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30ds",
+   "image": "images/latest/30ds.jpeg",
+   "resolution": 4.0,
+   "emdb": [
+    "EMD-57646"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DP",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-RAB11FIP3 complex - pointed end and actin - class 2",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by UKRI, MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dp",
+   "image": "images/latest/30dp.jpeg",
+   "resolution": 3.9,
+   "emdb": [
+    "EMD-57641"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DN",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-RAB11FIP3 complex - pointed end - class 1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by UKRI, MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dn",
+   "image": "images/latest/30dn.jpeg",
+   "resolution": 3.9,
+   "emdb": [
+    "EMD-57639"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DM",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-RAB11FIP3 complex - HBS2/3, Actin interaction",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by UKRI, MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dm",
+   "image": "images/latest/30dm.jpeg",
+   "resolution": 3.6,
+   "emdb": [
+    "EMD-57638"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DK",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-RAB11FIP3 complex - HBS1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by UKRI, MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dk",
+   "image": "images/latest/30dk.jpeg",
+   "resolution": 3.4,
+   "emdb": [
+    "EMD-57637"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DH",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-BICD2 complex - HBS2-HBS3",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by UKRI, MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30dh",
+   "image": "images/latest/30dh.jpeg",
+   "resolution": 3.6,
+   "emdb": [
+    "EMD-57633"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "30DE",
+   "db": "PDB",
+   "title": "Dynein-Dynactin-BICD2 complex - HBS1",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC, UKRI, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "UK Research and Innovation (UKRI)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30de",
+   "image": "images/latest/30de.jpeg",
+   "resolution": 3.2,
+   "emdb": [
+    "EMD-57632"
+   ],
+   "paper": {
+    "title": "Molecular basis of dynein adaptor recognition",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "d'Amico, E.A. … Carter, A.P."
+   }
+  },
+  {
+   "id": "28NA",
+   "db": "PDB",
+   "title": "Cryo-EM structure of Plasmodium falciparum GAPM1/GAPM2/GAPM3 heterotrimer",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28na",
+   "image": "images/latest/28na.jpeg",
+   "resolution": 3.4,
+   "emdb": [
+    "EMD-56647"
+   ],
+   "paper": {
+    "title": "Cryo-EM structure of Plasmodium falciparum GAPM1/GAPM2/GAPM3 heterotrimer",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Ratkeviciute, G. … Lau, C.K."
+   }
+  },
+  {
+   "id": "28KR",
+   "db": "PDB",
+   "title": "FATP2 with lipofermata",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28kr",
+   "image": "images/latest/28kr.jpeg",
+   "resolution": 3.7,
+   "emdb": [
+    "EMD-56581"
+   ],
+   "paper": {
+    "title": "CryoEM structure of FATP2 with adenylate intermediate",
+    "journal": "Nat.Struct.Mol.Biol.",
+    "year": 2026,
+    "doi": "10.1038/s41594-026-01935-z",
+    "authors": "Song, H. … Robinson, C.V."
+   }
+  },
+  {
+   "id": "28KF",
+   "db": "PDB",
+   "title": "FATP2 with adenylate intermediate",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-09",
+   "reasons": [
+    "Funded by MRC, Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28kf",
+   "image": "images/latest/28kf.jpeg",
+   "resolution": 3.7,
+   "emdb": [
+    "EMD-56574"
+   ],
+   "paper": {
+    "title": "CryoEM structure of FATP2 with adenylate intermediate",
+    "journal": "Nat.Struct.Mol.Biol.",
+    "year": 2026,
+    "doi": "10.1038/s41594-026-01935-z",
+    "authors": "Song, H. … Robinson, C.V."
+   }
+  },
   {
    "id": "SASDYZ3",
    "db": "SASBDB",
@@ -303,1433 +1890,6 @@
     "year": null,
     "doi": "",
     "authors": "Zhang, Z. … Schofield, C.J."
-   }
-  },
-  {
-   "id": "9SU1",
-   "db": "PDB",
-   "title": "High Throughput Crystallography to Combat Antibiotic Resistance - VIM2 with compound MB-556",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9su1",
-   "image": "images/latest/9su1.jpeg",
-   "resolution": 1.43,
-   "paper": {
-    "title": "High Throughput Crystallography to Combat\nAntibiotic Resistance - VIM2 with compound MB-556",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wang, D.Y. … Schofield, C.J."
-   }
-  },
-  {
-   "id": "9SM7",
-   "db": "PDB",
-   "title": "Structure-based design of ruthenium(II) complexes as novel bacterial topoisomerase inhibitors",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Francis Crick Institute",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9sm7",
-   "image": "images/latest/9sm7.jpeg",
-   "resolution": 2.5,
-   "paper": {
-    "title": "Structure-based design of ruthenium(II) complexes as novel bacterial topoisomerase inhibitors with activity against drug-resistant Staphylococcus aureus",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Ho, P. … Hess, J."
-   }
-  },
-  {
-   "id": "9SHB",
-   "db": "PDB",
-   "title": "KP.3 SARS-CoV2 with fab JN-1.3",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Part-funded by MRC"
-   ],
-   "funders": [
-    {
-     "name": "Chinese Academy of Sciences",
-     "country": "China"
-    },
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9shb",
-   "image": "images/latest/9shb.jpeg",
-   "resolution": 3.7,
-   "emdb": [
-    "EMD-54894"
-   ],
-   "paper": {
-    "title": "Unusual broadly neutralising antibodies elicited by vaccine breakthrough infections by SARS-CoV-2 JN.1",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Duyvesteyn, H.M.E. … Ren, J."
-   }
-  },
-  {
-   "id": "9P0I",
-   "db": "PDB",
-   "title": "Composite reconstruction of TOM70-MAF1",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Part-funded from the UK"
-   ],
-   "funders": [
-    {
-     "name": "Other government",
-     "country": "Germany"
-    },
-    {
-     "name": "Other private",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Other government",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "The Pew Charitable Trusts",
-     "country": "United States"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Burroughs Wellcome Fund",
-     "country": "United States"
-    },
-    {
-     "name": "David and Lucile Packard Foundation",
-     "country": "United States"
-    },
-    {
-     "name": "Howard Hughes Medical Institute (HHMI)",
-     "country": "United States"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9p0i",
-   "image": "images/latest/9p0i.jpeg",
-   "resolution": 3.4,
-   "emdb": [
-    "EMD-71074"
-   ],
-   "paper": {
-    "title": "Host HSP90 mimicry by a parasite effector triggers mitochondrial membrane shedding",
-    "journal": "Biorxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.11.16.766804",
-    "authors": "Straub, J. … Pernas, L."
-   }
-  },
-  {
-   "id": "50NN",
-   "db": "PDB",
-   "title": "Human KANK1 Ankyrin domain, apo",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by British Heart Foundation",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "British Heart Foundation",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/50nn",
-   "image": "images/latest/50nn.jpeg",
-   "resolution": 1.77,
-   "paper": {
-    "title": "The KN domain of KANK proteins contains separable talin-binding and intramolecular interaction modules",
-    "journal": "BioRxiv",
-    "year": 2026,
-    "doi": "10.64898/2026.06.09.731086",
-    "authors": "Khan, R.B. … Goult, B.T."
-   }
-  },
-  {
-   "id": "31GZ",
-   "db": "PDB",
-   "title": "Human beta-cardiac myosin motor domain in the primed state",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Part-funded by MRC, BBSRC +2"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "British Heart Foundation",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Royal Society",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "National Institutes of Health/National Library of Medicine (NIH/NLM)",
-     "country": "United States"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gz",
-   "image": "images/latest/31gz.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-58409"
-   ],
-   "paper": {
-    "title": "Cryo-EM reveals how omecamtiv mecarbil readies myosin for phosphate release",
-    "journal": "Acta Crystallogr D Struct Biol",
-    "year": 2026,
-    "doi": "10.1107/S2059798326011836",
-    "authors": "McMillan, S.N. … Scarff, C.A."
-   }
-  },
-  {
-   "id": "31GY",
-   "db": "PDB",
-   "title": "Human beta-cardiac myosin motor domain in the primed state complexed to omecamtiv mecarbil",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Part-funded by MRC, BBSRC +2"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "British Heart Foundation",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Royal Society",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "National Institutes of Health/National Library of Medicine (NIH/NLM)",
-     "country": "United States"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31gy",
-   "image": "images/latest/31gy.jpeg",
-   "resolution": 3.2,
-   "emdb": [
-    "EMD-58408"
-   ],
-   "paper": {
-    "title": "Cryo-EM reveals how omecamtiv mecarbil readies myosin for phosphate release",
-    "journal": "Acta Crystallogr D Struct Biol",
-    "year": 2026,
-    "doi": "10.1107/S2059798326011836",
-    "authors": "McMillan, S.N. … Scarff, C.A."
-   }
-  },
-  {
-   "id": "31AS",
-   "db": "PDB",
-   "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure from 18 month old mice",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31as",
-   "image": "images/latest/31as.jpeg",
-   "resolution": 3.5,
-   "emdb": [
-    "EMD-58203"
-   ],
-   "paper": {
-    "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Thacker, D. … Radford, S.E.R."
-   }
-  },
-  {
-   "id": "31AM",
-   "db": "PDB",
-   "title": "Sarkosyl-extracted AppNL-G-F Abeta42 E22G fibril structure",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31am",
-   "image": "images/latest/31am.jpeg",
-   "resolution": 2.9,
-   "emdb": [
-    "EMD-58199"
-   ],
-   "paper": {
-    "title": "Sarkosyl-extracted AppNL-G-F Abeta42 E22G fibril structure",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Thacker, D. … Radford, S.E.R."
-   }
-  },
-  {
-   "id": "30ZN",
-   "db": "PDB",
-   "title": "Sarkosyl-extracted AppNL-F Abeta42 type IIa fibril structure",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30zn",
-   "image": "images/latest/30zn.jpeg",
-   "resolution": 2.9,
-   "emdb": [
-    "EMD-58183"
-   ],
-   "paper": {
-    "title": "Sarkosyl-extracted AppNL-G-F Abeta42 type IIa fibril structure",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Thacker, D. … Radford, S.E.R."
-   }
-  },
-  {
-   "id": "28TP",
-   "db": "PDB",
-   "title": "Cryo-EM structure of Apo Integrin Alpha 2 Beta 1",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28tp",
-   "image": "images/latest/28tp.jpeg",
-   "resolution": 3.6,
-   "emdb": [
-    "EMD-56814"
-   ],
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1038/s41467-026-79252-8",
-    "authors": "Dellosa, G.K.Y. … Stuart, D.I."
-   }
-  },
-  {
-   "id": "28LV",
-   "db": "PDB",
-   "title": "Cryo-EM structure of the Equine Rhinitis A Virus - Integrin Alpha 2 Beta 1 receptor complex",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-02",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/28lv",
-   "image": "images/latest/28lv.jpeg",
-   "resolution": 2.76,
-   "emdb": [
-    "EMD-56603"
-   ],
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1038/s41467-026-79252-8",
-    "authors": "Dellosa, G.K.Y. … Stuart, D.I."
-   }
-  },
-  {
-   "id": "9ZCE",
-   "db": "PDB",
-   "title": "Disulfide dimer of Aurora B kinase domain with INCENP fragment N-terminal fusion",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Part-funded by Cancer Research UK"
-   ],
-   "funders": [
-    {
-     "name": "National Institutes of Health/National Institute of Environmental Health Sciences (NIH/NIEHS)",
-     "country": "United States"
-    },
-    {
-     "name": "Cancer Research UK",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9zce",
-   "image": "images/latest/9zce.jpeg",
-   "resolution": 2.7,
-   "paper": {
-    "title": "Cellular redox state affects mitosis by regulating Aurora Kinase B activity",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Vassallo, K.M. … Vander Heiden, M.G."
-   }
-  },
-  {
-   "id": "9U13",
-   "db": "PDB",
-   "title": "HaMRC3 conformer 4 (HaMRC3-C4) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u13",
-   "image": "images/latest/9u13.jpeg",
-   "resolution": 3.13,
-   "emdb": [
-    "EMD-56512"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U12",
-   "db": "PDB",
-   "title": "HaMRC3 conformer 3 (HaMRC3-C3) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u12",
-   "image": "images/latest/9u12.jpeg",
-   "resolution": 2.97,
-   "emdb": [
-    "EMD-56511"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U11",
-   "db": "PDB",
-   "title": "HaMRC3 conformer 2 (HaMRC3-C2) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u11",
-   "image": "images/latest/9u11.jpeg",
-   "resolution": 3.13,
-   "emdb": [
-    "EMD-56510"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U10",
-   "db": "PDB",
-   "title": "HaMRC3 conformer 1 (HaMRC3-C1) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u10",
-   "image": "images/latest/9u10.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-56508"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0Z",
-   "db": "PDB",
-   "title": "MRC3 conformer 3 (MRC3-C3) mouse prion fibril from terminal infected mouse brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0z",
-   "image": "images/latest/9u0z.jpeg",
-   "resolution": 2.9,
-   "emdb": [
-    "EMD-56507"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0Y",
-   "db": "PDB",
-   "title": "MRC3 conformer 2 (MRC3-C2) mouse prion fibril from terminal infected mouse brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0y",
-   "image": "images/latest/9u0y.jpeg",
-   "resolution": 2.94,
-   "emdb": [
-    "EMD-56506"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0X",
-   "db": "PDB",
-   "title": "MRC3 conformer 1 (MRC3-C1) mouse prion fibril from terminal infected mouse brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0x",
-   "image": "images/latest/9u0x.jpeg",
-   "resolution": 2.92,
-   "emdb": [
-    "EMD-56505"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0W",
-   "db": "PDB",
-   "title": "Sc237 conformer 2 (Sc237-C2) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0w",
-   "image": "images/latest/9u0w.jpeg",
-   "resolution": 2.74,
-   "emdb": [
-    "EMD-56504"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0V",
-   "db": "PDB",
-   "title": "Sc237 conformer 1 (Sc237-C1) hamster prion fibril from terminal infected hamster brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0v",
-   "image": "images/latest/9u0v.jpeg",
-   "resolution": 2.67,
-   "emdb": [
-    "EMD-56503"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at near-atomic scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "9U0F",
-   "db": "PDB",
-   "title": "Bovine ephemeral fever virus nucleoprotein in complex with RNA",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u0f",
-   "image": "images/latest/9u0f.jpeg",
-   "resolution": 2.9,
-   "emdb": [
-    "EMD-56487"
-   ],
-   "paper": {
-    "title": "Cryo-EM structure of the bovine Ephemerovirus RNA-nucleoprotein assembly",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Herman, A. … Antson, A."
-   }
-  },
-  {
-   "id": "9TZS",
-   "db": "PDB",
-   "title": "Cyclase AbyU in complex with reaction product",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzs",
-   "image": "images/latest/9tzs.jpeg",
-   "resolution": 1.43,
-   "paper": {
-    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Yang, S. … Race, P.R."
-   }
-  },
-  {
-   "id": "9T98",
-   "db": "PDB",
-   "title": "Structure of Eukaryotic pol-delta complex",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t98",
-   "image": "images/latest/9t98.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-55719"
-   ],
-   "paper": {
-    "title": "Structure of Eukaryotic pol-delta complex",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Yang, D. … MacNeill, S."
-   }
-  },
-  {
-   "id": "9T8J",
-   "db": "PDB",
-   "title": "Crystal structure of Amborella trichopoda ACCO2 in complex with Fe and ACC",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t8j",
-   "image": "images/latest/9t8j.jpeg",
-   "resolution": 1.73,
-   "paper": {
-    "title": "Structures and Mechanisms of Amborella ACC oxidase",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Zhang, Z. … Schofield, C.J."
-   }
-  },
-  {
-   "id": "9T89",
-   "db": "PDB",
-   "title": "Crystal structure of RIOK2 with a covalent compound GCL 551",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "The Structural Genomics Consortium (SGC)",
-     "country": "Canada"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t89",
-   "image": "images/latest/9t89.jpeg",
-   "resolution": 2.7,
-   "paper": {
-    "title": "Crystal structure of RIOK2 with a covalent compound GCL 551",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wang, G.Q. … Structural Genomics Consortium (SGC)"
-   }
-  },
-  {
-   "id": "9R7D",
-   "db": "PDB",
-   "title": "Leishmania major ISP2 in complex with bovine trypsin",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by UKRI",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "UK Research and Innovation (UKRI)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9r7d",
-   "image": "images/latest/9r7d.jpeg",
-   "resolution": 3.5,
-   "paper": {
-    "title": "Leishmania major ISP2 in complex with bovine trypsin",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Freitag-Pohl, S. … Pohl, E."
-   }
-  },
-  {
-   "id": "9QZN",
-   "db": "PDB",
-   "title": "Human N-myristoyltransferase (NMT1) with Myristoyl-CoA after soaking with LD162 and illumination with 380 nm light for 10 minutes (photoswitch ligand not modelled)",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qzn",
-   "image": "images/latest/9qzn.jpeg",
-   "resolution": 2.27,
-   "paper": {
-    "title": "Structure-Based Design with Arylazopyrazoles to Enable High-Affinity Photoswitchable Inhibitors of N-Myristoyltransferase",
-    "journal": "J.Am.Chem.Soc.",
-    "year": 2026,
-    "doi": "10.1021/jacs.6c15228",
-    "authors": "Dollhopf, L.C. … Fuchter, M.J."
-   }
-  },
-  {
-   "id": "9QZM",
-   "db": "PDB",
-   "title": "Human N-myristoyltransferase (NMT1) with Myristoyl-CoA after soaking with LD371 and illumination with 380 nm light for 10 minutes (photoswitch ligand not modelled)",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qzm",
-   "image": "images/latest/9qzm.jpeg",
-   "resolution": 1.91,
-   "paper": {
-    "title": "Structure-Based Design with Arylazopyrazoles to Enable High-Affinity Photoswitchable Inhibitors of N-Myristoyltransferase",
-    "journal": "J.Am.Chem.Soc.",
-    "year": 2026,
-    "doi": "10.1021/jacs.6c15228",
-    "authors": "Dollhopf, L.C. … Fuchter, M.J."
-   }
-  },
-  {
-   "id": "9QY2",
-   "db": "PDB",
-   "title": "Human N-myristoyltransferase (NMT1) with Myristoyl-CoA and photoactive arylazopyrazole inhibitor LD371",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qy2",
-   "image": "images/latest/9qy2.jpeg",
-   "resolution": 1.98,
-   "paper": {
-    "title": "Structure-Based Design with Arylazopyrazoles to Enable High-Affinity Photoswitchable Inhibitors of N-Myristoyltransferase",
-    "journal": "J.Am.Chem.Soc.",
-    "year": 2026,
-    "doi": "10.1021/jacs.6c15228",
-    "authors": "Dollhopf, L.C. … Fuchter, M.J."
-   }
-  },
-  {
-   "id": "9QY0",
-   "db": "PDB",
-   "title": "Human N-myristoyltransferase (NMT1) with Myristoyl-CoA and photoactive arylazopyrazole inhibitor LD162",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9qy0",
-   "image": "images/latest/9qy0.jpeg",
-   "resolution": 2.28,
-   "paper": {
-    "title": "Structure-Based Design with Arylazopyrazoles to Enable High-Affinity Photoswitchable Inhibitors of N-Myristoyltransferase",
-    "journal": "J.Am.Chem.Soc.",
-    "year": 2026,
-    "doi": "10.1021/jacs.6c15228",
-    "authors": "Dollhopf, L.C. … Fuchter, M.J."
-   }
-  },
-  {
-   "id": "33GL",
-   "db": "PDB",
-   "title": "Pseudomonas aeruginosa penicillin binding protein 3 in complex with doripenem",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "UK-funded",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Other private",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33gl",
-   "image": "images/latest/33gl.jpeg",
-   "resolution": 1.9,
-   "paper": {
-    "title": "Efficient assays for measuring inhibition of penicillin binding protein 3 (PBP3) transpeptidases",
-    "journal": "Rsc Chem Biol",
-    "year": 2026,
-    "doi": "10.1039/d6cb00304d",
-    "authors": "Smith, H.G. … Schofield, C.J."
-   }
-  },
-  {
-   "id": "33GK",
-   "db": "PDB",
-   "title": "Pseudomonas aeruginosa penicillin binding protein 3 in complex with biapenem",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "UK-funded",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Other private",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33gk",
-   "image": "images/latest/33gk.jpeg",
-   "resolution": 1.9,
-   "paper": {
-    "title": "Efficient assays for measuring inhibition of penicillin binding protein 3 (PBP3) transpeptidases",
-    "journal": "Rsc Chem Biol",
-    "year": 2026,
-    "doi": "10.1039/d6cb00304d",
-    "authors": "Smith, H.G. … Schofield, C.J."
-   }
-  },
-  {
-   "id": "32QC",
-   "db": "PDB",
-   "title": "Structure of 3' cRNA bound avian H5N1 influenza A polymerase heterotrimer in complex with WSN NEP (Replicase conformation).",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by Wellcome, MRC"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32qc",
-   "image": "images/latest/32qc.jpeg",
-   "resolution": 2.6,
-   "emdb": [
-    "EMD-59067"
-   ],
-   "paper": {
-    "title": "Structure of 3' cRNA bound avian H5N1 influenza A polymerase heterotrimer in complex with WSN NEP (Replicase conformation)",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Chen, K. … Fodor, E."
-   }
-  },
-  {
-   "id": "32NH",
-   "db": "PDB",
-   "title": "MRC3 conformer 4 (MRC3-C4) mouse prion fibril from terminal infected mouse brain",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/32nh",
-   "image": "images/latest/32nh.jpeg",
-   "resolution": 3.18,
-   "emdb": [
-    "EMD-59025"
-   ],
-   "paper": {
-    "title": "Prion strain evolution across a species barrier viewed at molecular scale",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Collinge, J."
-   }
-  },
-  {
-   "id": "31BK",
-   "db": "PDB",
-   "title": "Crystal structure of inactive ThomasA-H539A/E540A in complex with IgA1 Fab and hinge region (PVPS residues)",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "Spanish Ministry of Science, Innovation, and Universities",
-     "country": "Spain"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31bk",
-   "image": "images/latest/31bk.jpeg",
-   "resolution": 2.5,
-   "paper": {
-    "title": "Distal Fab binding reveals a pre-catalytic state in IgA-targeting metallopeptidases",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Martinez Gascuena, A. … Trastoy, B."
-   }
-  },
-  {
-   "id": "30HV",
-   "db": "PDB",
-   "title": "Crystal structure of OrthoTag bound to bumped chloroalkane fluorescein substrate",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Part-funded by Wellcome",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
-     "country": "United States"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30hv",
-   "image": "images/latest/30hv.jpeg",
-   "resolution": 2.1,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1021/jacs.6c20679",
-    "authors": "Stead, A.T. … Kritzer, J.A."
-   }
-  },
-  {
-   "id": "29BR",
-   "db": "PDB",
-   "title": "Serial PMCA-generated prion fibril from reactions seeded with ex vivo RML prions using recombinant prion protein substrate",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-25",
-   "reasons": [
-    "Funded by MRC, Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29br",
-   "image": "images/latest/29br.jpeg",
-   "resolution": 3.08,
-   "emdb": [
-    "EMD-57062"
-   ],
-   "paper": {
-    "title": "3D atomic structure reveals evolution of prions in templated amplification in vitro",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Wenborn, A. … Bieschke, J."
-   }
-  },
-  {
-   "id": "SASDYU4",
-   "db": "SASBDB",
-   "title": "Cell division control protein 12 (coiled-coil, fused to MBP, long conection loop)",
-   "method": "Bio-SAXS",
-   "techniques": [
-    "saxs"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Measured at Diamond Light Source B21"
-   ],
-   "url": "https://www.sasbdb.org/data/SASDYU4/"
-  },
-  {
-   "id": "SASDYS4",
-   "db": "SASBDB",
-   "title": "Cell division control protein 12 (coiled-coil, fused to MBP, long conection loop)",
-   "method": "Bio-SAXS",
-   "techniques": [
-    "saxs"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Measured at Diamond Light Source B21"
-   ],
-   "url": "https://www.sasbdb.org/data/SASDYS4/"
-  },
-  {
-   "id": "SASDYR4",
-   "db": "SASBDB",
-   "title": "Cell division control protein 12 (coiled-coil, fused to MBP, long conection loop)",
-   "method": "Bio-SAXS",
-   "techniques": [
-    "saxs"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Measured at Diamond Light Source B21"
-   ],
-   "url": "https://www.sasbdb.org/data/SASDYR4/"
-  },
-  {
-   "id": "SASDYQ4",
-   "db": "SASBDB",
-   "title": "Cell division control protein 12 (coiled-coil, fused to MBP, short conection loop)",
-   "method": "Bio-SAXS",
-   "techniques": [
-    "saxs"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Measured at Diamond Light Source B21"
-   ],
-   "url": "https://www.sasbdb.org/data/SASDYQ4/"
-  },
-  {
-   "id": "9R2X",
-   "db": "PDB",
-   "title": "T2R-TTL-compound 5 complex",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-11-18",
-   "reasons": [
-    "Part-funded by Diamond Light Source",
-    "Data collected at Diamond"
-   ],
-   "funders": [
-    {
-     "name": "European Union (EU)",
-     "country": "European Union"
-    },
-    {
-     "name": "Swiss National Science Foundation",
-     "country": "Switzerland"
-    },
-    {
-     "name": "Diamond Light Source",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9r2x",
-   "image": "images/latest/9r2x.jpeg",
-   "resolution": 2.48,
-   "paper": {
-    "title": "Diarylethene-Containing Photoswitchable Analogs of Tubulysins - Design, Synthesis, Structural, and Biological Evaluation",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Lampolska, A. … Komarov, I.V."
    }
   }
  ]
