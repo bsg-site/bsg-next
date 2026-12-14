@@ -58,6 +58,10 @@
   #k-progress.run { transition: transform linear; }
   .k-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .k-clamp-4 { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  /* Keep the title whole: in the flex column it was squeezed and cut through a line.
+     Long titles get a smaller size from the script; the series line gives way first. */
+  #k-title, #k-meta, #k-reasons, #k-paper, #k-paper + div { flex-shrink: 0; }
+  #k-series { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; flex-shrink: 0; }
   #k-3d { opacity: 0; transition: opacity 1.2s; pointer-events: none; }
   #k-3d.ready { opacity: 1; }
   #k-3d .msp-layout-standard { border: 0 !important; }
@@ -176,7 +180,7 @@
         </div>
         <div class="flex min-h-0 flex-col gap-[1.6vh] border-l border-slate-200 p-[3%]">
           <p id="k-meta" class="text-[1.15em] font-semibold tracking-wide text-accent-600 uppercase"></p>
-          <h2 id="k-title" class="k-clamp-4 font-display text-[2.1em] leading-tight font-semibold text-slate-900"></h2>
+          <h2 id="k-title" class="k-clamp-3 font-display text-[2.1em] leading-tight font-semibold text-slate-900"></h2>
           <p id="k-series" class="text-[1em] text-slate-600"></p>
           <div id="k-reasons" class="space-y-1 text-[1.1em] text-slate-700"></div>
           <div id="k-paper" class="mt-auto border-t border-slate-200 pt-[1.6vh] text-[1em] text-slate-600"></div>
@@ -247,6 +251,21 @@
   function el(tag, text, cls) { var x = document.createElement(tag); x.textContent = text; if (cls) x.className = cls; return x; }
   function fmtDate(iso) { return iso ? new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : ""; }
 
+  // Shrink the title step by step until the text column fits (long titles, short screens).
+  function fitPanel() {
+    var t = $("k-title"), col = t.parentElement, sizes = [2.1, 1.9, 1.75, 1.6, 1.45, 1.3];
+    var series = $("k-series"), paper = $("k-paper").firstChild;
+    series.style.webkitLineClamp = "";
+    var fits = function () { return col.scrollHeight <= col.clientHeight + 1; };
+    for (var k = 0; k < sizes.length; k++) {
+      t.style.fontSize = sizes[k] + "em";
+      if (fits()) return;
+    }
+    // Still too tall: the series line and the paper title give up a line each.
+    series.style.webkitLineClamp = "1";
+    if (!fits() && paper && paper.classList.contains("k-clamp-3")) paper.style.webkitLineClamp = "2";
+  }
+
   function fill(slide) {
     var e = byId[slide.id], ids = slide.ids || [slide.id], series = ids.length > 1;
     var img = $("k-img"), noimg = $("k-noimg");
@@ -255,9 +274,11 @@
     $("k-meta").textContent = series
       ? e.db + " · " + ids.length + " entries · " + e.method
       : e.db + " " + e.id + " · " + e.method + (e.resolution ? " · " + e.resolution + " Å" : "");
-    $("k-title").textContent = series && slide.series_title ? slide.series_title : e.title;
+    var title = series && slide.series_title ? slide.series_title : e.title;
+    $("k-title").textContent = title;
+
     $("k-series").textContent = series
-      ? (slide.series_title ? "Shown: " + e.id + ", " + e.title + ". " : "") + "Entries: " + ids.slice(0, 12).join(", ") + (ids.length > 12 ? " and " + (ids.length - 12) + " more" : "")
+      ? "Entries: " + ids.slice(0, 12).join(", ") + (ids.length > 12 ? " and " + (ids.length - 12) + " more" : "") + (slide.series_title ? ". Shown: " + e.id + ", " + e.title : "")
       : "";
     var r = $("k-reasons"); r.textContent = "";
     r.appendChild(el("p", "Released " + fmtDate(e.released)));
@@ -409,7 +430,7 @@
     ["k-summary", "k-join"].forEach(function (id) { var x = $(id); if (x) x.classList.toggle("on", s.card === id); });
     overlay.classList.add("show");
     if (s.card) { $("k-count").textContent = ""; }
-    else { fill(s); zoomFrom(s.id); $("k-count").textContent = (slides.indexOf(s) + 1) + " / " + slides.length; }
+    else { fill(s); fitPanel(); zoomFrom(s.id); $("k-count").textContent = (slides.indexOf(s) + 1) + " / " + slides.length; }
     runProgress(SLIDE);
     schedule(next, SLIDE);
   }

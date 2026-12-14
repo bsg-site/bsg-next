@@ -31,6 +31,22 @@ To change how long each entry stays up, add the number of seconds, from 5 to 30:
 https://biostructures.org.uk/latest/kiosk/?seconds=15
 ```
 
+### Turning 3D models
+
+For a large or 4K screen, add `rotate=on`. Each structure from the PDB then appears first as its picture and, after a few seconds, as a 3D model that turns slowly and pauses. The model is drawn by the browser at the screen's full resolution, so it stays sharp on a big TV, where the pictures can look soft.
+
+```
+https://biostructures.org.uk/latest/kiosk/?rotate=on
+```
+
+Both settings can go together, joined by `&`:
+
+```
+https://biostructures.org.uk/latest/kiosk/?rotate=on&seconds=30
+```
+
+The 3D view needs a reasonably recent computer with working graphics; on a Raspberry Pi or an old laptop, leave it off. SAXS entries, and any model that takes too long to load, keep their picture.
+
 On a keyboard, **Space** pauses and resumes, and the **arrow keys** step back and forward.
 
 ## Full screen in the browser
