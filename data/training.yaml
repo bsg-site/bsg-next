@@ -50,6 +50,20 @@ courses:
   - imaging
   when: Many courses each year, across Europe
   description: Hands-on courses, including regular ones in structural biology methods; search the listings by topic.
+- title: HERCULES European School (neutrons and synchrotron radiation)
+  provider: Université Grenoble Alpes, with ILL, ESRF, EMBL, IBS and partner facilities across Europe
+  url: https://hercules-school.eu/
+  format: in-person
+  level: intermediate
+  techniques:
+  - crystallography
+  - saxs
+  - cryo-em
+  - nmr
+  - imaging
+  when: 'Every year, normally March–April (2027 exceptionally 20 September–22 October; 2028 6 March–7 April). One call for both: apply by 31 January 2027'
+  location: Grenoble, France
+  description: A five-week school for PhD students, postdocs and junior scientists who use, or plan to use, neutrons, synchrotron X-rays and free-electron lasers. After common lectures on methods and instruments, the biomolecular and soft-matter session covers protein and neutron crystallography, solution scattering, cryo-EM, NMR, imaging, dynamics and deuteration, with practicals in Grenoble and a week at a partner facility elsewhere in Europe. Can count for 6–8 ECTS credits; fellowships for candidates from less favoured countries.
 - title: EMBL-EBI Training
   provider: EMBL-EBI
   url: https://www.ebi.ac.uk/training/

@@ -162,6 +162,18 @@ events:
   - cryo-em
   - drug-design
   description: Two-day meeting for academia, industry and fragment-screening facilities on X-ray and NMR fragment screening, AI and cryo-EM in drug design, and access to academic facilities. Posters welcome, with some chosen for talks. Register by 26 November 2026; PhD students who submit an abstract can apply for campus guesthouse rooms.
+- title: 'Applications close: HERCULES School 2027 and 2028'
+  organiser: HERCULES European School (Université Grenoble Alpes)
+  url: https://hercules-school.eu/application-process
+  start: '2027-01-31'
+  location: Online
+  techniques:
+  - crystallography
+  - saxs
+  - cryo-em
+  - nmr
+  - imaging
+  description: 'One call for both five-week HERCULES sessions on neutrons and synchrotron radiation in Grenoble (20 September–22 October 2027 and 6 March–7 April 2028); selected applicants are placed in one of them, with decisions in mid-March. Open to PhD students enrolled by 1 October 2026, postdocs and junior scientists from academia or industry. The application needs a CV listing large-facility experiments, a motivation letter and a supporting report sent by your supervisor.'
 - title: 'EMBO Workshop: In situ structural biology'
   organiser: EMBO and EMBL
   url: https://www.embl.org/about/info/course-and-conference-office/events/iss27-01/
@@ -408,6 +420,19 @@ events:
   techniques:
   - modelling-ai
   description: EMBL-EBI's week-long online course for scientists who generate or use structural data; no prior structural bioinformatics experience needed. 35 places by application (2 March to 13 June 2027); fee £250 academic, £350 industry.
+- title: 'HERCULES European School 2027: Neutrons and Synchrotron Radiation for Science'
+  organiser: HERCULES European School (Université Grenoble Alpes)
+  url: https://hercules-school.eu/
+  start: '2027-09-20'
+  end: '2027-10-22'
+  location: Grenoble, France, with a week at a partner facility
+  techniques:
+  - crystallography
+  - saxs
+  - cryo-em
+  - nmr
+  - imaging
+  description: 'Five weeks for PhD students, postdocs and junior scientists: common lectures on methods and instruments, then a biomolecular and soft-matter session (protein and neutron crystallography, solution scattering, cryo-EM, NMR, imaging, dynamics, deuteration) with practicals in Grenoble, and a week at KIT, MAX IV and ESS, PSI, PETRA III and European XFEL, or SOLEIL. Held in autumn for 2027 only. Apply by 31 January 2027 (one call for 2027 and 2028). The full-time fee of €2,600 includes accommodation, breakfasts and weekday lunches; limited fellowships for candidates from less favoured countries.'
 - title: Macromolecular Crystallography 2027 (Cold Spring Harbor course)
   organiser: Cold Spring Harbor Laboratory
   url: https://meetings.cshl.edu/courses.aspx?course=c-crys
@@ -437,6 +462,19 @@ events:
   techniques:
   - cryo-em
   description: Five-day course on model building into cryo-EM maps, where participants work on their own data. Further details to be announced.
+- title: 'HERCULES European School 2028: Neutrons and Synchrotron Radiation for Science'
+  organiser: HERCULES European School (Université Grenoble Alpes)
+  url: https://hercules-school.eu/
+  start: '2028-03-06'
+  end: '2028-04-07'
+  location: Grenoble, France, with a week at a partner facility
+  techniques:
+  - crystallography
+  - saxs
+  - cryo-em
+  - nmr
+  - imaging
+  description: 'The five-week school returns to its usual end-of-winter slot. There is no separate call for 2028: apply by 31 January 2027, and selected applicants are placed in the 2027 or 2028 session. Programme and partner facilities for 2028 to be confirmed.'
 - title: CCP4/DLS Data Collection and Structure Solution Workshop 2026
   organiser: CCP4 and Diamond Light Source
   url: https://www.ccp4.ac.uk/workshop/ccp4-workshop-2-2-2-2/
