@@ -135,7 +135,7 @@
               {{- with .places }}
               <div>
                 <h3 class="mb-[1.2vh] text-[1em] font-semibold text-slate-500 uppercase">Data from UK facilities</h3>
-                <ul class="space-y-1 text-[1.3em]">{{ range . }}<li><span class="font-semibold tabular-nums">{{ .count }}</span> measured at {{ .name }}</li>{{ end }}</ul>
+                <ul class="space-y-1 text-[1.3em]">{{ range . }}<li><span class="font-semibold tabular-nums">{{ .count }}</span> {{ .name }}</li>{{ end }}</ul>
               </div>
               {{- end }}
             </div>

@@ -409,11 +409,13 @@ def summary(entries: list[dict], updated: str) -> dict:
         funders.update(n for n in names if n)
     places = Counter()
     for e in entries:
+        # Only what the records say: the PDB gives the synchrotron for X-ray data and SASBDB the
+        # beamline. Cryo-EM records name the microscope, not the facility, so eBIC cannot be counted.
         for r in e.get("reasons", []):
-            if "Diamond" in r:
-                places["Diamond Light Source"] += 1
+            if r.startswith("Data collected at "):
+                places[f"X-ray data sets collected at {r.removeprefix('Data collected at ')}"] += 1
             elif r.startswith("Measured at "):
-                places[r.removeprefix("Measured at ")] += 1
+                places[f"SAXS data sets measured on {r.removeprefix('Measured at ').replace('Diamond Light Source', 'Diamond')}"] += 1
     real_paper = sum(1 for e in entries if ((e.get("paper") or {}).get("title") or "").strip().lower() not in ("", *PLACEHOLDER_TITLES))
     return {
         "days": days, "entries": len(entries), "series": len(cards(entries)),
