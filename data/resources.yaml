@@ -432,9 +432,6 @@ groups:
     - name: Space group viewer (stereo)
       url: https://ic50.org/stereo.html
       techniques: *id003
-    - name: Crystallify 3D space group viewer
-      url: https://crystallify.com
-      techniques: *id003
     - name: Symotter 3D space group viewer
       url: https://spacegroups.symotter.org/
       techniques: *id003

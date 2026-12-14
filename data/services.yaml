@@ -73,8 +73,8 @@ groups:
     techniques: [saxs]
   - name: Diamond Light Source, cryo soft X-ray tomography (B24)
     place: Harwell, Oxfordshire
-    url: https://www.diamond.ac.uk/industry/Techniques-Available/Integrated-Structural-Biology/Cryo-soft-X-ray-Tomography-SXT/cryo-SXT-on-B24.html
-    description: 3D imaging of whole frozen cells by cryo soft X-ray tomography, with correlative cryo fluorescence microscopy, through Diamond's Industrial Liaison team.
+    url: https://www.diamond.ac.uk/industry/Techniques-Available/Integrated-Structural-Biology/Cryo-soft-X-ray-tomography-SXT/Cryo--SXT--services.html
+    description: 3D imaging of whole frozen cells by cryo soft X-ray tomography on beamline B24, through Diamond's Industrial Liaison team, either as supported data collection or as contract research in which Diamond staff collect and analyse the data and report the results.
     techniques: [imaging]
   - name: National Physical Laboratory (NPL), cryo-EM
     place: Teddington
