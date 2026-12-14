@@ -166,8 +166,8 @@ document.querySelectorAll("button[data-copy]").forEach((b) => {
   const label = b.textContent;
   b.addEventListener("click", () => {
     navigator.clipboard.writeText(b.dataset.copy).then(
-      () => { b.textContent = "Link copied"; setTimeout(() => { b.textContent = label; }, 2000); },
-      () => { window.prompt("Copy this link:", b.dataset.copy); },
+      () => { b.textContent = b.dataset.copied || "Link copied"; setTimeout(() => { b.textContent = label; }, 2000); },
+      () => { window.prompt("Copy this:", b.dataset.copy); },
     );
   });
 });

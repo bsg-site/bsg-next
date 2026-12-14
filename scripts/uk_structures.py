@@ -85,7 +85,7 @@ query($ids: [String!]!) {
     rcsb_primary_citation { title journal_abbrev year pdbx_database_id_DOI rcsb_authors }
     pdbx_audit_support { funding_organization country }
     rcsb_entry_container_identifiers { emdb_ids }
-    diffrn_source { pdbx_synchrotron_site }
+    diffrn_source { pdbx_synchrotron_site pdbx_synchrotron_beamline }
     pdbx_deposit_group { group_id group_title }
   }
 }
@@ -190,13 +190,18 @@ def pdb_entry(e: dict) -> dict:
     res = ((e.get("rcsb_entry_info") or {}).get("resolution_combined") or [None])[0]
     cit = e.get("rcsb_primary_citation") or {}
     support = e.get("pdbx_audit_support") or []
-    sites = {s.get("pdbx_synchrotron_site") for s in (e.get("diffrn_source") or [])}
-    reasons = []
+    sources = e.get("diffrn_source") or []
+    sites = {s.get("pdbx_synchrotron_site") for s in sources}
+    reasons, beamlines = [], []
     funded = funding_reason(support)
     if funded:
         reasons.append(funded)
     for site in sorted(sites & UK_SYNCHROTRONS):
-        reasons.append(f"Data collected at {site}")
+        # The beamline as deposited (e.g. "I04-1"), so cards can say "Data collected at Diamond I04".
+        lines = sorted({(s.get("pdbx_synchrotron_beamline") or "").strip().upper()
+                        for s in sources if s.get("pdbx_synchrotron_site") == site} - {""})
+        reasons.append(f"Data collected at {site}" + (f" {', '.join(lines)}" if lines else ""))
+        beamlines += [f"{site} {b}" for b in lines]
     pid = e["rcsb_id"]
     entry = {
         "id": pid,
@@ -212,6 +217,8 @@ def pdb_entry(e: dict) -> dict:
         "url": f"https://www.ebi.ac.uk/pdbe/entry/pdb/{pid.lower()}",
         "image": f"images/latest/{pid.lower()}.jpeg",
     }
+    if sites & UK_SYNCHROTRONS:
+        entry["beamlines"] = beamlines
     if res:
         entry["resolution"] = round(float(res), 2)
     emdb = (e.get("rcsb_entry_container_identifiers") or {}).get("emdb_ids") or []
@@ -407,21 +414,28 @@ def summary(entries: list[dict], updated: str) -> dict:
     for e in entries:
         names = {funder_short(f["name"]) for f in e.get("funders", []) if f.get("country") in UK_COUNTRIES}
         funders.update(n for n in names if n)
-    places = Counter()
+    # Only what the records say: the PDB gives the synchrotron and beamline for X-ray data, and
+    # SASBDB the instrument. Cryo-EM records name the microscope, not the facility, so eBIC
+    # cannot be counted.
+    places, details = Counter(), {}
     for e in entries:
-        # Only what the records say: the PDB gives the synchrotron for X-ray data and SASBDB the
-        # beamline. Cryo-EM records name the microscope, not the facility, so eBIC cannot be counted.
         for r in e.get("reasons", []):
             if r.startswith("Data collected at "):
-                places[f"X-ray data sets collected at {r.removeprefix('Data collected at ')}"] += 1
+                site = next((x for x in UK_SYNCHROTRONS if r.startswith(f"Data collected at {x}")), "")
+                key = f"X-ray datasets from {site}'s MX beamlines"
+                places[key] += 1
+                details.setdefault(key, Counter()).update(b.removeprefix(f"{site} ") for b in e.get("beamlines", []))
             elif r.startswith("Measured at "):
-                places[f"SAXS data sets measured on {r.removeprefix('Measured at ').replace('Diamond Light Source', 'Diamond')}"] += 1
+                where = r.removeprefix("Measured at ").replace("Diamond Light Source ", "Diamond's ")
+                places[f"SAXS datasets from {where}"] += 1
     real_paper = sum(1 for e in entries if ((e.get("paper") or {}).get("title") or "").strip().lower() not in ("", *PLACEHOLDER_TITLES))
     return {
         "days": days, "entries": len(entries), "series": len(cards(entries)),
         "methods": [{"name": m, "count": n} for m, n in methods.most_common()],
         "funders": [{"name": m, "count": n} for m, n in funders.most_common(6)],
-        "places": [{"name": m, "count": n} for m, n in places.most_common(3)],
+        "places": [{"name": m, "count": n,
+                    "detail": " · ".join(f"{b} ({k})" for b, k in details.get(m, Counter()).most_common())}
+                   for m, n in places.most_common(3)],
         "with_paper": real_paper,
     }
 
@@ -455,14 +469,28 @@ def update(days: int, keep_days: int, max_items: int) -> None:
 
     entries = keep(items, keep_days, max_items, today)
     backfill_sasbdb(entries)
+    backfill_beamlines(entries)
     write_feed(entries, today.isoformat())
     print(f"Feed: {len(entries)} entries written to {FEED.relative_to(ROOT)}")
+
+
+def backfill_beamlines(entries: list[dict]) -> None:
+    """Add the beamline to X-ray entries saved before it was recorded (December 2026)."""
+    old = [e["id"] for e in entries if e.get("db") == "PDB" and "beamlines" not in e
+           and any(r.startswith("Data collected at ") for r in e.get("reasons", []))]
+    if not old:
+        return
+    fresh = {x["id"]: x for x in pdb_details(old)}
+    for e in entries:
+        if e["id"] in fresh:
+            e["reasons"], e["beamlines"] = fresh[e["id"]]["reasons"], fresh[e["id"]].get("beamlines", [])
 
 
 def rebalance() -> None:
     """Recompute the home selection from the saved feed, without looking for new releases."""
     feed = json.loads(FEED.read_text())
     backfill_sasbdb(feed["entries"])
+    backfill_beamlines(feed["entries"])
     write_feed(feed["entries"], feed.get("updated", ""))
     for c in feed_home():
         print(f"  {c['id']:8} x{c['count']:<3} {c.get('series_title', '')[:70]}")
