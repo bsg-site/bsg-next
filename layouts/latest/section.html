@@ -7,7 +7,7 @@
   <div class="mt-8">{{ partial "technique-filter.html" "#latest-list" }}</div>
   <ul id="latest-list" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
     {{- range $feed.entries }}
-    <li data-tech="{{ delimit .techniques " " }}">
+    <li id="entry-{{ lower .id }}" data-tech="{{ delimit .techniques " " }}" class="scroll-mt-24 rounded-2xl target:ring-2 target:ring-brand-400 target:ring-offset-2">
       {{ partial "latest-card.html" . }}
       {{- with .paper }}{{ if or .doi .authors }}<p class="mt-1 px-1 text-xs text-slate-500 dark:text-slate-400">{{ if .doi }}<a href="https://doi.org/{{ .doi }}" class="hover:underline" rel="noopener">{{ end }}{{ .authors }}, {{ if in (slice "To Be Published" "To be published") .journal }}in press{{ else }}{{ .journal }} {{ .year }}{{ end }}{{ if .doi }}</a>{{ end }}</p>{{ end }}{{ end }}
     </li>

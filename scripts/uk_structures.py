@@ -10,8 +10,15 @@ Sources
 Writes data/uk_structures.json (read by Hugo). Standard library only, so it
 runs on a plain GitHub Actions runner.
 
+The home page strip shows a balanced selection, written to the feed as "home":
+entries of one series released together (a PDB group deposition, one paper,
+or one SASBDB project) make a single card, and the cards alternate between
+techniques, the technique with the fewest cards first. The full list on
+/latest/ stays in date order.
+
 Usage
   python3 scripts/uk_structures.py                  # update the feed
+  python3 scripts/uk_structures.py --rebalance      # recompute the home selection only (no new releases)
   python3 scripts/uk_structures.py --images DIR     # download PDB images for the feed
 """
 
@@ -52,6 +59,10 @@ FUNDER_SHORT = {
     "UK Research and Innovation (UKRI)": "UKRI",
     "Alzheimers Research UK (ARUK)": "Alzheimer's Research UK",
 }
+HOME_CARDS = 12        # cards in the home page strip
+MIN_CARDS_PER_TECH = 3  # keep the latest few cards of each technique ...
+MIN_KEEP_DAYS = 90      # ... for up to this many days, even when older than --keep-days
+PLACEHOLDER_TITLES = {"to be published"}
 FUNDING_LINE_MAX = 34  # characters: about one line of small text on a home page card
 
 METHODS = {
@@ -75,6 +86,7 @@ query($ids: [String!]!) {
     pdbx_audit_support { funding_organization country }
     rcsb_entry_container_identifiers { emdb_ids }
     diffrn_source { pdbx_synchrotron_site }
+    pdbx_deposit_group { group_id group_title }
   }
 }
 """
@@ -205,6 +217,11 @@ def pdb_entry(e: dict) -> dict:
     emdb = (e.get("rcsb_entry_container_identifiers") or {}).get("emdb_ids") or []
     if emdb:
         entry["emdb"] = emdb
+    group = (e.get("pdbx_deposit_group") or [None])[0] if isinstance(e.get("pdbx_deposit_group"), list) else e.get("pdbx_deposit_group")
+    if group and group.get("group_id"):
+        paper = (cit.get("title") or "").strip().rstrip(".")
+        entry["series"] = {"key": f"pdb-group:{group['group_id']}",
+                           "title": paper if paper and paper.lower() not in PLACEHOLDER_TITLES else (group.get("group_title") or "").strip()}
     if cit.get("title"):
         entry["paper"] = {
             "title": cit.get("title", "").rstrip("."),
@@ -244,6 +261,8 @@ def sasbdb_new(since: dt.date, max_fetch: int) -> list[dict]:
             if released and released < since.isoformat():
                 continue
             pub = project.get("publication") or {}
+            if project.get("title"):
+                series_title = project["title"].strip().rstrip(".")
             molecules = [m.get("long_name") for m in (d.get("experiment") or {}).get("sample", {}).get("molecule", []) if m.get("long_name")]
             where = " ".join(x for x in [inst.get("name"), inst.get("beamline_name")] if x)
             entry = {
@@ -256,6 +275,8 @@ def sasbdb_new(since: dt.date, max_fetch: int) -> list[dict]:
                 "reasons": [f"Measured at {where}"] if where else ["Measured in the UK"],
                 "url": f"https://www.sasbdb.org/data/{code}/",
             }
+            if project.get("title"):
+                entry["series"] = {"key": f"sasbdb-project:{series_title.lower()}", "title": series_title}
             if pub.get("title"):
                 entry["paper"] = {"title": pub.get("title", "").rstrip("."), "journal": pub.get("journal") or "",
                                   "year": (pub.get("published_date") or "")[:4], "doi": pub.get("doi") or "",
@@ -266,6 +287,104 @@ def sasbdb_new(since: dt.date, max_fetch: int) -> list[dict]:
     if first_run:
         print(f"SASBDB: first run, recorded {len(codes)} existing codes")
     return out
+
+
+# ------------------------------------------------------ home selection
+
+def series_key(e: dict) -> tuple[str, str]:
+    """(key, title) of the series an entry belongs to; a lone entry is its own series."""
+    if e.get("series", {}).get("key"):
+        return e["series"]["key"], e["series"].get("title") or ""
+    title = ((e.get("paper") or {}).get("title") or "").strip().rstrip(".")
+    if title and title.lower() not in PLACEHOLDER_TITLES:
+        return f"paper:{title.lower()}", title
+    # No paper yet: entries whose titles start with the same six words (e.g. one protein
+    # with a series of ligands) still count as a series; the card shows the shared start.
+    words = (e.get("title") or "").split()
+    if len(words) >= 6:
+        return "title:" + " ".join(w.lower() for w in words[:6]), ""
+    return f"entry:{e['id']}", ""
+
+
+def cards(entries: list[dict]) -> list[dict]:
+    """Group entries (newest first) into cards: one per series and release date, in feed order."""
+    out, index = [], {}
+    for e in entries:
+        key, title = series_key(e)
+        k = (key, e.get("released", ""), e["db"])
+        if k in index:
+            c = out[index[k]]
+            c["ids"].append(e["id"])
+            if key.startswith("title:"):
+                c["title"] = shared_start(c["title"], e.get("title", ""))
+        else:
+            index[k] = len(out)
+            out.append({"ids": [e["id"]], "title": title or (e.get("title", "") if key.startswith("title:") else ""),
+                        "tech": (e.get("techniques") or ["other"])[0], "released": e.get("released", "")})
+    return out
+
+
+def shared_start(a: str, b: str) -> str:
+    """The words two titles start with, marked as cut short."""
+    wa, wb = a.rstrip("…").split(), b.split()
+    n = 0
+    while n < min(len(wa), len(wb)) and wa[n].lower() == wb[n].lower():
+        n += 1
+    common = " ".join(wa[:n]).rstrip(",;:-")
+    return common if n == len(wa) == len(wb) else common + "…"
+
+
+def home_selection(entries: list[dict], n: int = HOME_CARDS) -> list[dict]:
+    """Up to n cards, taking one card per technique in turn, the technique with fewest cards first."""
+    buckets: dict[str, list[dict]] = {}
+    for c in cards(entries):
+        buckets.setdefault(c["tech"], []).append(c)
+    order = sorted(buckets, key=lambda t: (len(buckets[t]), [-int(x) for x in buckets[t][0]["released"].split("-") if x.isdigit()]))
+    picked = []
+    while len(picked) < n and any(buckets[t] for t in order):
+        for t in order:
+            if buckets[t] and len(picked) < n:
+                picked.append(buckets[t].pop(0))
+    return [{"id": c["ids"][0], "count": len(c["ids"]), **({"series_title": c["title"]} if len(c["ids"]) > 1 and c["title"] else {})}
+            for c in picked]
+
+
+def keep(items: dict, keep_days: int, max_items: int, today: dt.date) -> list[dict]:
+    """Entries released within keep_days, plus the latest MIN_CARDS_PER_TECH cards of each
+    technique within MIN_KEEP_DAYS, so a quiet month still shows every technique."""
+    newest_first = sorted(items.values(), key=lambda e: (e.get("released", ""), e["id"]), reverse=True)
+    cutoff = (today - dt.timedelta(days=keep_days)).isoformat()
+    floor = (today - dt.timedelta(days=MIN_KEEP_DAYS)).isoformat()
+    protected, per_tech = set(), {}
+    for c in cards([e for e in newest_first if e.get("released", "") >= floor]):
+        if per_tech.get(c["tech"], 0) < MIN_CARDS_PER_TECH:
+            per_tech[c["tech"]] = per_tech.get(c["tech"], 0) + 1
+            protected.update(c["ids"])
+    recent = [e for e in newest_first if e.get("released", "") >= cutoff and e["id"] not in protected]
+    room = max(max_items - len(protected), 0)
+    chosen = protected | {e["id"] for e in recent[:room]}
+    return [e for e in newest_first if e["id"] in chosen]
+
+
+def backfill_sasbdb_series(entries: list[dict]) -> None:
+    """Add the SASBDB project title to entries saved before series were recorded (one request each)."""
+    for e in entries:
+        if e.get("db") != "SASBDB" or e.get("series"):
+            continue
+        try:
+            project = (http_json(SASBDB_SUMMARY.format(code=e["id"])) or {}).get("project") or {}
+        except Exception as err:
+            print(f"  SASBDB {e['id']}: {err}", file=sys.stderr)
+            continue
+        if project.get("title"):
+            t = project["title"].strip().rstrip(".")
+            e["series"] = {"key": f"sasbdb-project:{t.lower()}", "title": t}
+        time.sleep(0.2)
+
+
+def write_feed(entries: list[dict], updated: str) -> None:
+    FEED.write_text(json.dumps({"updated": updated, "home": home_selection(entries), "entries": entries},
+                               indent=1, ensure_ascii=False) + "\n")
 
 
 # ----------------------------------------------------------------- main
@@ -287,11 +406,23 @@ def update(days: int, keep_days: int, max_items: int) -> None:
     except Exception as e:  # keep the PDB part even if SASBDB is down
         print(f"SASBDB skipped: {e}", file=sys.stderr)
 
-    cutoff = (today - dt.timedelta(days=keep_days)).isoformat()
-    entries = sorted((e for e in items.values() if e.get("released", "") >= cutoff),
-                     key=lambda e: (e.get("released", ""), e["id"]), reverse=True)[:max_items]
-    FEED.write_text(json.dumps({"updated": today.isoformat(), "entries": entries}, indent=1, ensure_ascii=False) + "\n")
+    entries = keep(items, keep_days, max_items, today)
+    backfill_sasbdb_series(entries)
+    write_feed(entries, today.isoformat())
     print(f"Feed: {len(entries)} entries written to {FEED.relative_to(ROOT)}")
+
+
+def rebalance() -> None:
+    """Recompute the home selection from the saved feed, without looking for new releases."""
+    feed = json.loads(FEED.read_text())
+    backfill_sasbdb_series(feed["entries"])
+    write_feed(feed["entries"], feed.get("updated", ""))
+    for c in feed_home():
+        print(f"  {c['id']:8} x{c['count']:<3} {c.get('series_title', '')[:70]}")
+
+
+def feed_home() -> list[dict]:
+    return json.loads(FEED.read_text()).get("home", [])
 
 
 def download_images(dest: Path) -> None:
@@ -324,9 +455,12 @@ if __name__ == "__main__":
     ap.add_argument("--days", type=int, default=8, help="look back this many days for new releases (default 8)")
     ap.add_argument("--keep-days", type=int, default=35, help="keep entries released within this many days (default 35)")
     ap.add_argument("--max", type=int, default=60, help="maximum entries in the feed (default 60)")
+    ap.add_argument("--rebalance", action="store_true", help="recompute the home page selection from the saved feed and exit")
     ap.add_argument("--images", type=Path, help="download PDB images for the current feed into this folder and exit")
     args = ap.parse_args()
     if args.images:
         download_images(args.images)
+    elif args.rebalance:
+        rebalance()
     else:
         update(args.days, args.keep_days, args.max)

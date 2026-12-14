@@ -1,6 +1,22 @@
-{{- /* Home page strip: the newest entries from the weekly UK structures feed. */ -}}
+{{- /* Home page strip from the weekly UK structures feed. scripts/uk_structures.py picks the cards ("home"):
+  one card per series released together, alternating between techniques. A card for a series links to
+  its entries on /latest/. Falls back to the 12 newest entries if the feed has no "home" list. */ -}}
 {{- $feed := hugo.Data.uk_structures }}
-{{- with first 12 ($feed.entries | default slice) }}
+{{- $latest := relref . "/latest" }}
+{{- $cards := slice }}
+{{- range $feed.home }}
+  {{- $c := . }}
+  {{- with index (where $feed.entries "id" $c.id) 0 }}
+    {{- if gt (int $c.count) 1 }}
+      {{- $cards = $cards | append (merge . (dict "count" $c.count "series_title" ($c.series_title | default .title) "url" (printf "%s#entry-%s" $latest (lower .id)))) }}
+    {{- else }}
+      {{- $cards = $cards | append . }}
+    {{- end }}
+  {{- end }}
+{{- else }}
+  {{- $cards = first 12 ($feed.entries | default slice) }}
+{{- end }}
+{{- with $cards }}
 <section class="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8" aria-labelledby="latest" data-carousel>
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
