@@ -54,6 +54,13 @@ As printed for the day.
 | 16:40 | Drinks, posters and prizes |
 | 18:00 | Close |
 
+## Prizes and highlights
+
+Poster prizes were awarded to:
+
+- Dr Oliver Adams (University of Oxford): *Structural & Functional Studies of HsPQLC1 (SLC66A2): A PQ-Loop Scramblase Involved in Endosome Biogenesis?*
+- Ananya Jain (University of Warwick): *Structural Dynamics of the Matilda Phage Tail*
+
 ## Sponsors
 
 With thanks to the Kavli Institute for Nanoscience Discovery, Constant Systems, Beckman Coulter, Thermo Fisher Scientific and Cortex Organics.
