@@ -38,6 +38,16 @@ courses:
   - cryo-em
   when: Courses through the year
   description: Courses and workshops on cryo-EM data processing and model building from the UK's collaborative computational project for cryo-EM.
+- title: Wellcome-MRC Cryo-EM in Structural Biology
+  provider: eBIC (Diamond Light Source) with the Astbury Biostructure Laboratory (Leeds), the Scottish Centre for Macromolecular Imaging (Glasgow), the Midlands Regional Cryo-EM Facility (Leicester) and Birkbeck, University of London
+  url: https://www.diamond.ac.uk/Instruments/Biological-Cryo-Imaging/eBIC/Training/Courses-and-workshops/2027-EventsCW/Cryo-EM-in-Structural-Biology-2027.html
+  format: hybrid
+  level: introductory
+  techniques:
+  - cryo-em
+  when: 'Every year since 2021. 2027: online 22–26 February, hands-on 1–3 March; apply for an in-person place by 17 January 2027'
+  location: Online, then at one of five UK cryo-EM facilities
+  description: For students and postdocs new to cryo-EM who plan to use it in their research. A week of online lectures and demonstrations on single-particle cryo-EM and cryo-ET, from sample preparation and data collection to image processing, reconstruction and model building, free and open to all with registration. Then three days of hands-on training at eBIC, Leeds, Glasgow, Leicester or Birkbeck, with a limited number of Wellcome-MRC funded places by application (free for academic applicants; accommodation and travel support for those with limited funding).
 - title: EMBO Practical Courses and Workshops
   provider: EMBO
   url: https://www.embo.org/conferences-training/courses-conferences/

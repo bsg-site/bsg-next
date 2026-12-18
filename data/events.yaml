@@ -506,14 +506,14 @@ events:
   - biophysics
   description: The 52nd Lorne Conference, a long-running international conference on protein structure and function.
 - title: Wellcome-MRC Cryo-EM in Structural Biology 2027
-  organiser: eBIC (Diamond Light Source) with the Astbury Biostructure Laboratory, Leeds
+  organiser: eBIC (Diamond Light Source) with the Astbury Biostructure Laboratory (Leeds), the Scottish Centre for Macromolecular Imaging (Glasgow), the Midlands Regional Cryo-EM Facility (Leicester) and Birkbeck, University of London
   url: https://www.diamond.ac.uk/Instruments/Biological-Cryo-Imaging/eBIC/Training/Courses-and-workshops/2027-EventsCW/Cryo-EM-in-Structural-Biology-2027.html
-  start: '2027-03-01'
-  end: '2027-03-05'
-  location: Diamond Light Source, Harwell, and the Astbury Centre, Leeds, UK, and online
+  start: '2027-02-22'
+  end: '2027-03-03'
+  location: Online, then hands-on at eBIC (Diamond, Harwell), Leeds, Glasgow, Leicester or Birkbeck (London), UK
   techniques:
   - cryo-em
-  description: A week-long hybrid course for researchers new to cryo-EM, from sample preparation and the microscope to image processing, single-particle analysis, cryo-ET and model building. Lectures are streamed on Zoom; hands-on sessions are for in-person attendees only. 24 fully funded in-person places (12 at Diamond, 12 in Leeds) for PhD students and postdocs, UK and non-UK, by application, with accommodation, food and up to £250 travel support for those with limited funding. Free to attend online, but registration is required.
+  description: 'A hybrid course for students and postdocs new to cryo-EM who plan to use it in their research, covering single-particle cryo-EM and cryo-ET from sample preparation and data collection to image processing, reconstruction and model building. Online lectures and demonstrations on Zoom, 22–26 February 2027, are free and open to all; register by 18 February 2027. Three days of hands-on training follow, 1–3 March 2027, at one of the five facilities. A limited number of Wellcome-MRC funded in-person places, free for academic applicants and open to UK and international researchers who will have access to cryo-EM instruments; apply by 17 January 2027 (23:59 UK time) with a cover letter and a letter of support from your supervisor or manager, with outcomes by 1 February. Those with limited funding can get four nights in a budget hotel and up to £400 towards travel.'
 - title: RSC-BMCS 4th Conformational Design in Drug Discovery
   organiser: Royal Society of Chemistry, Biological and Medicinal Chemistry Sector (RSC-BMCS)
   url: https://www.rscbmcs.org/events/conformationaldesign27/
