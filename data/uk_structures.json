@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "home": [
   {
    "id": "9TGB",
@@ -24,7 +24,54 @@
    "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
   },
   {
-   "id": "9ZS3",
+   "id": "34QA",
+   "count": 6,
+   "ids": [
+    "34QA",
+    "34PY",
+    "34PX",
+    "34PW",
+    "34PV",
+    "34PO"
+   ],
+   "series_title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species"
+  },
+  {
+   "id": "9TWH",
+   "count": 1
+  },
+  {
+   "id": "31VN",
+   "count": 1
+  },
+  {
+   "id": "9TM9",
+   "count": 1
+  },
+  {
+   "id": "31VM",
+   "count": 7,
+   "ids": [
+    "31VM",
+    "31JW",
+    "31BA",
+    "31AT",
+    "30VR",
+    "30VM",
+    "30VF"
+   ],
+   "series_title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum"
+  },
+  {
+   "id": "9TL0",
+   "count": 1
+  },
+  {
+   "id": "29JK",
+   "count": 1
+  },
+  {
+   "id": "34KB",
    "count": 1
   },
   {
@@ -32,62 +79,13 @@
    "count": 1
   },
   {
-   "id": "9TIX",
-   "count": 1
-  },
-  {
-   "id": "32FH",
-   "count": 4,
+   "id": "31HM",
+   "count": 2,
    "ids": [
-    "32FH",
-    "31TX",
-    "31TW",
-    "31TV"
+    "31HM",
+    "31HL"
    ],
-   "series_title": "Synechocystis sp. PCC 6803 70S ribosome…"
-  },
-  {
-   "id": "35NJ",
-   "count": 1
-  },
-  {
-   "id": "31VL",
-   "count": 1
-  },
-  {
-   "id": "34WC",
-   "count": 3,
-   "ids": [
-    "34WC",
-    "34WB",
-    "34WA"
-   ],
-   "series_title": "Discovery of ASTX295, a Potent, Next-Generation Small Molecule Antagonist of MDM2 with a Differentiated Pharmacokinetic Profile"
-  },
-  {
-   "id": "31VK",
-   "count": 1
-  },
-  {
-   "id": "33HE",
-   "count": 10,
-   "ids": [
-    "33HE",
-    "33HD",
-    "33HC",
-    "33HB",
-    "33HA",
-    "33GZ",
-    "33GY",
-    "33GX",
-    "33GW",
-    "33GV"
-   ],
-   "series_title": "Fragment-Based Discovery of Potent, RNA-Competitive, and Orally Bioavailable DHX8 Inhibitors"
-  },
-  {
-   "id": "31TU",
-   "count": 1
+   "series_title": "JDB-1-200, an Atypically Modified Carbapenem with Standalone In Vitro Activity against KPC-Producing Enterobacterales"
   }
  ],
  "kiosk": [
@@ -114,7 +112,54 @@
    "series_title": "Tuning the open-close equilibrium of cereblon with small molecules influences protein degradation"
   },
   {
-   "id": "9ZS3",
+   "id": "34QA",
+   "count": 6,
+   "ids": [
+    "34QA",
+    "34PY",
+    "34PX",
+    "34PW",
+    "34PV",
+    "34PO"
+   ],
+   "series_title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species"
+  },
+  {
+   "id": "9TWH",
+   "count": 1
+  },
+  {
+   "id": "31VN",
+   "count": 1
+  },
+  {
+   "id": "9TM9",
+   "count": 1
+  },
+  {
+   "id": "31VM",
+   "count": 7,
+   "ids": [
+    "31VM",
+    "31JW",
+    "31BA",
+    "31AT",
+    "30VR",
+    "30VM",
+    "30VF"
+   ],
+   "series_title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum"
+  },
+  {
+   "id": "9TL0",
+   "count": 1
+  },
+  {
+   "id": "29JK",
+   "count": 1
+  },
+  {
+   "id": "34KB",
    "count": 1
   },
   {
@@ -122,8 +167,13 @@
    "count": 1
   },
   {
-   "id": "9TIX",
-   "count": 1
+   "id": "31HM",
+   "count": 2,
+   "ids": [
+    "31HM",
+    "31HL"
+   ],
+   "series_title": "JDB-1-200, an Atypically Modified Carbapenem with Standalone In Vitro Activity against KPC-Producing Enterobacterales"
   },
   {
    "id": "32FH",
@@ -137,11 +187,40 @@
    "series_title": "Synechocystis sp. PCC 6803 70S ribosome…"
   },
   {
-   "id": "35NJ",
+   "id": "29WP",
    "count": 1
   },
   {
    "id": "31VL",
+   "count": 1
+  },
+  {
+   "id": "29WI",
+   "count": 2,
+   "ids": [
+    "29WI",
+    "29WH"
+   ],
+   "series_title": "LILRB1 mediates cis-signalling which is targeted by RIFINs of the malaria parasite"
+  },
+  {
+   "id": "31VK",
+   "count": 1
+  },
+  {
+   "id": "9ZS3",
+   "count": 1
+  },
+  {
+   "id": "31TU",
+   "count": 1
+  },
+  {
+   "id": "9TIX",
+   "count": 1
+  },
+  {
+   "id": "35NJ",
    "count": 1
   },
   {
@@ -153,10 +232,6 @@
     "34WA"
    ],
    "series_title": "Discovery of ASTX295, a Potent, Next-Generation Small Molecule Antagonist of MDM2 with a Differentiated Pharmacokinetic Profile"
-  },
-  {
-   "id": "31VK",
-   "count": 1
   },
   {
    "id": "33HE",
@@ -174,122 +249,20 @@
     "33GV"
    ],
    "series_title": "Fragment-Based Discovery of Potent, RNA-Competitive, and Orally Bioavailable DHX8 Inhibitors"
-  },
-  {
-   "id": "31TU",
-   "count": 1
-  },
-  {
-   "id": "29LG",
-   "count": 1
-  },
-  {
-   "id": "29EW",
-   "count": 1
-  },
-  {
-   "id": "22XI",
-   "count": 1
-  },
-  {
-   "id": "29EV",
-   "count": 1
-  },
-  {
-   "id": "9U16",
-   "count": 2,
-   "ids": [
-    "9U16",
-    "9U15"
-   ],
-   "series_title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli…"
-  },
-  {
-   "id": "29ET",
-   "count": 1
-  },
-  {
-   "id": "9TZR",
-   "count": 3,
-   "ids": [
-    "9TZR",
-    "9TZO",
-    "9TZN"
-   ],
-   "series_title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants"
-  },
-  {
-   "id": "29ES",
-   "count": 1
-  },
-  {
-   "id": "9TEM",
-   "count": 1
-  },
-  {
-   "id": "29ER",
-   "count": 1
-  },
-  {
-   "id": "9TDP",
-   "count": 2,
-   "ids": [
-    "9TDP",
-    "9TDO"
-   ],
-   "series_title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida"
-  },
-  {
-   "id": "9X9Y",
-   "count": 1
-  },
-  {
-   "id": "9RCT",
-   "count": 1
-  },
-  {
-   "id": "9TZF",
-   "count": 1
-  },
-  {
-   "id": "9TMS",
-   "count": 2,
-   "ids": [
-    "9TMS",
-    "9TMN"
-   ],
-   "series_title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus"
-  },
-  {
-   "id": "9T9V",
-   "count": 2,
-   "ids": [
-    "9T9V",
-    "9T9R"
-   ],
-   "series_title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement"
-  },
-  {
-   "id": "50RU",
-   "count": 1
-  },
-  {
-   "id": "33YQ",
-   "count": 1
   }
  ],
  "summary": {
-  "days": 13,
+  "days": 20,
   "entries": 60,
-  "series": 30,
+  "series": 23,
   "methods": [
    {
     "name": "X-ray crystallography",
-    "count": 27
+    "count": 30
    },
    {
     "name": "Cryo-EM",
-    "count": 21
+    "count": 18
    },
    {
     "name": "Bio-SAXS",
@@ -303,7 +276,7 @@
   "funders": [
    {
     "name": "BBSRC",
-    "count": 13
+    "count": 14
    },
    {
     "name": "Cancer Research UK",
@@ -311,41 +284,870 @@
    },
    {
     "name": "MRC",
-    "count": 10
-   },
-   {
-    "name": "Wellcome",
-    "count": 6
-   },
-   {
-    "name": "Francis Crick Institute",
-    "count": 5
+    "count": 11
    },
    {
     "name": "Royal Society",
+    "count": 6
+   },
+   {
+    "name": "Wellcome",
+    "count": 5
+   },
+   {
+    "name": "EPSRC",
     "count": 1
    }
   ],
   "places": [
    {
     "name": "X-ray datasets from Diamond's MX beamlines",
-    "count": 20,
-    "detail": "I03 (9) · I04 (6) · I04-1 (4) · I24 (1)"
+    "count": 24,
+    "detail": "I04 (12) · I03 (9) · I04-1 (2) · I24 (1)"
    },
    {
     "name": "SAXS datasets from Diamond's B21",
     "count": 11,
     "detail": ""
-   },
-   {
-    "name": "Cryo-EM datasets from Diamond's eBIC (named in the paper)",
-    "count": 6,
-    "detail": ""
    }
   ],
-  "with_paper": 40
+  "with_paper": 41
  },
  "entries": [
+  {
+   "id": "9TWH",
+   "db": "PDB",
+   "title": "N-aminoacylase from Sphingomonas paucimobilis",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Data collected at Diamond I03"
+   ],
+   "funders": [
+    {
+     "name": "Not funded",
+     "country": ""
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9twh",
+   "image": "images/latest/9twh.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
+   "resolution": 2.34,
+   "paper": {
+    "title": "N-aminoacylase from Sphingomonas paucimobilis",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Moss, H. … Grogan, G."
+   }
+  },
+  {
+   "id": "9TM9",
+   "db": "PDB",
+   "title": "putative hydrolase",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "European Union (EU)",
+     "country": "European Union"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tm9",
+   "image": "images/latest/9tm9.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.88,
+   "paper": {
+    "title": "SmH, a novel Alpha/Beta- hydrolase with PETase activity",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Kontellas, G. … Littlechild, J.A."
+   }
+  },
+  {
+   "id": "9TL0",
+   "db": "PDB",
+   "title": "Ribonuclease toxin RelS (Rv2663) from Mycobacterium tuberculosis H37Rv - H10A mutant",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by EPSRC",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Engineering and Physical Sciences Research Council",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tl0",
+   "image": "images/latest/9tl0.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.3,
+   "paper": {
+    "title": "Ribonuclease toxin RelS (Rv2663) from Mycobacterium tuberculosis H37Rv - H10A mutant",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Arrowsmith, T.J. … Blower, T.R."
+   }
+  },
+  {
+   "id": "34QA",
+   "db": "PDB",
+   "title": "70S ribosome with E- and P-tRNA from Rhodospirillum rubrum",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34qa",
+   "image": "images/latest/34qa.jpeg",
+   "resolution": 3.19,
+   "emdb": [
+    "EMD-100112"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34PY",
+   "db": "PDB",
+   "title": "70S ribosome with E-tRNA and HPF from Rhodospirillum rubrum",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34py",
+   "image": "images/latest/34py.jpeg",
+   "resolution": 3.29,
+   "emdb": [
+    "EMD-100110"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34PX",
+   "db": "PDB",
+   "title": "E-tRNA and HPF from Escherichia coli",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34px",
+   "image": "images/latest/34px.jpeg",
+   "resolution": 2.86,
+   "emdb": [
+    "EMD-100106"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34PW",
+   "db": "PDB",
+   "title": "P- and E-site tRNA in Escherichia coli",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34pw",
+   "image": "images/latest/34pw.jpeg",
+   "resolution": 3.03,
+   "emdb": [
+    "EMD-100105"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34PV",
+   "db": "PDB",
+   "title": "70S ribosome with E- and P-tRNA from the alphaproteobacteria Asaia platycodi",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34pv",
+   "image": "images/latest/34pv.jpeg",
+   "resolution": 3.01,
+   "emdb": [
+    "EMD-100104"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34PO",
+   "db": "PDB",
+   "title": "50S ribosomal subunit with E-tRNA and RsfS from the alphaproteobacteria Asaia platycodi",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by BBSRC +1"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Royal Society",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Japan Science and Technology",
+     "country": "Japan"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34po",
+   "image": "images/latest/34po.jpeg",
+   "resolution": 2.98,
+   "emdb": [
+    "EMD-100092"
+   ],
+   "paper": {
+    "title": "Hibernation factors are prone to structural divergence and spontaneous loss in bacterial species",
+    "journal": "Nat Commun",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79971-y",
+    "authors": "Chan, L.I. … Melnikov, S.V."
+   }
+  },
+  {
+   "id": "34KB",
+   "db": "PDB",
+   "title": "tRNA (guanine-7-)-methyltransferase (trmD) from Staphylococcus aureus in complex with a covalent inhibitor",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "German Research Foundation (DFG)",
+     "country": "Germany"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/34kb",
+   "image": "images/latest/34kb.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.62,
+   "paper": {
+    "title": "To Be Published",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "10.1021/acsmedchemlett.6c00573",
+    "authors": "Sabin, M.O. … Barthels, F."
+   }
+  },
+  {
+   "id": "31VN",
+   "db": "PDB",
+   "title": "Sinapis alba chloroplast 70S ribosome in non-translating state bound to PSRP1 and RRF",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by BBSRC, MRC"
+   ],
+   "funders": [
+    {
+     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
+     "country": "United Kingdom"
+    },
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31vn",
+   "image": "images/latest/31vn.jpeg",
+   "resolution": 2.86,
+   "emdb": [
+    "EMD-58673"
+   ],
+   "paper": {
+    "title": "Conservation and evolution of the ribosome across the photosynthetic lineage",
+    "journal": "Nat.Plants",
+    "year": 2026,
+    "doi": "10.1038/s41477-026-02470-x",
+    "authors": "Pearce, D. … Webster, M.W."
+   }
+  },
+  {
+   "id": "31VM",
+   "db": "PDB",
+   "title": "GlnH, Corynebacterium glutamicum, monomer",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31vm",
+   "image": "images/latest/31vm.jpeg",
+   "resolution": 4.6,
+   "emdb": [
+    "EMD-58671"
+   ],
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … Liuzzi, A.D."
+   }
+  },
+  {
+   "id": "31JW",
+   "db": "PDB",
+   "title": "GlnH bound to Asp, Corynebacterium glutamicum, dimer",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31jw",
+   "image": "images/latest/31jw.jpeg",
+   "resolution": 3.34,
+   "emdb": [
+    "EMD-58454"
+   ],
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … Liuzzi, A.D."
+   }
+  },
+  {
+   "id": "31HM",
+   "db": "PDB",
+   "title": "Acyl-enzyme complex of JDB-1-200 bound to CTX-M-15",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by MRC",
+    "Data collected at Diamond I03"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31hm",
+   "image": "images/latest/31hm.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
+   "resolution": 1.25,
+   "paper": {
+    "title": "JDB-1-200, an Atypically Modified Carbapenem with Standalone In Vitro Activity against KPC-Producing Enterobacterales",
+    "journal": "Acs Infect Dis.",
+    "year": 2026,
+    "doi": "10.1021/acsinfecdis.6c00607",
+    "authors": "Hassan, T. … Buynak, J.D."
+   }
+  },
+  {
+   "id": "31HL",
+   "db": "PDB",
+   "title": "Acyl-enzyme complex of JDB-1-200 bound to deacylation mutant KPC-2 (E166Q)",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by MRC",
+    "Data collected at Diamond I03"
+   ],
+   "funders": [
+    {
+     "name": "Medical Research Council (MRC, United Kingdom)",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31hl",
+   "image": "images/latest/31hl.jpeg",
+   "beamlines": [
+    "Diamond I03"
+   ],
+   "resolution": 1.15,
+   "paper": {
+    "title": "JDB-1-200, an Atypically Modified Carbapenem with Standalone In Vitro Activity against KPC-Producing Enterobacterales",
+    "journal": "Acs Infect Dis.",
+    "year": 2026,
+    "doi": "10.1021/acsinfecdis.6c00607",
+    "authors": "Hassan, T. … Buynak, J.D."
+   }
+  },
+  {
+   "id": "31BA",
+   "db": "PDB",
+   "title": "GlnH bound to Asp, Mycobacterium marinum",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31ba",
+   "image": "images/latest/31ba.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 1.82,
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … O'Hare, H.M."
+   }
+  },
+  {
+   "id": "31AT",
+   "db": "PDB",
+   "title": "GlnH bound to Asp, Mycobacterium smegmatis",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/31at",
+   "image": "images/latest/31at.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.8,
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … O'Hare, H.M."
+   }
+  },
+  {
+   "id": "30VR",
+   "db": "PDB",
+   "title": "GlnH Mycobacterium smegmatis unliganded",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30vr",
+   "image": "images/latest/30vr.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 1.58,
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … O'Hare, H.M."
+   }
+  },
+  {
+   "id": "30VM",
+   "db": "PDB",
+   "title": "GlnH Mycobacterium smegmatis T156A,T158A mutant",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30vm",
+   "image": "images/latest/30vm.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 1.64,
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … O'Hare, H.M."
+   }
+  },
+  {
+   "id": "30VF",
+   "db": "PDB",
+   "title": "GlnH Mycobacterium smegmatis D244F mutant",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "UK-funded",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Other government",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/30vf",
+   "image": "images/latest/30vf.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 1.6,
+   "paper": {
+    "title": "Characterisation of the conformational changes of GlnH that stimulate PknG activity in Mycobacteria and Corynebacterium glutamicum",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Tompkins, H.L. … O'Hare, H.M."
+   }
+  },
+  {
+   "id": "29WP",
+   "db": "PDB",
+   "title": "Crystal structure of DFCP1/ ZFYVE1 in complex with ADP.Mg",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "German Research Foundation (DFG)",
+     "country": "Germany"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29wp",
+   "image": "images/latest/29wp.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.4,
+   "paper": {
+    "title": "Structural basis for ATP hydrolysis-driven membrane constriction by DFCP1",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Misra, M. … Nahse, V."
+   }
+  },
+  {
+   "id": "29WI",
+   "db": "PDB",
+   "title": "RIFIN bound to full-length LILRB1",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by Wellcome",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29wi",
+   "image": "images/latest/29wi.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 4.87,
+   "paper": {
+    "title": "LILRB1 mediates cis-signalling which is targeted by RIFINs of the malaria parasite",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Chamberlain, S.G. … Higgins, M.K."
+   }
+  },
+  {
+   "id": "29WH",
+   "db": "PDB",
+   "title": "RIFIN D3-K-RIF bound to LILRB1 domains 3 and 4",
+   "method": "X-ray crystallography",
+   "techniques": [
+    "crystallography"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Funded by Wellcome",
+    "Data collected at Diamond I04"
+   ],
+   "funders": [
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29wh",
+   "image": "images/latest/29wh.jpeg",
+   "beamlines": [
+    "Diamond I04"
+   ],
+   "resolution": 2.8,
+   "paper": {
+    "title": "LILRB1 mediates cis-signalling which is targeted by RIFINs of the malaria parasite",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Chamberlain, S.G. … Higgins, M.K."
+   }
+  },
+  {
+   "id": "29JK",
+   "db": "PDB",
+   "title": "Human methemoglobin:Haptoglobin complex bound to full-length Staphylococcus aureus IsdH - IsdH:metHb:Hp complex",
+   "method": "Cryo-EM",
+   "techniques": [
+    "cryo-em"
+   ],
+   "released": "2026-12-23",
+   "reasons": [
+    "Part-funded by Wellcome"
+   ],
+   "funders": [
+    {
+     "name": "Ministero dell Universita e della Ricerca",
+     "country": "Italy"
+    },
+    {
+     "name": "Wellcome Trust",
+     "country": "United Kingdom"
+    }
+   ],
+   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29jk",
+   "image": "images/latest/29jk.jpeg",
+   "resolution": 3.3,
+   "emdb": [
+    "EMD-57212"
+   ],
+   "paper": {
+    "title": "Decoupling of IsdH binding to the hemoglobin:haptoglobin complex from iron acquisition in Staphylococcus aureus",
+    "journal": "To Be Published",
+    "year": null,
+    "doi": "",
+    "authors": "Buoli Comani, V. … Bettati, S."
+   }
+  },
   {
    "id": "9ZS3",
    "db": "PDB",
@@ -1182,682 +1984,6 @@
    }
   },
   {
-   "id": "29LG",
-   "db": "PDB",
-   "title": "Crystal structure of the Keap1 Kelch domain in complex with the XChem fragment Z1203107138 at 1.14 Angstrom resolution.",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Data collected at Diamond I04-1"
-   ],
-   "funders": [
-    {
-     "name": "Lundbeckfonden",
-     "country": "Denmark"
-    },
-    {
-     "name": "H2020 Marie Curie Actions of the European Commission",
-     "country": "European Union"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29lg",
-   "image": "images/latest/29lg.jpeg",
-   "beamlines": [
-    "Diamond I04-1"
-   ],
-   "resolution": 1.14,
-   "paper": {
-    "title": "Fragment-Based Development of High-Affinity Macrocyclic Inhibitors of the Keap1-Nrf2 Protein-Protein Interaction",
-    "journal": "J.Med.Chem.",
-    "year": 2026,
-    "doi": "10.1021/acs.jmedchem.6c02167",
-    "authors": "Cadot, M.E.H. … Bach, A."
-   }
-  },
-  {
-   "id": "29EW",
-   "db": "PDB",
-   "title": "sCMGE assembled on ARS1 DNA with Mcm10 and Mcm4RA",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Francis Crick Institute"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Boehringer Ingelheim Fonds (BIF)",
-     "country": "Germany"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29ew",
-   "image": "images/latest/29ew.jpeg",
-   "resolution": 3.1,
-   "emdb": [
-    "EMD-57131"
-   ],
-   "paper": {
-    "title": "sCMGE assembled on ARS1 DNA with Mcm10 and Mcm4RA",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Palm, G. … Costa, A."
-   }
-  },
-  {
-   "id": "29EV",
-   "db": "PDB",
-   "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State IV",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Francis Crick Institute"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Boehringer Ingelheim Fonds (BIF)",
-     "country": "Germany"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29ev",
-   "image": "images/latest/29ev.jpeg",
-   "resolution": 3.5,
-   "emdb": [
-    "EMD-57130"
-   ],
-   "paper": {
-    "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State IV",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Palm, G. … Costa, A."
-   }
-  },
-  {
-   "id": "29ET",
-   "db": "PDB",
-   "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State III",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Francis Crick Institute"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Boehringer Ingelheim Fonds (BIF)",
-     "country": "Germany"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29et",
-   "image": "images/latest/29et.jpeg",
-   "resolution": 4.0,
-   "emdb": [
-    "EMD-57128"
-   ],
-   "paper": {
-    "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State III",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Palm, G. … Costa, A."
-   }
-  },
-  {
-   "id": "29ES",
-   "db": "PDB",
-   "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State II",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Francis Crick Institute"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Boehringer Ingelheim Fonds (BIF)",
-     "country": "Germany"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29es",
-   "image": "images/latest/29es.jpeg",
-   "resolution": 3.4,
-   "emdb": [
-    "EMD-57127"
-   ],
-   "paper": {
-    "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State II",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Palm, G. … Costa, A."
-   }
-  },
-  {
-   "id": "29ER",
-   "db": "PDB",
-   "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State I",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Francis Crick Institute"
-   ],
-   "funders": [
-    {
-     "name": "The Francis Crick Institute",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "European Research Council (ERC)",
-     "country": "European Union"
-    },
-    {
-     "name": "Boehringer Ingelheim Fonds (BIF)",
-     "country": "Germany"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/29er",
-   "image": "images/latest/29er.jpeg",
-   "resolution": 4.2,
-   "emdb": [
-    "EMD-57126"
-   ],
-   "paper": {
-    "title": "dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State I",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Palm, G. … Costa, A."
-   }
-  },
-  {
-   "id": "22XI",
-   "db": "PDB",
-   "title": "HIV-1 capsid protein in complex with 5-33d",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-16",
-   "reasons": [
-    "Part-funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "National Natural Science Foundation of China (NSFC)",
-     "country": "China"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/22xi",
-   "image": "images/latest/22xi.jpeg",
-   "resolution": 2.11,
-   "paper": {
-    "title": "Discovery of Potent 1,2,4-Triazole-Derived HIV Capsid Modulators with Dual-Stage Antiviral Activity via Targeting the Unexplored GTNQ Sub-Pocket Using a Multi-Site Binding Strategy",
-    "journal": "J.Med.Chem.",
-    "year": 2026,
-    "doi": "10.1021/acs.jmedchem.6c01058",
-    "authors": "Jiang, X. … Zhan, P."
-   }
-  },
-  {
-   "id": "9X9Y",
-   "db": "PDB",
-   "title": "Cryo-EM Structure of the SCRIB-PP1 Complex",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Other private",
-     "country": "Saudi Arabia"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9x9y",
-   "image": "images/latest/9x9y.jpeg",
-   "resolution": 3.8,
-   "emdb": [
-    "EMD-66672"
-   ],
-   "paper": {
-    "title": "SCRIB inhibits PP1 phosphatase activity without blocking or structurally altering its active site",
-    "journal": "J.Biol.Chem.",
-    "year": 2026,
-    "doi": "10.1016/j.jbc.2026.113599",
-    "authors": "Alharbi, S. … Arold, S.T."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9TZF",
-   "db": "PDB",
-   "title": "Vibrio cholerae DnaB-DciA open ring complex",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-11-04",
-   "reasons": [
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Spanish Ministry of Science, Innovation, and Universities",
-     "country": "Spain"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzf",
-   "image": "images/latest/9tzf.jpeg",
-   "resolution": 3.5,
-   "emdb": [
-    "EMD-56467"
-   ],
-   "paper": {
-    "title": "Structural basis of DnaB ring opening by the ancestral helicase loader DciA",
-    "journal": "Nucleic Acids Res.",
-    "year": 2026,
-    "doi": "10.1093/nar/gkag977",
-    "authors": "Araujo-Bazan, L. … Arias-Palomo, E."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9TMS",
-   "db": "PDB",
-   "title": "Human sperm 20S-PA200 proteasome complex isolated from native source",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-09-09",
-   "reasons": [
-    "Funded by MRC",
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tms",
-   "image": "images/latest/9tms.jpeg",
-   "resolution": 2.9,
-   "emdb": [
-    "EMD-56074"
-   ],
-   "paper": {
-    "title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus",
-    "journal": "Nat.Struct.Mol.Biol.",
-    "year": 2026,
-    "doi": "10.1038/s41594-026-01870-z",
-    "authors": "Kolata, P. … Allegretti, M."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9TMN",
-   "db": "PDB",
-   "title": "Human sperm 20S proteasome complex isolated from native source",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-09-09",
-   "reasons": [
-    "Funded by MRC",
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Medical Research Council (MRC, United Kingdom)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tmn",
-   "image": "images/latest/9tmn.jpeg",
-   "resolution": 1.85,
-   "emdb": [
-    "EMD-56072"
-   ],
-   "paper": {
-    "title": "Molecular architecture and spatial organization of proteasomes in the human sperm nucleus",
-    "journal": "Nat.Struct.Mol.Biol.",
-    "year": 2026,
-    "doi": "10.1038/s41594-026-01870-z",
-    "authors": "Kolata, P. … Allegretti, M."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9T9V",
-   "db": "PDB",
-   "title": "Structure of bacteriophage NO16",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-08-19",
-   "reasons": [
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Agencia Estatal de Investigacion (AEI)",
-     "country": "Spain"
-    },
-    {
-     "name": "European Regional Development Fund",
-     "country": "European Union"
-    },
-    {
-     "name": "Other government",
-     "country": ""
-    },
-    {
-     "name": "Ministerio de Ciencia e Innovacion (MCIN)",
-     "country": "Spain"
-    },
-    {
-     "name": "European Union (EU)",
-     "country": "European Union"
-    },
-    {
-     "name": "Danish National Research Foundation",
-     "country": "Denmark"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9v",
-   "image": "images/latest/9t9v.jpeg",
-   "resolution": 3.3,
-   "emdb": [
-    "EMD-55739"
-   ],
-   "paper": {
-    "title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement",
-    "journal": "Plos Pathog.",
-    "year": 2026,
-    "doi": "10.1371/journal.ppat.1014525",
-    "authors": "Otaegi-Ugartemendia, S. … San Martin, C."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9T9R",
-   "db": "PDB",
-   "title": "Structure of bacteriophage NO16",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-08-19",
-   "reasons": [
-    "Data collected at Diamond eBIC"
-   ],
-   "funders": [
-    {
-     "name": "Agencia Estatal de Investigacion (AEI)",
-     "country": "Spain"
-    },
-    {
-     "name": "European Regional Development Fund",
-     "country": "European Union"
-    },
-    {
-     "name": "Other government",
-     "country": ""
-    },
-    {
-     "name": "Spanish Ministry of Science, Innovation, and Universities",
-     "country": "Spain"
-    },
-    {
-     "name": "European Union (EU)",
-     "country": "European Union"
-    },
-    {
-     "name": "Danish National Research Foundation",
-     "country": "Denmark"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9t9r",
-   "image": "images/latest/9t9r.jpeg",
-   "resolution": 3.9,
-   "emdb": [
-    "EMD-55728"
-   ],
-   "paper": {
-    "title": "Structure of NO16, a marine non-tailed vibriophage with an unusual symmetry-mismatched vertex arrangement",
-    "journal": "Plos Pathog.",
-    "year": 2026,
-    "doi": "10.1371/journal.ppat.1014525",
-    "authors": "Otaegi-Ugartemendia, S. … San Martin, C."
-   },
-   "listed": "2026-12-14"
-  },
-  {
-   "id": "9U16",
-   "db": "PDB",
-   "title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Data collected at Diamond I04"
-   ],
-   "funders": [
-    {
-     "name": "Not funded",
-     "country": ""
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u16",
-   "image": "images/latest/9u16.jpeg",
-   "beamlines": [
-    "Diamond I04"
-   ],
-   "resolution": 2.7,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1016/j.ibmbio.2026.100003",
-    "authors": "Gregory, K.S. … Acharya, K.R."
-   }
-  },
-  {
-   "id": "9U15",
-   "db": "PDB",
-   "title": "Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Data collected at Diamond I04"
-   ],
-   "funders": [
-    {
-     "name": "Not funded",
-     "country": ""
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9u15",
-   "image": "images/latest/9u15.jpeg",
-   "beamlines": [
-    "Diamond I04"
-   ],
-   "resolution": 2.6,
-   "paper": {
-    "title": "To Be Published",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "10.1016/j.ibmbio.2026.100003",
-    "authors": "Gregory, K.S. … Acharya, K.R."
-   }
-  },
-  {
-   "id": "9TZR",
-   "db": "PDB",
-   "title": "Cyclase AbyU mutant Y76F in complex with reaction product",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by BBSRC, Royal Society",
-    "Data collected at Diamond I04"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Royal Society",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzr",
-   "image": "images/latest/9tzr.jpeg",
-   "beamlines": [
-    "Diamond I04"
-   ],
-   "resolution": 1.79,
-   "paper": {
-    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Yang, S. … Race, P.R."
-   }
-  },
-  {
-   "id": "9TZO",
-   "db": "PDB",
-   "title": "Diels-Alderase AbyU mutant - M126F",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I04"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzo",
-   "image": "images/latest/9tzo.jpeg",
-   "beamlines": [
-    "Diamond I04"
-   ],
-   "resolution": 2.27,
-   "paper": {
-    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Yang, S. … Race, P.R."
-   }
-  },
-  {
-   "id": "9TZN",
-   "db": "PDB",
-   "title": "AbyU cyclase mutant - F95L",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I04"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tzn",
-   "image": "images/latest/9tzn.jpeg",
-   "beamlines": [
-    "Diamond I04"
-   ],
-   "resolution": 1.55,
-   "paper": {
-    "title": "The Function and Structure Studies of Diels-Alderase AbyU and Selected Mutants",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Yang, S. … Race, P.R."
-   }
-  },
-  {
    "id": "9TGB",
    "db": "PDB",
    "title": "Capsid flexibility during Ty1 virus-like particle assembly",
@@ -1891,214 +2017,6 @@
     "year": 2025,
     "doi": "10.1016/j.ab.2003.12.014",
     "authors": "Beckwith, S.L. … Garfinkel, D.J."
-   }
-  },
-  {
-   "id": "9TEM",
-   "db": "PDB",
-   "title": "AMPA bound to a allosteric modulator",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by Wellcome",
-    "Data collected at Diamond I04-1"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tem",
-   "image": "images/latest/9tem.jpeg",
-   "beamlines": [
-    "Diamond I04-1"
-   ],
-   "resolution": 2.55,
-   "paper": {
-    "title": "Heteroaryl substituted (hetero)aryl amides as orally active AMPA positive allosteric modulators",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Ward, S.E. … Roe, S.M."
-   }
-  },
-  {
-   "id": "9TDP",
-   "db": "PDB",
-   "title": "Crystal structure of pseudomonas putida KDSG aldolase from Sulfo-ED pathway in complex with cobalt and pyruvate",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I03"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdp",
-   "image": "images/latest/9tdp.jpeg",
-   "beamlines": [
-    "Diamond I03"
-   ],
-   "resolution": 2.8,
-   "paper": {
-    "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Kaur, A. … Williams, S.J."
-   }
-  },
-  {
-   "id": "9TDO",
-   "db": "PDB",
-   "title": "Crystal structure of apo KDSG aldolase from pseudomonas putida from Sulfo-ED pathway",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by BBSRC",
-    "Data collected at Diamond I03"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9tdo",
-   "image": "images/latest/9tdo.jpeg",
-   "beamlines": [
-    "Diamond I03"
-   ],
-   "resolution": 2.85,
-   "paper": {
-    "title": "Structure and biochemistry of metal-dependent KDSG aldolase that mediates the key sulfoglycolytic step in Pseudomonas putida",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Kaur, A. … Williams, S.J."
-   }
-  },
-  {
-   "id": "9RCT",
-   "db": "PDB",
-   "title": "Crystal structure of PEC1.3",
-   "method": "X-ray crystallography",
-   "techniques": [
-    "crystallography"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Part-funded by BBSRC, UKRI, EPSRC",
-    "Data collected at Diamond I03"
-   ],
-   "funders": [
-    {
-     "name": "Biotechnology and Biological Sciences Research Council (BBSRC)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "UK Research and Innovation (UKRI)",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Engineering and Physical Sciences Research Council",
-     "country": "United Kingdom"
-    },
-    {
-     "name": "Human Frontier Science Program (HFSP)",
-     "country": "France"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/9rct",
-   "image": "images/latest/9rct.jpeg",
-   "beamlines": [
-    "Diamond I03"
-   ],
-   "resolution": 1.3,
-   "paper": {
-    "title": "Crystal structure of PEC1.3",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Berreur, J. … Green, A."
-   }
-  },
-  {
-   "id": "50RU",
-   "db": "PDB",
-   "title": "Cryo-EM structure of the S135C mutant of the portal protein from Geobacillus phage GBSV1",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/50ru",
-   "image": "images/latest/50ru.jpeg",
-   "resolution": 2.3,
-   "emdb": [
-    "EMD-100856"
-   ],
-   "paper": {
-    "title": "Cryo-EM structure of the S135C mutant of the portal protein from Geobacillus phage GBSV1",
-    "journal": "To Be Published",
-    "year": null,
-    "doi": "",
-    "authors": "Fuller, A. … Antson, A.A."
-   }
-  },
-  {
-   "id": "33YQ",
-   "db": "PDB",
-   "title": "Chaperone modulation and the structural basis for sRNA recognition in the conserved ribonuclease YicC",
-   "method": "Cryo-EM",
-   "techniques": [
-    "cryo-em"
-   ],
-   "released": "2026-12-09",
-   "reasons": [
-    "Funded by Wellcome"
-   ],
-   "funders": [
-    {
-     "name": "Wellcome Trust",
-     "country": "United Kingdom"
-    }
-   ],
-   "url": "https://www.ebi.ac.uk/pdbe/entry/pdb/33yq",
-   "image": "images/latest/33yq.jpeg",
-   "resolution": 3.35,
-   "emdb": [
-    "EMD-59668"
-   ],
-   "paper": {
-    "title": "Chaperone modulation and the structural basis for sRNA recognition by the conserved ribonuclease YicC",
-    "journal": "Proc.Natl.Acad.Sci.USA",
-    "year": 2026,
-    "doi": "10.1073/pnas.2621133123",
-    "authors": "Katsuya-Gaviria, K. … Lulla, A."
    }
   },
   {
